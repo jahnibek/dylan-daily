@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-11-29",
+  "slug": "hayao-miyazaki-ghibli",
+  "category": "screen",
+  "emoji": "🐉",
+  "title_plain": "How Hayao Miyazaki hand-draws whole worlds",
+  "teaser": "The boy who couldn't draw people grew up to make Spirited Away."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How Hayao Miyazaki <span class=\"hl\">hand-draws</span> whole worlds",
+  "sub": "The story of Hayao Miyazaki and Studio Ghibli",
+  "bigIdea": "Miyazaki started as a teen who couldn't draw people. Years of pencil practice later, his hand-drawn film Spirited Away became <span class=\"hl\">Japan's biggest film for 19 years</span>.",
+  "cards": [
+   {
+    "emo": "✈️",
+    "title": "He couldn't draw people",
+    "front": "As a teen, Miyazaki wanted to be a manga artist. What was his problem?",
+    "back": "He couldn't draw people! So for years he drew planes, tanks and ships instead. He even threw away drawings that copied his hero's style, to find his own.",
+    "tryit": "Draw something you're good at. Then spend 5 minutes drawing one thing you find hard."
+   },
+   {
+    "emo": "📚",
+    "title": "Thousands of unfinished stories",
+    "front": "At university, Miyazaki drew lots of manga. How many stories did he finish?",
+    "back": "None! He drew thousands of pages of story beginnings. He was sometimes the only member of his comics-style club, but he kept drawing anyway.",
+    "tryit": "Draw just the first page of a comic. Don't worry about the ending yet."
+   },
+   {
+    "emo": "✏️",
+    "title": "Starting at the bottom",
+    "front": "In 1963, Miyazaki got his first animation job. Was he the boss?",
+    "back": "No. He was an 'inbetween artist', drawing the frames between the main poses. He found it boring and almost quit, but a film inspired him to keep going.",
+    "tryit": "Make a 10-page flipbook in a notebook corner: a tennis ball bouncing."
+   },
+   {
+    "emo": "🚪",
+    "title": "The door in the bathhouse",
+    "front": "Where did the idea for Spirited Away's spooky bathhouse come from?",
+    "back": "A real bathhouse in his hometown had a small door by a bathtub. Miyazaki always wondered what was behind it, so he made up stories about it.",
+    "tryit": "Pick a mysterious door or box near you. Invent a three-sentence story about what's inside."
+   },
+   {
+    "emo": "🐦",
+    "title": "One minute a month",
+    "front": "His 2023 film The Boy and the Heron was all hand-drawn. How long did it take?",
+    "back": "Seven years! About 60 animators finished roughly one minute of film each month. In one scene, every flying bird was drawn by hand. It won an Oscar.",
+    "tryit": "Draw a bird flapping in 4 frames: wings up, middle, down, middle. Flip them fast."
+   }
+  ],
+  "words": [
+   {"w": "Studio Ghibli", "d": "The Japanese animation studio Miyazaki co-founded in 1985."},
+   {"w": "Inbetween artist", "d": "An animator who draws the frames between the main poses."},
+   {"w": "Key frame", "d": "A main drawing that shows the most important pose in a movement."},
+   {"w": "Storyboard", "d": "A comic-like plan that shows every shot of a film before animating."},
+   {"w": "Hand-drawn animation", "d": "Animation made from drawings on paper, not computer 3D models."}
+  ],
+  "quiz": [
+   {
+    "q": "What did teenage Miyazaki draw because he couldn't draw people?",
+    "opts": ["Animals and pets", "Football players", "Planes, tanks and ships"],
+    "a": 2,
+    "hint": "Think about things with wings, wheels and engines.",
+    "why": "He couldn't draw people yet, so he practised machines like planes, tanks and ships for years."
+   },
+   {
+    "q": "What was Miyazaki's first animation job in 1963?",
+    "opts": ["Inbetween artist", "Film director", "Voice actor"],
+    "a": 0,
+    "hint": "He started at the bottom, drawing small steps of a movement.",
+    "why": "He drew the frames between the main poses, then slowly worked his way up."
+   },
+   {
+    "q": "What gave Miyazaki the idea for Spirited Away's bathhouse?",
+    "opts": ["A video game he played", "A small door in a real bathhouse", "A trip to the mountains"],
+    "a": 1,
+    "hint": "He kept wondering what was behind something.",
+    "why": "A little door by a bathtub in his hometown bathhouse made him invent stories about it."
+   },
+   {
+    "q": "About how fast did 60 animators work on The Boy and the Heron?",
+    "opts": ["One hour of film a week", "Ten minutes of film a day", "About one minute of film a month"],
+    "a": 2,
+    "hint": "The whole film took seven years. Pick the slowest choice.",
+    "why": "Drawing every frame by hand is slow, so they made roughly one minute each month."
+   }
+  ],
+  "think": "Miyazaki turned a small mystery, a door in a bathhouse, into a whole world. What small mystery in your life could become a game, a comic or a LEGO build?",
+  "tries": [
+   "Make a 10-page flipbook of a tennis serve or a bouncing ball",
+   "Draw one thing every day that you find hard to draw",
+   "Watch a scene from a Ghibli film and notice tiny moving details, like wind in the grass",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, BBC"
+ }
+}
