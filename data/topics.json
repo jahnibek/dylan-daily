@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "skills",
-   "subject": "How to learn anything faster",
-   "angle": "Practice, mistakes, sleep and spacing: how champions and scientists learn"
-  },
-  {
    "category": "lego",
    "subject": "The LEGO minifigure",
    "angle": "How a tiny smiling figure from 1978 became a worldwide star"
@@ -669,6 +664,10 @@
   {
    "date": "2026-11-29",
    "subject": "Hayao Miyazaki / Studio Ghibli"
+  },
+  {
+   "date": "2026-11-30",
+   "subject": "How to learn anything faster"
   }
  ]
 }

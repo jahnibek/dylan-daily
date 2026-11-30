@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-11-30",
+  "slug": "learn-anything-faster",
+  "category": "skills",
+  "emoji": "🧠",
+  "title_plain": "How to learn anything faster",
+  "teaser": "Five science-backed tricks to make new skills and facts stick, from tennis to tests."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to learn anything <span class=\"hl\">faster</span> (and remember it)",
+  "sub": "A skill you can use today",
+  "bigIdea": "In the 1880s, Hermann Ebbinghaus tested his own memory for years and drew the first forgetting curve. Scientists since have found that <span class=\"hl\">how you practise beats how long you practise</span>.",
+  "cards": [
+   {"emo": "🎾", "title": "Practise the hard bit", "front": "Why do experts practise differently?", "back": "Experts break a skill into chunks and work on the weakest one. They want quick feedback and keep raising the difficulty. Psychologists call this deliberate practice.", "tryit": "Pick one weak shot, like your backhand. Hit 20 aimed at a target and count the hits."},
+   {"emo": "📝", "title": "Test yourself, don't reread", "front": "Is rereading your notes a good way to learn?", "back": "Pulling facts out of your head beats rereading them. Write everything you remember on a blank page. Then check, and fix your mistakes. The struggle is the learning.", "tryit": "Close your book. Write all you remember from today's lesson, then check what you missed."},
+   {"emo": "📅", "title": "Space it out", "front": "Why does cramming fade so fast?", "back": "Ebbinghaus found memories fade quickly unless you review them. Short sessions spread over days beat one long cram. One big review found spacing won 259 times out of 271.", "tryit": "Learn 5 new words today. Test yourself tomorrow, then again in 3 days."},
+   {"emo": "🔀", "title": "Mix it up", "front": "Should you practise one thing over and over?", "back": "Switching between related skills is called interleaving. It feels harder, but you learn to pick the right move. Like mixing serves, volleys and drop shots in one session.", "tryit": "Mix three types of maths problems in one set of 9, instead of doing them in blocks."},
+   {"emo": "😴", "title": "Sleep on it", "front": "What does your brain do at night?", "back": "Your brain sorts and stores what you learned while you sleep. A famous 1924 study found people remembered more after sleeping than after staying awake.", "tryit": "Tonight, quiz yourself on one thing before bed. Quiz yourself again at breakfast."}
+  ],
+  "words": [
+   {"w": "Deliberate practice", "d": "Focused practice on your weak spots, with feedback and rising difficulty."},
+   {"w": "Retrieval practice", "d": "Pulling information out of your memory, like with flashcards or self-quizzes."},
+   {"w": "Spacing effect", "d": "Learning sticks better when practice is spread out over days."},
+   {"w": "Interleaving", "d": "Mixing different related skills or problem types in one practice session."},
+   {"w": "Forgetting curve", "d": "A graph showing how memories fade over time without review."}
+  ],
+  "quiz": [
+   {"q": "You have a test on Friday. Which plan follows the spacing effect?", "opts": ["Study 3 hours on Thursday night", "Study 30 minutes on Monday, Wednesday and Thursday", "Read the notes twice on Friday morning"], "a": 1, "hint": "Think about what Ebbinghaus's forgetting curve says happens between reviews.", "why": "Short sessions spread across days beat one long cram for remembering."},
+   {"q": "Which is the best example of retrieval practice?", "opts": ["Highlighting your notes in yellow", "Rereading a chapter three times", "Covering the answers and quizzing yourself"], "a": 2, "hint": "Which one makes your brain pull the answer out on its own?", "why": "Quizzing yourself forces your memory to work, which makes it stronger."},
+   {"q": "Your forehand is great but your serve is weak. What would deliberate practice say?", "opts": ["Spend most of practice on your serve", "Hit forehands all day because they feel good", "Only play full matches"], "a": 0, "hint": "Experts focus on the chunk that needs the most work.", "why": "Deliberate practice targets your weakest chunk and keeps pushing it."},
+   {"q": "Mixing serves, volleys and drop shots feels harder than one shot at a time. Why do it?", "opts": ["It's quicker to finish", "It trains you to choose the right shot", "It's easier on your arm"], "a": 1, "hint": "In a real match, does the ball tell you which shot is coming?", "why": "Interleaving teaches you to pick the right move, just like in a real match."}
+  ],
+  "think": "Pick one thing you want to get better at this month, like a tennis shot, a Roblox build or a school subject. How would you use all five tricks to plan your week?",
+  "tries": [
+   "Do a blank-page test on one school subject and check what you missed",
+   "Small project: make 10 flashcards on something you're learning and quiz yourself on 3 different days",
+   "Mix two or three skills in one tennis or practice session",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Cornell Learning Strategies Center, Rutgers Learning Centers"
+ }
+}
