@@ -17,6 +17,11 @@
    "angle": "How a small Swedish game about blocks became the best-selling game ever"
   },
   {
+   "category": "skills",
+   "subject": "Learn how to sell",
+   "angle": "How to sell something you made: listen to people, solve a real problem and be honest, from lemonade stands to game items made with permission"
+  },
+  {
    "category": "howitworks",
    "subject": "How rockets reach space",
    "angle": "How rockets push off, and how SpaceX lands boosters to reuse them"
@@ -30,6 +35,11 @@
    "category": "howitworks",
    "subject": "How tennis rackets changed",
    "angle": "From wood to metal to graphite: the science of how rackets got lighter and more powerful"
+  },
+  {
+   "category": "skills",
+   "subject": "The psychology of people",
+   "angle": "Why people act the way they do: first impressions, empathy, habits and the spotlight effect, and how to use them to be a better friend and teammate"
   },
   {
    "category": "mathsci",
@@ -55,6 +65,11 @@
    "category": "tennis",
    "subject": "Serena Williams",
    "angle": "How Serena and Venus trained on public courts in Compton to rule tennis"
+  },
+  {
+   "category": "skills",
+   "subject": "How to build a company",
+   "angle": "How a one-person idea grows into a team: picking roles, listening to customers, teamwork and learning from mistakes, with a real founder's story"
   },
   {
    "category": "anime",
