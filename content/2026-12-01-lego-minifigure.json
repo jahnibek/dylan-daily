@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-01",
+  "slug": "lego-minifigure",
+  "category": "lego",
+  "emoji": "🙂",
+  "title_plain": "How a tiny yellow smile conquered the world",
+  "teaser": "How a little LEGO figure from 1978 became a worldwide star."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a tiny yellow smile <span class=\"hl\">conquered the world</span>",
+  "sub": "The story of the LEGO minifigure",
+  "bigIdea": "In 1978, designer Jens Nygaard Knudsen made a figure just four bricks tall. Since then, LEGO has made <span class=\"hl\">over 4 billion of them</span>.",
+  "cards": [
+   {"emo": "🧱", "title": "Before the minifigure", "front": "Did LEGO people always look like this?", "back": "No! The 1974 figures were made of big square bricks. In 1975 came tiny figures with no faces, no moving arms and no moving legs.", "tryit": "In 5 minutes, build a person using only normal bricks. No minifigure parts allowed!"},
+   {"emo": "🔄", "title": "The mix-and-match idea", "front": "What was Knudsen's big idea?", "back": "Knudsen made heads, torsos, arms and legs that swap around. In 1978, the first minifigures arrived in Castle, Space and Town sets.", "tryit": "Swap the parts of three minifigures. Give each new character a name and a job."},
+   {"emo": "🟡", "title": "Why yellow and smiling?", "front": "Why are classic minifigure heads yellow?", "back": "In the 1970s, LEGO tested colours with kids in focus groups. They liked yellow more than white. The face was just two dot eyes and a smile.", "tryit": "Pick a plain smiling minifigure. Build it a home in 10 minutes that shows its personality."},
+   {"emo": "🏴‍☠️", "title": "Faces get feelings", "front": "When did minifigures stop only smiling?", "back": "In 1989, LEGO Pirates added beards and eye patches. By 2018, LEGO had made more than 650 different faces.", "tryit": "Build a tiny scene where one minifigure's face tells the whole story."},
+   {"emo": "🚀", "title": "All the way to Jupiter", "front": "How far has a minifigure travelled?", "back": "Three special metal minifigures rode NASA's Juno spacecraft to Jupiter. It launched in 2011 and reached Jupiter in 2016.", "tryit": "In 15 minutes, build a small spaceship that fits one minifigure pilot."}
+  ],
+  "words": [
+   {"w": "Minifigure", "d": "A small LEGO person built from separate parts that fit together."},
+   {"w": "Interchangeable", "d": "Parts that can be swapped with each other and still fit."},
+   {"w": "Focus group", "d": "A small group of people asked for their opinion on a product."},
+   {"w": "Mould", "d": "A hollow shape that hot plastic is pressed into to make a part."},
+   {"w": "Collectible", "d": "Something people like to find and gather, often in surprise packs."}
+  ],
+  "quiz": [
+   {"q": "In which year did the modern minifigure first appear?", "opts": ["1974", "1978", "1989"], "a": 1, "hint": "It came out a few years after the faceless figures, but long before the pirates.", "why": "The first modern minifigures arrived in 1978, in Castle, Space and Town sets."},
+   {"q": "Without hair or a hat, how tall is a minifigure?", "opts": ["Four bricks", "Two bricks", "Six bricks"], "a": 0, "hint": "Grab some bricks and stack them next to a minifigure to check.", "why": "Without a headpiece, a minifigure is exactly four bricks tall."},
+   {"q": "Why did LEGO choose yellow for the heads?", "opts": ["Yellow plastic was the cheapest", "It was the designer's favourite colour", "Kids in tests liked it more than white"], "a": 2, "hint": "Who did LEGO ask before deciding?", "why": "Focus groups in the 1970s preferred yellow to white."},
+   {"q": "Where did three minifigures travel on a NASA spacecraft?", "opts": ["Mars", "Jupiter", "The Moon"], "a": 1, "hint": "The spacecraft was named Juno. Think about the biggest planet.", "why": "Three metal minifigures rode the Juno spacecraft, which reached Jupiter in 2016."}
+  ],
+  "think": "If you could design one brand-new minifigure that shows who you are, what would its face, outfit and accessory be?",
+  "tries": [
+   "Count all the minifigures you own and find your oldest one",
+   "Invent a new character by swapping parts and write a one-line backstory",
+   "Build a small scene with three minifigures that tells a story without words",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and LEGO.com"
+ }
+}
