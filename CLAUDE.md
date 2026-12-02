@@ -104,6 +104,7 @@ A separate run from the daily report. Dylan gets an everyday object from home to
      ```
      Good morning, Tatosha!
      Today's Sales Challenge: sell <OBJECT> to Mom and Dad tonight after school. Get Isla and Leo on your team for a bonus!
+     Open it on your phone. It works best there.
 
      [Open today's challenge →]  (the challenge link)
 
