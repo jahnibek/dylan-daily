@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-12-02",
+  "slug": "minecraft-mojang",
+  "category": "games",
+  "emoji": "⛏️",
+  "title_plain": "How a game about blocks became the best-selling game ever",
+  "teaser": "A coder's side project called Cave Game became the best-selling game of all time."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a game about blocks became <span class=\"hl\">the best-selling game ever</span>",
+  "sub": "The story of Markus Persson, Mojang and Minecraft",
+  "bigIdea": "Minecraft started as a spare-time project called Cave Game. Its creator shared it unfinished and kept improving it with players' ideas. Today it is <span class=\"hl\">the best-selling video game of all time</span>.",
+  "cards": [
+   {
+    "emo": "💾",
+    "title": "Coding at age eight",
+    "front": "How old was Markus 'Notch' Persson when he started programming?",
+    "back": "Eight! His sister helped him code on his dad's old Commodore 128 computer. Later he made 25 to 30 browser games at a company called King.",
+    "tryit": "Open Scratch or Roblox Studio and make one thing move when you press a key."
+   },
+   {
+    "emo": "🧱",
+    "title": "Borrow an idea, add yours",
+    "front": "Was Minecraft a totally brand-new idea?",
+    "back": "Not quite. A block-mining game called Infiniminer inspired it. Notch added his own twist: crafting, survival and monsters at night.",
+    "tryit": "Pick a game you love. Write down one new rule you'd add to make it yours."
+   },
+   {
+    "emo": "🚀",
+    "title": "Shared before it was ready",
+    "front": "On 17 May 2009, Notch posted an early version online. Was it finished?",
+    "back": "Far from it! It only had grass and cobblestone blocks. He kept updating it based on players' feedback. The full 1.0 version came in November 2011.",
+    "tryit": "Show a friend a half-finished build or drawing. Ask for one idea to improve it."
+   },
+   {
+    "emo": "🔊",
+    "title": "Grass made from tape",
+    "front": "How did the composer C418 make Minecraft's grass footstep sound?",
+    "back": "Real grass recordings sounded wrong. So he lightly touched old VHS tape! The creeper's hiss started as a quick placeholder that worked so well they kept it.",
+    "tryit": "Make three sound effects using things at home, like paper or a pen. Record them on your phone."
+   },
+   {
+    "emo": "🤝",
+    "title": "Passing the pickaxe",
+    "front": "Did Notch keep running Minecraft forever?",
+    "back": "No. In 2011 he handed the lead to Jens 'Jeb' Bergensten. In 2014 Microsoft bought Mojang. By 2026, Minecraft had sold over 425 million copies.",
+    "tryit": "Teach a younger kid or friend one Minecraft or LEGO trick in 10 minutes."
+   }
+  ],
+  "words": [
+   {"w": "Sandbox game", "d": "A game where you build and explore freely, with no fixed path."},
+   {"w": "Alpha version", "d": "A very early, unfinished version of a game that people can test."},
+   {"w": "Feedback", "d": "Ideas and opinions from others that help you improve your work."},
+   {"w": "Placeholder", "d": "A quick temporary version you plan to replace later."},
+   {"w": "Indie developer", "d": "Someone who makes games on their own, without a big company."}
+  ],
+  "quiz": [
+   {
+    "q": "What was Minecraft first called?",
+    "opts": ["Block World", "Cave Game", "Mine Quest"],
+    "a": 1,
+    "hint": "Think of a place underground where you might go mining.",
+    "why": "Notch's first versions in May 2009 were called Cave Game before it became Minecraft."
+   },
+   {
+    "q": "Which game inspired Minecraft's blocky mining style?",
+    "opts": ["Infiniminer", "Fortnite", "Brawl Stars"],
+    "a": 0,
+    "hint": "It came out in 2009, years before the other two.",
+    "why": "Infiniminer, a 2009 block-mining game, gave Notch the idea for blocky first-person building."
+   },
+   {
+    "q": "How did Notch improve the early game?",
+    "opts": ["He waited until it was perfect", "He hired 100 people first", "He shared it early and used players' feedback"],
+    "a": 2,
+    "hint": "Remember what happened in May 2009, two years before 1.0.",
+    "why": "He posted an unfinished version and kept updating it from what players said."
+   },
+   {
+    "q": "What did C418 use to make the grass footstep sound?",
+    "opts": ["Real grass", "Lightly touched VHS tape", "A computer program only"],
+    "a": 1,
+    "hint": "The real thing didn't sound right, so he tried something surprising.",
+    "why": "Real grass recordings sounded wrong, so he touched old VHS tape instead."
+   }
+  ],
+  "think": "Notch shared Minecraft long before it was finished and let players help shape it. What project of yours could you share early to get feedback: a build, a game or a drawing?",
+  "tries": [
+   "Build a tiny Minecraft or LEGO house in 15 minutes, then ask someone for one improvement",
+   "Make one homemade sound effect and guess what game it could fit",
+   "Add your own new rule to a game you play with friends",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Guinness World Records"
+ }
+}
