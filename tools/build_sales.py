@@ -10,7 +10,7 @@ A sales content file is JSON with:
          buyers[2]{who, emoji, clues[2-3]},
          tool{n, level, name, idea, steps[3-5]{t,d}, example},
          tactics[3-4]{t,d}, team{pitch, isla, leo},
-         plan[5-7]{k,p}, footer}
+         drills[3]{q, opts[2], a, why}, plan[5-7]{k,p}, footer}
 The parent card is never stored here: the repo is public.
 """
 import glob, html, json, os, sys
@@ -47,6 +47,11 @@ def check(c):
     for k in ("pitch", "isla", "leo"):
         if not p.get("team", {}).get(k):
             fail(f"page.team.{k} missing")
+    dr = p.get("drills", [])
+    if len(dr) != 3 or any(len(d.get("opts", [])) != 2 or d.get("a") not in (0, 1) or not d.get("q") or not d.get("why") for d in dr):
+        fail("page.drills needs 3 items, each with q, 2 opts, a in 0..1 and why")
+    if len({d["a"] for d in dr}) < 2:
+        fail("vary the position of the right answer in drills")
     if not 5 <= len(p.get("plan", [])) <= 7:
         fail("page.plan must have 5-7 items")
     blob = json.dumps(c).lower()

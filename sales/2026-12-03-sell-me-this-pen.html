@@ -5,60 +5,156 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#10243D;--card:#1A3252;--card2:#23406A;--ink:#FFFFFF;--text:#D6DCE6;--mute:#93A3BA;--orange:#E08A4B;--blue:#5AA9E6;--green:#4CC38A;--line:rgba(255,255,255,.12)}
+:root{--bg:#10243D;--card:#1A3252;--card2:#23406A;--ink:#FFFFFF;--text:#D6DCE6;--mute:#93A3BA;--orange:#E08A4B;--blue:#5AA9E6;--green:#4CC38A;--red:#E5646A;--gold:#F4C542;--line:rgba(255,255,255,.12)}
 :root[data-theme="light"]{--bg:#F5F7FB;--card:#FFFFFF;--card2:#EAF1FA;--ink:#10243D;--text:#2B3A50;--mute:#627089;--line:rgba(16,36,61,.12)}
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#F5F7FB;--card:#FFFFFF;--card2:#EAF1FA;--ink:#10243D;--text:#2B3A50;--mute:#627089;--line:rgba(16,36,61,.12)}}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:Nunito,system-ui,sans-serif;font-size:18px;line-height:1.55}
-.wrap{max-width:720px;margin:0 auto;padding:20px 16px 80px}
-a.back{display:inline-block;margin-bottom:14px;color:var(--blue);font-weight:800;font-size:15px;text-decoration:none}
-.tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:var(--card);padding:5px 12px;border-radius:20px}
+body{background:var(--bg);color:var(--text);font-family:Nunito,system-ui,sans-serif;font-size:18px;line-height:1.55;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 90px}
+/* sticky XP bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0 10px;margin-bottom:8px}
+.bar .row{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:900;color:var(--ink);margin-bottom:6px}
+.bar .lvl{color:var(--orange)}
+.bar .xp{display:inline-block;transition:transform .25s}
+.bar .xp.pop{transform:scale(1.35)}
+.track{height:12px;background:var(--card);border-radius:12px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--orange),var(--gold));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+a.back{display:inline-block;margin:6px 0 12px;color:var(--blue);font-weight:800;font-size:15px;text-decoration:none}
+.tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:var(--card);padding:5px 12px;border-radius:20px;margin:0 4px 6px 0}
 .tag.o{color:#10243D;background:var(--orange)}
-.obj{font-size:64px;line-height:1;margin:18px 0 4px}
-h1{color:var(--ink);font-size:34px;line-height:1.15;font-weight:900;margin:8px 0 10px}
+.obj{font-size:76px;line-height:1;margin:16px 0 4px;background:none;border:none;display:inline-block;animation:bob 2.4s ease-in-out infinite}
+.obj.spin{animation:spin .8s ease}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-10px) rotate(6deg)}}
+@keyframes spin{to{transform:rotate(720deg) scale(1.2)}}
+.tapme{font-size:13px;color:var(--mute);font-weight:800;margin-left:6px}
+h1{color:var(--ink);font-size:36px;line-height:1.12;font-weight:900;margin:6px 0 12px}
 h1 .hl{color:var(--orange)}
 .mission{background:var(--card);border-left:6px solid var(--orange);border-radius:14px;padding:16px 20px;font-size:20px;font-weight:800;color:var(--ink);line-height:1.4}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .facts span{background:var(--card);border-radius:10px;padding:6px 12px;font-size:15px;font-weight:800;color:var(--ink)}
-section{margin-top:34px}
-h2{color:var(--ink);font-size:24px;font-weight:900;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+/* sections */
+section{margin-top:40px;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+section.in{opacity:1;transform:none}
+h2{color:var(--ink);font-size:24px;font-weight:900;margin-bottom:6px;display:flex;align-items:center;gap:10px}
 h2 .n{background:var(--orange);color:#10243D;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:17px;flex:none}
-.note{color:var(--mute);font-size:15px;margin-bottom:12px}
+h2 .done{margin-left:auto;font-size:22px;transform:scale(0);transition:transform .4s cubic-bezier(.3,1.8,.5,1)}
+h2 .done.on{transform:scale(1)}
+.note{color:var(--mute);font-size:15px;margin-bottom:14px}
 .card{background:var(--card);border-radius:16px;padding:18px 20px}
 .two{display:grid;gap:14px;grid-template-columns:1fr 1fr}
 @media (max-width:560px){.two{grid-template-columns:1fr}}
-.who{font-size:28px;line-height:1}
-.card h3{color:var(--ink);font-size:20px;font-weight:900;margin:6px 0 8px}
-ul.c{padding-left:20px} ul.c li{margin-bottom:6px;font-size:17px}
+/* flip cards */
+.flip{perspective:1100px;border:none;background:none;text-align:left;width:100%;padding:0}
+.flip .in{display:grid;min-height:190px;transition:transform .6s cubic-bezier(.3,1.3,.5,1);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.face{grid-area:1/1;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column}
+.face.f{background:linear-gradient(140deg,var(--card),var(--card2));justify-content:center;align-items:center;text-align:center;border:2px dashed var(--line)}
+.face.b{background:var(--card2);transform:rotateY(180deg);border:2px solid var(--blue)}
+.face .big{font-size:54px;line-height:1;animation:bob 3s ease-in-out infinite}
+.face h3{color:var(--ink);font-size:22px;font-weight:900;margin:8px 0 2px}
+.face .tap{font-size:13px;font-weight:800;color:var(--orange);letter-spacing:.06em;text-transform:uppercase}
+.face ul{padding-left:20px} .face li{margin-bottom:6px;font-size:16px}
+.face .lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+/* tool unlock */
 .tool{background:linear-gradient(135deg,var(--card),var(--card2));border:2px solid var(--orange)}
-.tool .lvl{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
-.tool h3{font-size:24px}
-.tool .idea{font-weight:800;color:var(--ink);margin-bottom:12px}
-.step{display:flex;gap:12px;margin-top:12px}
-.step .k{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#10243D;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:15px}
+.tool .tl{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.tool h3{color:var(--ink);font-size:26px;font-weight:900;margin:4px 0}
+.tool .idea{font-weight:800;color:var(--ink);margin-bottom:6px}
+.step{display:flex;gap:12px;margin-top:14px;animation:slide .5s cubic-bezier(.3,1.4,.5,1)}
+@keyframes slide{from{opacity:0;transform:translateX(-30px) scale(.95)}to{opacity:1;transform:none}}
+.step .k{flex:none;width:32px;height:32px;border-radius:50%;background:var(--blue);color:#10243D;font-weight:900;display:flex;align-items:center;justify-content:center}
 .step b{color:var(--ink)}
-.ex{margin-top:16px;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:16px}
-.ex small{display:block;color:var(--blue);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
-.chk{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:10px;cursor:pointer;border:2px solid transparent}
-.chk input{width:22px;height:22px;accent-color:var(--green);flex:none;margin-top:3px}
-.chk b{color:var(--ink);display:block}
+.unlock{margin-top:16px;width:100%;border:2px dashed var(--orange);background:transparent;color:var(--orange);font-weight:900;border-radius:14px;padding:14px;font-size:17px;transition:transform .15s}
+.unlock:active{transform:scale(.97)}
+.locked{color:var(--mute);font-size:15px;margin-top:8px;text-align:center}
+#exWrap{margin-top:16px;display:none} #exWrap.show{display:block;animation:slide .5s}
+#exWrap .flip .in{min-height:150px}
+/* drills */
+.q{background:var(--card);border-radius:16px;padding:18px 20px;margin-bottom:14px}
+.q h3{color:var(--ink);font-size:18px;font-weight:800;margin-bottom:12px}
+.q .say{display:block;width:100%;text-align:left;font-size:17px;font-weight:700;color:var(--ink);background:var(--card2);border:2px solid transparent;border-radius:12px;padding:12px 14px;margin-bottom:8px;transition:transform .15s,border-color .2s}
+.q .say:hover{border-color:var(--blue)}
+.q .say.right{border-color:var(--green);background:rgba(76,195,138,.18);animation:pop .4s}
+.q .say.wrong{border-color:var(--red);background:rgba(229,100,106,.15);animation:shake .4s}
+@keyframes pop{50%{transform:scale(1.04)}}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+.q .why{display:none;margin-top:6px;font-size:16px;color:var(--text)} .q .why.show{display:block;animation:slide .4s}
+/* tactics */
+.chk{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:10px;border:2px solid transparent;width:100%;text-align:left;transition:border-color .2s,transform .15s}
+.chk:active{transform:scale(.98)}
+.chk .box{flex:none;width:34px;height:34px;border-radius:10px;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:20px;transition:all .3s}
 .chk.on{border-color:var(--green)}
-.field{margin-bottom:14px}
-.field label{display:block;color:var(--ink);font-weight:800;margin-bottom:2px}
-.field small{display:block;color:var(--mute);font-size:15px;margin-bottom:6px}
-textarea{width:100%;min-height:70px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
-textarea:focus{outline:none;border-color:var(--blue)}
-.timer{text-align:center}
-.timer .t{font-size:56px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums}
-.btn{font:inherit;font-weight:900;font-size:17px;border:none;border-radius:12px;padding:12px 20px;cursor:pointer;background:var(--orange);color:#10243D;margin:4px}
+.chk.on .box{background:var(--green);border-color:var(--green);animation:stamp .4s}
+@keyframes stamp{0%{transform:scale(2) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+.chk b{color:var(--ink);display:block}
+.chk span.d{font-size:16px}
+/* team */
+.recruit{margin-top:10px;width:100%;border:none;border-radius:12px;padding:12px;font-weight:900;background:var(--card2);color:var(--ink);transition:all .3s}
+.recruit.on{background:var(--green);color:#10243D;animation:pop .4s}
+.meter{margin-top:14px}
+.meter .mt{display:flex;justify-content:space-between;font-weight:900;color:var(--ink);font-size:15px;margin-bottom:6px}
+/* wizard */
+.wiz{background:var(--card);border-radius:18px;padding:20px}
+.dots{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.dots i{width:28px;height:8px;border-radius:8px;background:var(--card2);transition:background .3s}
+.dots i.on{background:var(--orange)} .dots i.fillx{background:var(--green)}
+.wiz .qk{color:var(--orange);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.wiz label{display:block;color:var(--ink);font-size:21px;font-weight:900;margin:4px 0 2px}
+.wiz small{display:block;color:var(--mute);font-size:15px;margin-bottom:10px}
+.wiz .pane{animation:slide .4s}
+textarea,input.price{width:100%;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--ink);font:inherit;font-size:17px;padding:12px 14px}
+textarea{min-height:100px}
+textarea:focus,input.price:focus{outline:none;border-color:var(--blue)}
+.nav{display:flex;justify-content:space-between;margin-top:12px;gap:8px}
+.btn{border:none;border-radius:12px;padding:12px 20px;font-weight:900;font-size:17px;background:var(--orange);color:#10243D;transition:transform .15s}
+.btn:active{transform:scale(.96)}
 .btn.s{background:var(--card2);color:var(--ink)}
-.pay li{margin-bottom:8px}
-.pay b{color:var(--ink)}
-.kit{display:flex;flex-wrap:wrap;gap:8px}
-.kit span{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-size:15px;font-weight:800;color:var(--ink)}
-.kit span.now{border-color:var(--orange)}
+.btn:disabled{opacity:.4}
+/* cue card overlay */
+.ov{position:fixed;inset:0;background:rgba(5,12,24,.92);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.ov.show{display:flex;animation:fade .3s}
+@keyframes fade{from{opacity:0}}
+.cue{background:#FFF8EE;color:#10243D;border-radius:18px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:24px;transform:rotate(-1deg);box-shadow:0 20px 60px rgba(0,0,0,.5);animation:drop .5s cubic-bezier(.3,1.4,.5,1)}
+@keyframes drop{from{transform:translateY(-60px) rotate(-8deg);opacity:0}}
+.cue h3{font-size:24px;font-weight:900;margin-bottom:10px}
+.cue .it{margin-bottom:12px} .cue .it b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#C86A2A}
+.cue .it p{font-size:18px;font-weight:700;white-space:pre-wrap}
+.cue .empty{color:#9AA5B5;font-style:italic;font-weight:600}
+/* payday */
+.tagp{display:inline-block;background:var(--gold);color:#10243D;font-weight:900;font-size:30px;padding:10px 22px 10px 34px;border-radius:8px 14px 14px 8px;position:relative;transform-origin:0 50%;animation:swing 3s ease-in-out infinite;margin:6px 0 14px}
+.tagp:before{content:"";position:absolute;left:10px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--bg)}
+@keyframes swing{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.sum{display:grid;gap:6px;margin-top:12px;font-size:17px}
+.sum div{display:flex;justify-content:space-between}
+.sum .tot{border-top:2px solid var(--line);padding-top:8px;font-weight:900;color:var(--ink);font-size:20px}
+.rules li{margin-bottom:8px;font-size:16px} .rules b{color:var(--ink)} .rules{padding-left:20px;margin-top:14px}
+/* timer */
+.timer{text-align:center}
+.ring{position:relative;width:200px;height:200px;margin:0 auto 10px}
+.ring svg{transform:rotate(-90deg)}
+.ring .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .t b{font-size:44px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums}
+.ring .t span{font-size:14px;font-weight:800;color:var(--orange);max-width:140px;line-height:1.2}
+.phases{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:6px 0 10px}
+.phases span{font-size:13px;font-weight:800;padding:4px 10px;border-radius:20px;background:var(--card2);color:var(--mute);transition:all .3s}
+.phases span.on{background:var(--orange);color:#10243D;transform:scale(1.08)}
+/* toolkit */
+.kit{display:flex;flex-wrap:wrap;gap:10px}
+.badge{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:800;color:var(--ink)}
+.badge.now{border-color:var(--gold);animation:glow 1.8s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 18px rgba(244,197,66,.6)}}
+.ready{margin-top:30px;text-align:center;background:linear-gradient(135deg,var(--orange),var(--gold));color:#10243D;border-radius:18px;padding:22px;font-weight:900;font-size:22px;display:none}
+.ready.show{display:block;animation:drop .6s cubic-bezier(.3,1.4,.5,1)}
+.toast{white-space:nowrap;position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--gold);color:#10243D;font-weight:900;padding:10px 18px;border-radius:30px;z-index:60;transition:transform .35s cubic-bezier(.3,1.5,.5,1);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.cf{position:fixed;width:10px;height:14px;z-index:70;pointer-events:none;border-radius:2px}
 footer{margin-top:44px;text-align:center;color:var(--mute);font-size:14px}
-</style></head><body><div class="wrap" id="app"></div>
+@media (prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}section{opacity:1;transform:none}}
+</style></head><body>
+<div class="wrap"><div class="bar"><div class="row"><span class="lvl" id="lvl">Rookie Seller</span><span><span class="xp" id="xp">0</span> XP</span></div><div class="track"><div class="fill" id="fill"></div></div></div><div id="app"></div></div>
+<div class="ov" id="ov"><div class="cue" id="cue"></div></div>
+<div class="toast" id="toast"></div>
 <script>
 const D={
  "meta": {
@@ -172,71 +268,154 @@ const D={
     "p": "What will Isla and Leo do, and how will you share the bonus?"
    }
   ],
-  "footer": "Made for Dylan by Dad · Sales Challenge #1"
+  "footer": "Made for Dylan by Dad · Sales Challenge #1",
+  "drills": [
+   {
+    "q": "Dad picks up the pen. What's the best first thing to say?",
+    "opts": [
+     "This is the best pen in the world, with a super smooth grip!",
+     "Dad, when did you last need a pen and couldn't find one?"
+    ],
+    "a": 1,
+    "why": "Pros ask first. A question finds the real problem, so your pitch fits Dad exactly."
+   },
+   {
+    "q": "Mom says: 'I always lose pens in the kitchen.' What's the pro reply?",
+    "opts": [
+     "So you need a pen that stays in the kitchen, ready for your lists?",
+     "Okay. Anyway, this pen has blue ink and a clip."
+    ],
+    "a": 0,
+    "why": "Repeating her words back shows you listened. Now she feels understood and keeps listening."
+   },
+   {
+    "q": "You've finished your pitch. How do you end?",
+    "opts": [
+     "So... yeah. That's it, I guess.",
+     "It's ___. Would you like to buy it?"
+    ],
+    "a": 1,
+    "why": "Many sellers never ask! Say your price, ask clearly, then stop talking and wait."
+   }
+  ]
  },
  "kit": [
   "Ask before you tell"
  ]
 };
-const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const P=D.page, M=D.meta, KEY='sales-'+M.date+'-'+M.slug;
-let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(_){}};
-const big=M.day==='big';
+const e=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=D.page,M=D.meta,KEY='sales-'+M.date+'-'+M.slug,big=M.day==='big',dur=big?300:180;
+let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}S.xp=S.xp||{};S.f=S.f||{};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(_){}};
+const drills=P.drills||[];
+// XP plan
+const XP={};const addXP=(k,v)=>XP[k]=v;
+P.buyers.forEach((b,i)=>addXP('buyer'+i,10));P.tool.steps.forEach((s,i)=>addXP('step'+i,10));addXP('example',10);
+drills.forEach((d,i)=>addXP('drill'+i,20));P.tactics.forEach((t,i)=>addXP('tac'+i,10));
+addXP('team0',15);addXP('team1',15);P.plan.forEach((p,i)=>addXP('plan'+i,5));addXP('price',10);addXP('cue',10);addXP('practice',30);
+const MAX=Object.values(XP).reduce((a,b)=>a+b,0);
+const LV=[[0,'Rookie Seller'],[.25,'Deal Hunter'],[.5,'Pitch Pro'],[.75,'Closer'],[1,'Ready to pitch! 🏆']];
+function earn(k,msg){if(S.xp[k]||!XP[k])return;S.xp[k]=XP[k];save();hud(true);toast('+'+XP[k]+' XP'+(msg?' · '+msg:''));}
+function hud(anim){const got=Object.values(S.xp).reduce((a,b)=>a+b,0),r=got/MAX;
+document.getElementById('xp').textContent=got;document.getElementById('fill').style.width=(r*100)+'%';
+document.getElementById('lvl').textContent=LV.filter(l=>r>=l[0]).pop()[1];
+if(anim){const x=document.getElementById('xp');x.classList.add('pop');setTimeout(()=>x.classList.remove('pop'),250)}
+const rd=document.getElementById('ready');if(rd&&r>=1&&!rd.classList.contains('show')){rd.classList.add('show');if(anim)confetti(80)}
+checkDone()}
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),1500)}
+function confetti(n=40,x,y){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const C=['#E08A4B','#5AA9E6','#4CC38A','#F4C542','#E5646A'];
+for(let i=0;i<n;i++){const c=document.createElement('div');c.className='cf';c.style.background=C[i%5];
+const sx=x??innerWidth/2,sy=y??innerHeight/3;c.style.left=sx+'px';c.style.top=sy+'px';document.body.appendChild(c);
+const a=Math.random()*Math.PI*2,v=120+Math.random()*220;
+c.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v+300}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>c.remove()}}
+const flip=(id,front,back)=>`<button class="flip${S.f[id]?' on':''}" data-flip="${id}"><div class="in"><div class="face f">${front}</div><div class="face b">${back}</div></div></button>`;
+const sec=(n,id,t,note,body)=>`<section id="${id}"><h2><span class="n">${n}</span>${t}<span class="done" data-done="${id}">✅</span></h2>${note?`<p class="note">${note}</p>`:''}${body}</section>`;
 let h=`<a class="back" href="./">← All sales challenges</a>
-<div><span class="tag o">Sales Challenge #${M.n}</span> <span class="tag">${big?'Big pitch · Thursday':'Quick pitch · Tuesday'}</span></div>
-<div class="obj">${M.emoji}</div>
-<h1>${P.title}</h1>
-<div class="mission">${P.mission}</div>
-<div class="facts"><span>🎯 Sell: ${e(M.object)}</span><span>🕔 Pitch: tonight after school</span><span>⏱️ ${big?'5 minutes':'3 minutes'}</span><span>💰 Real money</span></div>
-
-<section><h2><span class="n">1</span>Meet your buyers</h2>
-<p class="note">Clues about what each buyer cares about. A great seller uses them.</p>
-<div class="two">${P.buyers.map(b=>`<div class="card"><div class="who">${b.emoji}</div><h3>${e(b.who)}</h3><ul class="c">${b.clues.map(c=>`<li>${e(c)}</li>`).join('')}</ul></div>`).join('')}</div></section>
-
-<section><h2><span class="n">2</span>Today's sales tool</h2>
-<div class="card tool"><div class="lvl">Tool #${P.tool.n}${P.tool.level>1?' · Level '+P.tool.level:''}</div><h3>${e(P.tool.name)}</h3>
-<p class="idea">${e(P.tool.idea)}</p>
-${P.tool.steps.map((s,i)=>`<div class="step"><span class="k">${i+1}</span><div><b>${e(s.t)}</b><br>${e(s.d)}</div></div>`).join('')}
-<div class="ex"><small>See it in action (a different object)</small>${e(P.tool.example)}</div></div></section>
-
-<section><h2><span class="n">3</span>Must-use tactics</h2>
-<p class="note">Tick each one when it's in your pitch.</p>
-${P.tactics.map((t,i)=>`<label class="chk${saved['t'+i]?' on':''}"><input type="checkbox" data-k="t${i}"${saved['t'+i]?' checked':''}><span><b>${e(t.t)}</b>${e(t.d)}</span></label>`).join('')}</section>
-
-<section><h2><span class="n">4</span>Recruit your team</h2>
-<p class="note">Your first sale today is to Isla and Leo. Each one who helps adds a team bonus.</p>
-<div class="card" style="margin-bottom:14px"><h3>🗣️ How to sell them on joining</h3><p>${e(P.team.pitch)}</p></div>
-<div class="two"><div class="card"><div class="who">⚽</div><h3>Isla's role</h3><p>${e(P.team.isla)}</p></div><div class="card"><div class="who">🐞</div><h3>Leo's role</h3><p>${e(P.team.leo)}</p></div></div></section>
-
-<section><h2><span class="n">5</span>Build your pitch</h2>
-<p class="note">Fill these in. They save on this device, so you can come back.</p>
-${P.plan.map((f,i)=>`<div class="field"><label for="p${i}">${e(f.k)}</label><small>${e(f.p)}</small><textarea id="p${i}" data-k="p${i}">${e(saved['p'+i]||'')}</textarea></div>`).join('')}</section>
-
-<section><h2><span class="n">6</span>Practice run</h2>
-<div class="card timer"><div class="t" id="t">${big?'5:00':'3:00'}</div>
-<button class="btn" id="go">Start</button><button class="btn s" id="rs">Reset</button>
-<p class="note" style="margin-top:10px">Practise once out loud before tonight. Even better: practise on Isla or Leo.</p></div></section>
-
-<section><h2><span class="n">7</span>How you get paid</h2>
-<div class="card"><ul class="c pay">
-<li><b>Name your price.</b> Say it clearly in your pitch, and say why it's fair.</li>
-<li><b>Mom and Dad each decide:</b> buy, make a counter-offer, or no deal.</li>
-<li><b>Every yes = real money</b> at the price you agree on.</li>
-<li><b>Team bonus:</b> extra money for each sibling who really helps. You decide how to share it with your team. Fair bosses keep their team.</li>
-<li><b>No deal?</b> Ask: "What would have made it a yes?" That answer is worth money next time.</li>
-</ul></div></section>
-
-<section><h2><span class="n">8</span>Your sales toolkit</h2>
-<p class="note">Every challenge adds a tool. Keep using the old ones too.</p>
-<div class="kit">${(D.kit||[]).map(k=>`<span class="${k===P.tool.name?'now':''}">🧰 ${e(k)}</span>`).join('')}</div></section>
-
-<footer>${e(P.footer||'Made for Dylan by Dad')}</footer>`;
+<div><span class="tag o">Sales Challenge #${M.n}</span><span class="tag">${big?'Big pitch · Thursday':'Quick pitch · Tuesday'}</span></div>
+<button class="obj" id="obj" aria-label="Spin">${M.emoji}</button><span class="tapme">← tap me</span>
+<h1>${P.title}</h1><div class="mission">${P.mission}</div>
+<div class="facts"><span>🎯 Sell: ${e(M.object)}</span><span>🕔 Tonight after school</span><span>⏱️ ${big?'5 minutes':'3 minutes'}</span><span>💰 Real money</span></div>`;
+let n=0;
+h+=sec(++n,'s-buy','Meet your buyers','Tap each card to reveal your clues.',`<div class="two">${P.buyers.map((b,i)=>flip('buyer'+i,
+`<div class="big">${b.emoji}</div><h3>${e(b.who)}</h3><div class="tap">Tap to reveal clues</div>`,
+`<div class="lbl">${e(b.who)}'s clues</div><ul>${b.clues.map(c=>`<li>${e(c)}</li>`).join('')}</ul>`)).join('')}</div>`);
+h+=sec(++n,'s-tool','Unlock today\'s tool','Unlock one step at a time. Read each one before the next.',`<div class="card tool"><div class="tl">🧰 Tool #${P.tool.n}${P.tool.level>1?' · Level '+P.tool.level:''}</div><h3>${e(P.tool.name)}</h3><p class="idea">${e(P.tool.idea)}</p><div id="steps"></div>
+<button class="unlock" id="unlock">🔓 Unlock step 1</button><div class="locked" id="locked"></div>
+<div id="exWrap">${flip('example',`<div class="big">🎬</div><h3>See it in action</h3><div class="tap">Tap to watch a pro (different object)</div>`,`<div class="lbl">How a pro does it</div><p style="font-size:16px">${e(P.tool.example)}</p>`)}</div></div>`);
+if(drills.length)h+=sec(++n,'s-drill','Spot the pro move','Which seller line is better? Pick one.',drills.map((d,i)=>`<div class="q" data-q="${i}"><h3>${e(d.q)}</h3>${d.opts.map((o,j)=>`<button class="say" data-j="${j}">“${e(o)}”</button>`).join('')}<div class="why"></div></div>`).join(''));
+h+=sec(++n,'s-tac','Must-use tactics','Tap each one when it\'s in your pitch.',P.tactics.map((t,i)=>`<button class="chk${S.xp['tac'+i]?' on':''}" data-tac="${i}"><span class="box">${S.xp['tac'+i]?'✓':''}</span><span><b>${e(t.t)}</b><span class="d">${e(t.d)}</span></span></button>`).join(''));
+const sib=[['isla','Isla','⚽',P.team.isla],['leo','Leo','🐞',P.team.leo]];
+h+=sec(++n,'s-team','Recruit your team','Your first sale today is to Isla and Leo.',`${flip('teampitch',`<div class="big">🗣️</div><h3>How to sell them on joining</h3><div class="tap">Tap for the secret</div>`,`<div class="lbl">Recruiting tip</div><p style="font-size:17px">${e(P.team.pitch)}</p>`)}
+<div class="two" style="margin-top:14px">${sib.map(([k,nm,em,role],i)=>`<div>${flip('role'+i,`<div class="big">${em}</div><h3>${nm}</h3><div class="tap">Tap for ${nm}'s role</div>`,`<div class="lbl">${nm}'s role</div><p style="font-size:16px">${e(role)}</p>`)}<button class="recruit${S.xp['team'+i]?' on':''}" data-team="${i}">${S.xp['team'+i]?'✅ '+nm+' is in!':'🤝 '+nm+' said yes!'}</button></div>`).join('')}</div>
+<div class="meter card"><div class="mt"><span>Team bonus</span><span id="bonusTxt">+0%</span></div><div class="track"><div class="fill" id="bonusFill"></div></div></div>`);
+h+=sec(++n,'s-plan','Build your pitch','One question at a time. It saves on this device.',`<div class="wiz"><div class="dots" id="dots"></div><div id="pane"></div>
+<div class="nav"><button class="btn s" id="prev">← Back</button><button class="btn" id="next">Next →</button></div></div>
+<div style="text-align:center;margin-top:14px"><button class="btn" id="showCue">🃏 Show my pitch cue card</button></div>`);
+h+=sec(++n,'s-pay','Payday calculator','Pick your price. See what you could earn tonight.',`<div class="card"><label style="font-weight:900;color:var(--ink)" for="price">My price</label>
+<input class="price" id="price" inputmode="decimal" placeholder="Type a number" value="${e(S.price||'')}">
+<div style="text-align:center"><div class="tagp" id="tagp">${e(S.price||'?')}</div></div>
+<div class="sum"><div><span>Dad buys</span><b id="s1">0</b></div><div><span>Mom buys</span><b id="s2">0</b></div><div><span>Team bonus (<span id="bp">0</span>%)</span><b id="s3">0</b></div><div class="tot"><span>If both say yes</span><span id="tot">0</span></div></div>
+<ul class="rules"><li><b>Mom and Dad each decide:</b> buy, counter-offer, or no deal.</li><li><b>Team bonus:</b> +25% for each sibling who really helps. You decide how to share it. Fair bosses keep their team.</li><li><b>No deal?</b> Ask: "What would have made it a yes?"</li></ul></div>`);
+h+=sec(++n,'s-prac','Practice run','Run it once out loud. Follow the colours.',`<div class="card timer"><div class="ring"><svg width="200" height="200"><circle cx="100" cy="100" r="88" stroke="var(--card2)" stroke-width="14" fill="none"/><circle id="arc" cx="100" cy="100" r="88" stroke="var(--orange)" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="553" stroke-dashoffset="0"/></svg><div class="t"><b id="tm">${Math.floor(dur/60)}:00</b><span id="ph">Ready?</span></div></div>
+<div class="phases" id="phases"><span>1 · Hook &amp; questions</span><span>2 · How it helps</span><span>3 · Price &amp; close</span></div>
+<button class="btn" id="go">▶ Start</button> <button class="btn s" id="rs">Reset</button></div>`);
+h+=sec(++n,'s-kit','Your sales toolkit','Every challenge adds a badge. Keep using the old ones too.',`<div class="kit">${(D.kit||[]).map(k=>`<span class="badge${k===P.tool.name?' now':''}">🏅 ${e(k)}</span>`).join('')}</div>
+<div class="ready" id="ready">🏆 100% ready! Go win that pitch tonight.</div>`);
+h+=`<footer>${e(P.footer||'Made for Dylan by Dad')}</footer>`;
 document.getElementById('app').innerHTML=h;
-document.querySelectorAll('input[type=checkbox]').forEach(c=>c.onchange=()=>{saved[c.dataset.k]=c.checked;c.closest('.chk').classList.toggle('on',c.checked);save()});
-document.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{saved[t.dataset.k]=t.value;save()});
-let total=big?300:180,left=total,iv=null;const T=document.getElementById('t'),G=document.getElementById('go');
-const show=()=>{T.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};
-G.onclick=()=>{if(iv){clearInterval(iv);iv=null;G.textContent='Start';return}G.textContent='Pause';iv=setInterval(()=>{left--;show();if(left<=0){clearInterval(iv);iv=null;G.textContent='Start';T.textContent='Time!'}},1000)};
-document.getElementById('rs').onclick=()=>{clearInterval(iv);iv=null;left=total;G.textContent='Start';show()};
+const $=id=>document.getElementById(id);
+// section done checks
+const doneMap={'s-buy':['buyer0','buyer1'],'s-tool':[...P.tool.steps.map((_,i)=>'step'+i),'example'],'s-drill':drills.map((_,i)=>'drill'+i),'s-tac':P.tactics.map((_,i)=>'tac'+i),'s-team':['team0','team1'],'s-plan':[...P.plan.map((_,i)=>'plan'+i),'cue'],'s-pay':['price'],'s-prac':['practice'],'s-kit':[]};
+function checkDone(){document.querySelectorAll('[data-done]').forEach(d=>{const ks=doneMap[d.dataset.done]||[];d.classList.toggle('on',ks.length>0&&ks.every(k=>S.xp[k]))})}
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('section').forEach(s=>io.observe(s));
+// hero
+$('obj').onclick=ev=>{const o=$('obj');o.classList.remove('spin');void o.offsetWidth;o.classList.add('spin');confetti(30,ev.clientX,ev.clientY);setTimeout(()=>o.classList.remove('spin'),800)};
+// flips
+document.addEventListener('click',ev=>{const f=ev.target.closest('[data-flip]');if(!f)return;f.classList.toggle('on');const id=f.dataset.flip;S.f[id]=1;save();
+if(id.startsWith('buyer'))earn(id,'clue found');if(id==='example')earn('example','pro move seen')});
+// steps
+let shown=0;const ST=P.tool.steps;S.steps=S.steps||0;
+function addStep(i,anim){const s=ST[i];const d=document.createElement('div');d.className='step';if(!anim)d.style.animation='none';d.innerHTML=`<span class="k">${i+1}</span><div><b>${e(s.t)}</b><br>${e(s.d)}</div>`;$('steps').appendChild(d)}
+function stepUI(){const u=$('unlock');if(shown>=ST.length){u.style.display='none';$('locked').textContent='';$('exWrap').classList.add('show')}else{u.textContent='🔓 Unlock step '+(shown+1);$('locked').textContent=(ST.length-shown)+' step'+(ST.length-shown>1?'s':'')+' still locked'}}
+for(;shown<S.steps;shown++)addStep(shown,false);stepUI();
+$('unlock').onclick=ev=>{addStep(shown,true);earn('step'+shown,'step unlocked');shown++;S.steps=shown;save();stepUI();if(shown>=ST.length)confetti(30,ev.clientX,ev.clientY)};
+// drills
+document.querySelectorAll('.q').forEach(q=>{const i=+q.dataset.q,d=drills[i];let tried=false;
+q.querySelectorAll('.say').forEach(b=>b.onclick=ev=>{if(q.dataset.ok)return;const j=+b.dataset.j;if(j===d.a){b.classList.add('right');q.dataset.ok=1;const w=q.querySelector('.why');w.innerHTML='✅ '+e(d.why);w.classList.add('show');
+if(!tried){earn('drill'+i,'pro move!');confetti(25,ev.clientX,ev.clientY)}else{S.xp['drill'+i]=10;save();hud(true);toast('+10 XP · got it')}}else{tried=true;b.classList.remove('wrong');void b.offsetWidth;b.classList.add('wrong');toast('Not quite. Try the other one!')}})});
+// tactics
+document.querySelectorAll('[data-tac]').forEach(b=>b.onclick=ev=>{const k='tac'+b.dataset.tac;if(S.xp[k])return;b.classList.add('on');b.querySelector('.box').textContent='✓';earn(k,'tactic ready')});
+// team
+function bonus(){const c=(S.xp.team0?1:0)+(S.xp.team1?1:0);$('bonusTxt').textContent='+'+(c*25)+'%';$('bonusFill').style.width=(c*50)+'%';pay()}
+document.querySelectorAll('[data-team]').forEach(b=>b.onclick=ev=>{const i=+b.dataset.team,k='team'+i;if(S.xp[k])return;b.classList.add('on');b.textContent='✅ '+sib[i][1]+' is in!';earn(k,sib[i][1]+' recruited');confetti(40,ev.clientX,ev.clientY);bonus()});
+// wizard
+S.p=S.p||{};let w=0;const PL=P.plan;
+function wiz(){$('dots').innerHTML=PL.map((_,i)=>`<i class="${i===w?'on':(S.p[i]||'').trim()?'fillx':''}"></i>`).join('');
+const f=PL[w];$('pane').innerHTML=`<div class="pane"><div class="qk">Question ${w+1} of ${PL.length}</div><label for="ta">${e(f.k)}</label><small>${e(f.p)}</small><textarea id="ta" placeholder="Type your idea...">${e(S.p[w]||'')}</textarea></div>`;
+$('ta').oninput=ev=>{S.p[w]=ev.target.value;save();if(ev.target.value.trim().length>=3)earn('plan'+w);$('dots').children[w].className='on'};
+$('prev').disabled=w===0;$('next').textContent=w===PL.length-1?'Finish 🎉':'Next →'}
+$('prev').onclick=()=>{if(w>0){w--;wiz()}};
+$('next').onclick=ev=>{if(w<PL.length-1){w++;wiz()}else{confetti(50,ev.clientX,ev.clientY);openCue()}};wiz();
+function openCue(){$('cue').innerHTML=`<h3>🃏 My pitch: ${e(M.object)}</h3>${PL.map((f,i)=>`<div class="it"><b>${e(f.k)}</b><p class="${(S.p[i]||'').trim()?'':'empty'}">${e((S.p[i]||'').trim()||'(not filled in yet)')}</p></div>`).join('')}
+${S.price?`<div class="it"><b>My price</b><p>${e(S.price)}</p></div>`:''}<button class="btn" id="closeCue" style="width:100%">Close</button>`;
+$('ov').classList.add('show');$('closeCue').onclick=()=>$('ov').classList.remove('show');earn('cue','cue card made')}
+$('showCue').onclick=openCue;$('ov').onclick=ev=>{if(ev.target.id==='ov')$('ov').classList.remove('show')};
+// payday
+function count(el,to){const from=parseFloat(el.dataset.v||0);el.dataset.v=to;const t0=performance.now();const fmt=v=>(Math.round(v*100)/100).toLocaleString();
+(function step(t){const k=Math.min(1,(t-t0)/500);el.textContent=fmt(from+(to-from)*k);if(k<1)requestAnimationFrame(step)})(t0)}
+function pay(){const v=parseFloat(String(S.price||'').replace(/[^0-9.]/g,''))||0,c=(S.xp.team0?1:0)+(S.xp.team1?1:0),b=2*v*.25*c;
+$('bp').textContent=c*25;count($('s1'),v);count($('s2'),v);count($('s3'),b);count($('tot'),2*v+b)}
+$('price').oninput=ev=>{S.price=ev.target.value;save();$('tagp').textContent=ev.target.value||'?';const tg=$('tagp');tg.style.animation='none';void tg.offsetWidth;tg.style.animation='';pay();if(parseFloat(ev.target.value)>0)earn('price','price set')};
+bonus();
+// timer
+let left=dur,iv=null;const arc=$('arc'),PH=['Hook & questions','How it helps','Price & close'];
+function tick(){$('tm').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');arc.style.strokeDashoffset=553*(1-left/dur);
+const r=1-left/dur,p=r<.4?0:r<.8?1:2;$('ph').textContent=left<=0?'Time! 🎉':PH[p];[...$('phases').children].forEach((s,i)=>s.classList.toggle('on',i===p&&iv!==null));
+arc.style.stroke=p===0?'var(--blue)':p===1?'var(--orange)':'var(--green)'}
+$('go').onclick=()=>{if(iv){clearInterval(iv);iv=null;$('go').textContent='▶ Start';tick();return}if(left<=0)left=dur;$('go').textContent='⏸ Pause';
+iv=setInterval(()=>{left--;tick();if(left<=0){clearInterval(iv);iv=null;$('go').textContent='▶ Again';tick();earn('practice','practice done!');confetti(80)}},1000);tick()};
+$('rs').onclick=()=>{clearInterval(iv);iv=null;left=dur;$('go').textContent='▶ Start';tick()};
+tick();hud(false);
 </script></body></html>

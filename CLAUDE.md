@@ -93,6 +93,7 @@ A separate run from the daily report. Dylan gets an everyday object from home to
    - `tactics`: 3–4 must-use tactics. One is always naming a price and asking for the yes.
    - `team`: how to sell Isla and Leo on joining, plus a fitting role for each. Isla likes cooking, soccer and design jobs. Leo likes insects, attention and big moments, and is only just learning to read, so give him no reading.
    - `plan`: 5–7 prompts that build his pitch.
+   - `drills`: exactly 3 "Spot the pro move" questions about today's tool. Each has a short buyer moment `q`, two seller lines in `opts` (one pro, one weak), `a` (0 or 1, varied), and a one-sentence `why`. Set them in a home moment with Mom or Dad, but don't script his whole pitch.
    - Follow the Writing rules. Money stays kid-sized and honest: no fake urgency, no tricks, no gambling.
 4. **Build:** `python3 tools/build_sales.py sales/content/<file>.json`. Fix the file and rebuild if it reports a problem.
 5. **Record:** append `{"date","n","object","tool"}` to `data/sales.json` → `done`. Commit with `Sales Challenge #<n>: <title_plain>` and push to `main`.
