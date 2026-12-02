@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__ · Sales Challenge</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10243D;--card:#1A3252;--card2:#23406A;--ink:#FFFFFF;--text:#D6DCE6;--mute:#93A3BA;--orange:#E08A4B;--blue:#5AA9E6;--green:#4CC38A;--line:rgba(255,255,255,.12)}
+:root[data-theme="light"]{--bg:#F5F7FB;--card:#FFFFFF;--card2:#EAF1FA;--ink:#10243D;--text:#2B3A50;--mute:#627089;--line:rgba(16,36,61,.12)}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#F5F7FB;--card:#FFFFFF;--card2:#EAF1FA;--ink:#10243D;--text:#2B3A50;--mute:#627089;--line:rgba(16,36,61,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Nunito,system-ui,sans-serif;font-size:18px;line-height:1.55}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 80px}
+a.back{display:inline-block;margin-bottom:14px;color:var(--blue);font-weight:800;font-size:15px;text-decoration:none}
+.tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);background:var(--card);padding:5px 12px;border-radius:20px}
+.tag.o{color:#10243D;background:var(--orange)}
+.obj{font-size:64px;line-height:1;margin:18px 0 4px}
+h1{color:var(--ink);font-size:34px;line-height:1.15;font-weight:900;margin:8px 0 10px}
+h1 .hl{color:var(--orange)}
+.mission{background:var(--card);border-left:6px solid var(--orange);border-radius:14px;padding:16px 20px;font-size:20px;font-weight:800;color:var(--ink);line-height:1.4}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.facts span{background:var(--card);border-radius:10px;padding:6px 12px;font-size:15px;font-weight:800;color:var(--ink)}
+section{margin-top:34px}
+h2{color:var(--ink);font-size:24px;font-weight:900;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--orange);color:#10243D;width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+.note{color:var(--mute);font-size:15px;margin-bottom:12px}
+.card{background:var(--card);border-radius:16px;padding:18px 20px}
+.two{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.who{font-size:28px;line-height:1}
+.card h3{color:var(--ink);font-size:20px;font-weight:900;margin:6px 0 8px}
+ul.c{padding-left:20px} ul.c li{margin-bottom:6px;font-size:17px}
+.tool{background:linear-gradient(135deg,var(--card),var(--card2));border:2px solid var(--orange)}
+.tool .lvl{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.tool h3{font-size:24px}
+.tool .idea{font-weight:800;color:var(--ink);margin-bottom:12px}
+.step{display:flex;gap:12px;margin-top:12px}
+.step .k{flex:none;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#10243D;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:15px}
+.step b{color:var(--ink)}
+.ex{margin-top:16px;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:16px}
+.ex small{display:block;color:var(--blue);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.chk{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:10px;cursor:pointer;border:2px solid transparent}
+.chk input{width:22px;height:22px;accent-color:var(--green);flex:none;margin-top:3px}
+.chk b{color:var(--ink);display:block}
+.chk.on{border-color:var(--green)}
+.field{margin-bottom:14px}
+.field label{display:block;color:var(--ink);font-weight:800;margin-bottom:2px}
+.field small{display:block;color:var(--mute);font-size:15px;margin-bottom:6px}
+textarea{width:100%;min-height:70px;border-radius:12px;border:2px solid var(--line);background:var(--card2);color:var(--ink);font:inherit;font-size:16px;padding:10px 12px}
+textarea:focus{outline:none;border-color:var(--blue)}
+.timer{text-align:center}
+.timer .t{font-size:56px;font-weight:900;color:var(--ink);font-variant-numeric:tabular-nums}
+.btn{font:inherit;font-weight:900;font-size:17px;border:none;border-radius:12px;padding:12px 20px;cursor:pointer;background:var(--orange);color:#10243D;margin:4px}
+.btn.s{background:var(--card2);color:var(--ink)}
+.pay li{margin-bottom:8px}
+.pay b{color:var(--ink)}
+.kit{display:flex;flex-wrap:wrap;gap:8px}
+.kit span{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:6px 12px;font-size:15px;font-weight:800;color:var(--ink)}
+.kit span.now{border-color:var(--orange)}
+footer{margin-top:44px;text-align:center;color:var(--mute);font-size:14px}
+</style></head><body><div class="wrap" id="app"></div>
+<script>
+const D=/*__DATA__*/;
+const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=D.page, M=D.meta, KEY='sales-'+M.date+'-'+M.slug;
+let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(_){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(_){}};
+const big=M.day==='big';
+let h=`<a class="back" href="./">← All sales challenges</a>
+<div><span class="tag o">Sales Challenge #${M.n}</span> <span class="tag">${big?'Big pitch · Thursday':'Quick pitch · Tuesday'}</span></div>
+<div class="obj">${M.emoji}</div>
+<h1>${P.title}</h1>
+<div class="mission">${P.mission}</div>
+<div class="facts"><span>🎯 Sell: ${e(M.object)}</span><span>🕔 Pitch: tonight after school</span><span>⏱️ ${big?'5 minutes':'3 minutes'}</span><span>💰 Real money</span></div>
+
+<section><h2><span class="n">1</span>Meet your buyers</h2>
+<p class="note">Clues about what each buyer cares about. A great seller uses them.</p>
+<div class="two">${P.buyers.map(b=>`<div class="card"><div class="who">${b.emoji}</div><h3>${e(b.who)}</h3><ul class="c">${b.clues.map(c=>`<li>${e(c)}</li>`).join('')}</ul></div>`).join('')}</div></section>
+
+<section><h2><span class="n">2</span>Today's sales tool</h2>
+<div class="card tool"><div class="lvl">Tool #${P.tool.n}${P.tool.level>1?' · Level '+P.tool.level:''}</div><h3>${e(P.tool.name)}</h3>
+<p class="idea">${e(P.tool.idea)}</p>
+${P.tool.steps.map((s,i)=>`<div class="step"><span class="k">${i+1}</span><div><b>${e(s.t)}</b><br>${e(s.d)}</div></div>`).join('')}
+<div class="ex"><small>See it in action (a different object)</small>${e(P.tool.example)}</div></div></section>
+
+<section><h2><span class="n">3</span>Must-use tactics</h2>
+<p class="note">Tick each one when it's in your pitch.</p>
+${P.tactics.map((t,i)=>`<label class="chk${saved['t'+i]?' on':''}"><input type="checkbox" data-k="t${i}"${saved['t'+i]?' checked':''}><span><b>${e(t.t)}</b>${e(t.d)}</span></label>`).join('')}</section>
+
+<section><h2><span class="n">4</span>Recruit your team</h2>
+<p class="note">Your first sale today is to Isla and Leo. Each one who helps adds a team bonus.</p>
+<div class="card" style="margin-bottom:14px"><h3>🗣️ How to sell them on joining</h3><p>${e(P.team.pitch)}</p></div>
+<div class="two"><div class="card"><div class="who">⚽</div><h3>Isla's role</h3><p>${e(P.team.isla)}</p></div><div class="card"><div class="who">🐞</div><h3>Leo's role</h3><p>${e(P.team.leo)}</p></div></div></section>
+
+<section><h2><span class="n">5</span>Build your pitch</h2>
+<p class="note">Fill these in. They save on this device, so you can come back.</p>
+${P.plan.map((f,i)=>`<div class="field"><label for="p${i}">${e(f.k)}</label><small>${e(f.p)}</small><textarea id="p${i}" data-k="p${i}">${e(saved['p'+i]||'')}</textarea></div>`).join('')}</section>
+
+<section><h2><span class="n">6</span>Practice run</h2>
+<div class="card timer"><div class="t" id="t">${big?'5:00':'3:00'}</div>
+<button class="btn" id="go">Start</button><button class="btn s" id="rs">Reset</button>
+<p class="note" style="margin-top:10px">Practise once out loud before tonight. Even better: practise on Isla or Leo.</p></div></section>
+
+<section><h2><span class="n">7</span>How you get paid</h2>
+<div class="card"><ul class="c pay">
+<li><b>Name your price.</b> Say it clearly in your pitch, and say why it's fair.</li>
+<li><b>Mom and Dad each decide:</b> buy, make a counter-offer, or no deal.</li>
+<li><b>Every yes = real money</b> at the price you agree on.</li>
+<li><b>Team bonus:</b> extra money for each sibling who really helps. You decide how to share it with your team. Fair bosses keep their team.</li>
+<li><b>No deal?</b> Ask: "What would have made it a yes?" That answer is worth money next time.</li>
+</ul></div></section>
+
+<section><h2><span class="n">8</span>Your sales toolkit</h2>
+<p class="note">Every challenge adds a tool. Keep using the old ones too.</p>
+<div class="kit">${(D.kit||[]).map(k=>`<span class="${k===P.tool.name?'now':''}">🧰 ${e(k)}</span>`).join('')}</div></section>
+
+<footer>${e(P.footer||'Made for Dylan by Dad')}</footer>`;
+document.getElementById('app').innerHTML=h;
+document.querySelectorAll('input[type=checkbox]').forEach(c=>c.onchange=()=>{saved[c.dataset.k]=c.checked;c.closest('.chk').classList.toggle('on',c.checked);save()});
+document.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{saved[t.dataset.k]=t.value;save()});
+let total=big?300:180,left=total,iv=null;const T=document.getElementById('t'),G=document.getElementById('go');
+const show=()=>{T.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};
+G.onclick=()=>{if(iv){clearInterval(iv);iv=null;G.textContent='Start';return}G.textContent='Pause';iv=setInterval(()=>{left--;show();if(left<=0){clearInterval(iv);iv=null;G.textContent='Start';T.textContent='Time!'}},1000)};
+document.getElementById('rs').onclick=()=>{clearInterval(iv);iv=null;left=total;G.textContent='Start';show()};
+</script></body></html>

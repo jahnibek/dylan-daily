@@ -81,6 +81,44 @@ Once a week, a report that makes Dylan think hard. Each one is built around one 
 - **Think** is an open puzzle or "what if" question with no single right answer.
 - Check every calculation and answer twice before building.
 
+## Sales Challenge (Tuesday and Thursday, a second email)
+
+A separate run from the daily report. Dylan gets an everyday object from home to sell to Mom and Dad that evening after school, in English, for real money. He earns a team bonus if Isla (8) and Leo (5) help. Each challenge teaches one sales tool, in the order of `data/sales.json` → `tools`.
+
+1. **Sync.** Pull the latest `origin/main` first. The daily report may have pushed a few minutes earlier.
+2. **Pick.** Challenge number `n` = number of entries in `data/sales.json` → `done` + 1. The tool is `tools[(n-1) % 12]`. On the second pass, the level is 2: harder steps and tactics that also reuse earlier tools. Pick a new, safe everyday object found in any home that isn't in `done`, for example a spoon, a sock, a cushion, a rubber band, a cup, an umbrella, a book or a towel. Nothing sharp, electric, valuable or dangerous. Tuesday is `day: "quick"` (a 3-minute pitch). Thursday is `day: "big"` (5 minutes, with a prop, poster or slide).
+3. **Write** `sales/content/YYYY-MM-DD-<slug>.json` (Almaty date), copying the shape of `sales/content/2026-12-03-sell-me-this-pen.json`. If a file for today already exists, use it and don't write a new one.
+   - `buyers`: Dad and Mom, each with 2–3 clues. Phrase most clues as "Find out: …" questions. Don't invent facts about the parents.
+   - `tool`: the tool's name and idea from `data/sales.json`. Give 3–5 steps and an example that uses a *different* object, so he has to do the thinking.
+   - `tactics`: 3–4 must-use tactics. One is always naming a price and asking for the yes.
+   - `team`: how to sell Isla and Leo on joining, plus a fitting role for each. Isla likes cooking, soccer and design jobs. Leo likes insects, attention and big moments, and is only just learning to read, so give him no reading.
+   - `plan`: 5–7 prompts that build his pitch.
+   - Follow the Writing rules. Money stays kid-sized and honest: no fake urgency, no tricks, no gambling.
+4. **Build:** `python3 tools/build_sales.py sales/content/<file>.json`. Fix the file and rebuild if it reports a problem.
+5. **Record:** append `{"date","n","object","tool"}` to `data/sales.json` → `done`. Commit with `Sales Challenge #<n>: <title_plain>` and push to `main`.
+6. **Check it's live** (as in the Daily run), at `https://jahnibek.github.io/dylan-daily/sales/<file>.html`.
+7. **Email Dylan** at dylan.jahnibek@gmail.com:
+   - Subject: `Today's Sales Challenge`
+   - Body:
+     ```
+     Good morning, Tatosha!
+     Today's Sales Challenge: sell <OBJECT> to Mom and Dad tonight after school. Get Isla and Leo on your team for a bonus!
+
+     [Open today's challenge →]  (the challenge link)
+
+     Love you,
+     Dad.
+     ```
+   - Send plain text (the full URL on its own line) plus HTML with the same orange button styling as the daily email.
+8. **Email the Parent Buyer Card** to aoginvestments@gmail.com only, never to Dylan. Subject: `Parent Buyer Card: Sales Challenge #<n> (<object>)`. Short HTML (Arial 16px, #1A2433) with these parts:
+   - **What he learned today:** the tool in one line, plus the tactics he must use.
+   - **Your objections:** 2 for Dad and 2 for Mom, realistic for this object and this tool, getting harder over time. Add one line on what a great answer to each would sound like.
+   - **Score it (0–2 each):** hook or questions, used today's tool, benefits over features, handled your objection, named a price and asked for the yes. The total is out of 10.
+   - **Pay:** buy at his price, make a counter-offer, or no deal. Team bonus: +25% of the agreed price for each sibling who really helped. Dylan decides how to share it. If there's no deal, tell him what would have made it a yes.
+   - **Tonight's tip:** one line on how to coach without giving him the answer.
+   - The card is never committed. The repo is public, and Dylan could read it.
+9. **If anything fails,** don't email Dylan a broken link. Email aoginvestments@gmail.com with the subject `Dylan Sales Challenge: today's run failed` and one or two lines on what went wrong.
+
 ## Writing rules (age 13)
 
 - Aim for a grade 6–7 reading level. Keep sentences under about 15 words, use everyday words, and explain any jargon in "Words to know".
@@ -107,3 +145,4 @@ Once a week, a report that makes Dylan think hard. Each one is built around one 
 - `content/`: one JSON file per report, which is the source of each page.
 - `reports/`: the generated pages.
 - `data/topics.json`: the topic queue and the done list.
+- `tools/sales_template.html`, `tools/build_sales.py`, `sales/content/`, `sales/`, `data/sales.json`: the Sales Challenge (see above).

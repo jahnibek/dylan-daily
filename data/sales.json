@@ -1,0 +1,73 @@
+{
+ "rules": "Sales Challenge runs Tuesday and Thursday. Each challenge teaches the next tool in `tools` (cycle back to the start after the last one, as a harder 'level 2' version) and uses a new everyday object found at home that is not in `done`. Tuesday = quick pitch (3 minutes). Thursday = big pitch (5 minutes, with a prop, poster or slide). Both are pitched that evening after school, in English.",
+ "tools": [
+  {
+   "n": 1,
+   "name": "Ask before you tell",
+   "idea": "Find out what the buyer needs before you say anything about your product."
+  },
+  {
+   "n": 2,
+   "name": "Features vs benefits",
+   "idea": "People don't buy what a thing is. They buy what it does for them."
+  },
+  {
+   "n": 3,
+   "name": "The 10-second hook",
+   "idea": "Win attention in the first 10 seconds with a question, a surprise or a mini-show."
+  },
+  {
+   "n": 4,
+   "name": "Tell a before-and-after story",
+   "idea": "Show life without your product, then life with it."
+  },
+  {
+   "n": 5,
+   "name": "Show, don't tell",
+   "idea": "A live demo beats a hundred words."
+  },
+  {
+   "n": 6,
+   "name": "Handle the 'no'",
+   "idea": "An objection is a question in disguise. Agree, explain, then check."
+  },
+  {
+   "n": 7,
+   "name": "Smart pricing",
+   "idea": "Pick your price on purpose and explain why it is fair."
+  },
+  {
+   "n": 8,
+   "name": "Social proof",
+   "idea": "People trust what other people already like. Bring a happy customer."
+  },
+  {
+   "n": 9,
+   "name": "Ask for the yes",
+   "idea": "Many sellers never actually ask. Close with a clear question."
+  },
+  {
+   "n": 10,
+   "name": "Know your buyer",
+   "idea": "Mom and Dad want different things. Change your pitch for each one."
+  },
+  {
+   "n": 11,
+   "name": "Make it urgent and special",
+   "idea": "Give a real reason to decide today, honestly."
+  },
+  {
+   "n": 12,
+   "name": "The full pitch",
+   "idea": "Put every tool together into one great presentation."
+  }
+ ],
+ "done": [
+  {
+   "date": "2026-12-03",
+   "n": 1,
+   "object": "a pen",
+   "tool": "Ask before you tell"
+  }
+ ]
+}

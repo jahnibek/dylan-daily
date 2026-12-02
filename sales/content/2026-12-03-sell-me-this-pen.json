@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "date": "2026-12-03",
+  "n": 1,
+  "slug": "sell-me-this-pen",
+  "emoji": "🖊️",
+  "object": "a pen from home",
+  "title_plain": "Sell me this pen",
+  "day": "big",
+  "teaser": "The most famous sales test in the world. Your first tool: ask before you tell."
+ },
+ "page": {
+  "title": "Sell me <span class=\"hl\">this pen</span>",
+  "mission": "Find any pen at home. Tonight, sell it to Mom and Dad. The twist: the best sellers talk less and ask more.",
+  "buyers": [
+   {"who": "Dad", "emoji": "👨‍💼", "clues": [
+    "Find out: when did Dad last need a pen and couldn't find one?",
+    "Find out: what does Dad write by hand, and where?",
+    "Dad likes things that are simple and just work."
+   ]},
+   {"who": "Mom", "emoji": "👩", "clues": [
+    "Find out: where in the house does Mom most often need a pen?",
+    "Find out: what does she write: lists, cards, notes for school?",
+    "Mom likes things that make the family's day easier."
+   ]}
+  ],
+  "tool": {
+   "n": 1,
+   "level": 1,
+   "name": "Ask before you tell",
+   "idea": "Find out what the buyer needs before you say anything about your product.",
+   "steps": [
+    {"t": "Start with a question, not a speech", "d": "Most people start with 'This pen is amazing.' Pros start with 'When did you last use a pen?'"},
+    {"t": "Dig for the problem", "d": "Ask follow-ups like 'What happened when you couldn't find one?' A real problem is what makes people buy."},
+    {"t": "Repeat it back", "d": "Say 'So you need something that's always there when you need it.' Now they feel understood."},
+    {"t": "Only now, show how it helps", "d": "Connect the pen to exactly the problem they told you. Their words, not yours."}
+   ],
+   "example": "Selling a water bottle to a tennis player: 'What happens when you get thirsty in a long match?' 'I run to the fountain and lose focus.' 'So you need water right by your bag, cold for three sets?' Then show the bottle."
+  },
+  "tactics": [
+   {"t": "Ask at least 3 questions first", "d": "Before you say one good thing about the pen, ask three questions."},
+   {"t": "Use their words", "d": "Repeat one thing Mom or Dad said, word for word, when you explain how the pen helps."},
+   {"t": "Bring a prop", "d": "It's a big pitch. Make a poster, a mini 'ad' or a demo, like writing their name in your best letters."},
+   {"t": "Say your price and ask for the yes", "d": "End with: 'It's ___. Would you like to buy it?' Then stop talking and wait."}
+  ],
+  "team": {
+   "pitch": "Don't order them. Sell them! Ask Isla and Leo what they'd like to do, tell them it's a show for Mom and Dad, and say they get a share of the team bonus.",
+   "isla": "The designer. She makes the poster or a fancy price tag for the pen. Or she plays the 'happy customer' who already loves it.",
+   "leo": "The opener. He walks in holding the pen high and shouts a big line, like 'Ladies and gentlemen, the pen of the year!'"
+  },
+  "plan": [
+   {"k": "My 3 questions for Dad", "p": "What will you ask to find his pen problem?"},
+   {"k": "My 3 questions for Mom", "p": "Her questions can be different from Dad's."},
+   {"k": "What problem do I think they'll say?", "p": "Guess now. Then listen tonight. Were you right?"},
+   {"k": "How the pen solves it", "p": "One or two sentences using their words."},
+   {"k": "My price and why it's fair", "p": "Pick a number on purpose. What makes it worth it?"},
+   {"k": "My closing question", "p": "The exact words you'll use to ask for the yes."},
+   {"k": "Team plan", "p": "What will Isla and Leo do, and how will you share the bonus?"}
+  ],
+  "footer": "Made for Dylan by Dad · Sales Challenge #1"
+ }
+}
