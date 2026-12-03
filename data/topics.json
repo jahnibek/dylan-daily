@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "skills",
-   "subject": "Learn how to sell",
-   "angle": "How to sell something you made: listen to people, solve a real problem and be honest, from lemonade stands to game items made with permission"
-  },
-  {
    "category": "howitworks",
    "subject": "How rockets reach space",
    "angle": "How rockets push off, and how SpaceX lands boosters to reuse them"
@@ -666,6 +661,10 @@
   {
    "date": "2026-12-02",
    "subject": "Minecraft / Mojang"
+  },
+  {
+   "date": "2026-12-03",
+   "subject": "Learn how to sell"
   }
  ]
 }
