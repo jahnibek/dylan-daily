@@ -99,7 +99,7 @@ A separate run from the daily report. Dylan gets an everyday object from home to
 5. **Record:** append `{"date","n","object","tool"}` to `data/sales.json` → `done`. Commit with `Sales Challenge #<n>: <title_plain>` and push to `main`.
 6. **Check it's live** (as in the Daily run), at `https://jahnibek.github.io/dylan-daily/sales/<file>.html`.
 7. **Email Dylan** at dylan.jahnibek@gmail.com:
-   - Subject: `Today's Sales Challenge`
+   - Subject: `Your $$ Sales Project`
    - Body:
      ```
      Good morning, Tatosha!
@@ -112,7 +112,7 @@ A separate run from the daily report. Dylan gets an everyday object from home to
      Dad.
      ```
    - Send plain text (the full URL on its own line) plus HTML with the same orange button styling as the daily email.
-8. **Email the Parent Buyer Card** to aoginvestments@gmail.com only, never to Dylan. Subject: `Parent Buyer Card: Sales Challenge #<n> (<object>)`. Short HTML (Arial 16px, #1A2433) with these parts:
+8. **Email the Parent Buyer Card** to the parents only (addresses are in the scheduled task, not here), never to Dylan. Subject: `Dylan’s Sales Challenge`. Short HTML (Arial 16px, #1A2433) with these parts:
    - **What he learned today:** the tool in one line, plus the tactics he must use.
    - **Your objections:** 2 for Dad and 2 for Mom, realistic for this object and this tool, getting harder over time. Add one line on what a great answer to each would sound like.
    - **Score it (0–2 each):** hook or questions, used today's tool, benefits over features, handled your objection, named a price and asked for the yes. The total is out of 10.
