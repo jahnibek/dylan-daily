@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-12-04",
+  "slug": "how-rockets-reach-space",
+  "category": "howitworks",
+  "emoji": "🚀",
+  "title_plain": "How rockets reach space and land back on Earth",
+  "teaser": "Rockets push gas down to fly up, and some boosters land themselves."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How rockets reach space and <span class=\"hl\">land back on Earth</span>",
+  "sub": "The science behind rockets and reusable boosters",
+  "bigIdea": "A rocket flies by shooting hot gas down so hard that the gas pushes it up. Today, SpaceX boosters even <span class=\"hl\">fly back and land themselves</span> so they can fly again.",
+  "cards": [
+   {
+    "emo": "🎈",
+    "title": "Push down to go up",
+    "front": "A rocket has no wings to grab the air. So what lifts it?",
+    "back": "Newton's third law: every push has an equal push back. The engines blast hot gas downward, and the gas pushes the rocket upward.",
+    "tryit": "Blow up a balloon, don't tie it, and let go. Watch which way the air goes and which way the balloon goes."
+   },
+   {
+    "emo": "🛢️",
+    "title": "It brings its own oxygen",
+    "front": "Fire needs oxygen. Space has no air. So how do rocket engines keep burning up there?",
+    "back": "Rockets carry their own oxygen in tanks, as a super-cold liquid. Falcon 9 mixes liquid oxygen with a kind of kerosene. No air needed!",
+    "tryit": "Sit on a rolling chair and throw a heavy cushion forward. Which way do you roll? That's a rocket throwing what it carries."
+   },
+   {
+    "emo": "🌍",
+    "title": "Fast sideways, not just up",
+    "front": "Space starts about 100 km up. Why doesn't a satellite just fall back down?",
+    "back": "It does fall! But it flies sideways at about 28,000 km/h. It falls so fast around the curve that it keeps missing Earth.",
+    "tryit": "Gently toss a tennis ball, then toss it harder. See how much farther it lands. Imagine throwing it past the horizon."
+   },
+   {
+    "emo": "✂️",
+    "title": "Drop what you don't need",
+    "front": "Why do big rockets split into pieces on the way up?",
+    "back": "Empty tanks are dead weight. Falcon 9's first stage, the booster, fires nine engines for under three minutes. Then it drops away, and a smaller stage finishes the trip.",
+    "tryit": "Build a two-part LEGO rocket that splits apart with one click. Which part is heavier?"
+   },
+   {
+    "emo": "🎯",
+    "title": "Landing on its tail",
+    "front": "SpaceX first tried parachutes to save boosters, and it failed. So how does a 41-metre booster come back now?",
+    "back": "It flips, fires engines to slow down, then fires again to touch down gently. First success: December 2015. By 2026, one booster had flown 37 times!",
+    "tryit": "Drop a marker from a small height so it lands standing up. Count how many tries it takes."
+   }
+  ],
+  "words": [
+   {"w": "Thrust", "d": "The push from a rocket engine that moves the rocket forward."},
+   {"w": "Newton's third law", "d": "Every push creates an equal push back in the opposite direction."},
+   {"w": "Orbit", "d": "A path around a planet, falling around it without hitting it."},
+   {"w": "Stage", "d": "One section of a rocket, with its own engines and fuel tanks."},
+   {"w": "Booster", "d": "The big first stage that lifts the rocket off the ground."}
+  ],
+  "quiz": [
+   {
+    "q": "What actually pushes a rocket upward?",
+    "opts": ["Air flowing over its wings", "The hot gas it blasts downward", "Magnets under the launch pad"],
+    "a": 1,
+    "hint": "Think about the balloon you let go. What came out, and which way?",
+    "why": "The engines push gas down, and the gas pushes the rocket up: Newton's third law."
+   },
+   {
+    "q": "Why can a rocket engine keep working in space with no air?",
+    "opts": ["It carries its own oxygen", "It runs on sunlight", "Space has hidden air pockets"],
+    "a": 0,
+    "hint": "Fire always needs one thing. Where could the rocket keep it?",
+    "why": "Rockets carry liquid oxygen in tanks, so they don't need air from outside."
+   },
+   {
+    "q": "What keeps a satellite from falling back to Earth?",
+    "opts": ["There is no gravity in space", "It hangs from the space station", "It moves sideways so fast it keeps falling around Earth"],
+    "a": 2,
+    "hint": "Remember the tennis ball you threw harder and harder.",
+    "why": "Gravity still pulls it, but its huge sideways speed makes it fall around Earth's curve."
+   },
+   {
+    "q": "Why does a rocket drop its first stage on the way up?",
+    "opts": ["It is too loud", "Getting rid of empty, heavy tanks makes the rest go faster", "The rules say rockets need two parts"],
+    "a": 1,
+    "hint": "Is it easier to sprint with a full backpack or an empty one left behind?",
+    "why": "Less weight means the same push makes the rocket speed up more."
+   }
+  ],
+  "think": "SpaceX saves boosters instead of throwing them away after one flight. What's something in your life, like a LEGO build, a racket or a Roblox game, that you could reuse and improve instead of starting over?",
+  "tries": [
+   "Make a balloon rocket: tape a balloon to a straw on a string and race it across a room",
+   "Watch a Falcon 9 booster landing video with Dad and count the engine burns",
+   "Build a two-stage LEGO rocket and test which design splits most cleanly",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, NASA Glenn Research Center"
+ }
+}
