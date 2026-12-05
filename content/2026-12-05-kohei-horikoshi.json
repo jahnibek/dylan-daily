@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-05",
+  "slug": "kohei-horikoshi",
+  "category": "anime",
+  "emoji": "🦸",
+  "title_plain": "The manga artist who almost gave up",
+  "teaser": "How My Hero Academia's creator nearly quit after two series flopped."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The manga artist who <span class=\"hl\">almost gave up</span>",
+  "sub": "The story of Kohei Horikoshi",
+  "bigIdea": "Kohei Horikoshi had two manga series cancelled and nearly quit. His one more try became <span class=\"hl\">My Hero Academia</span>, with over 100 million copies.",
+  "cards": [
+   {"emo": "✏️", "title": "Copying Goku as a kid", "front": "How did Horikoshi start drawing?", "back": "He has loved drawing for as long as he can remember. As a kid, he copied Goku from Dragon Ball and invented his own Super Saiyans.", "tryit": "Pick a character you love. Draw a brand-new character who could live in that same world."},
+   {"emo": "🏆", "title": "His first finished manga", "front": "How did he first get noticed?", "back": "At university he finished his first manga, Nukegara. In 2006 it won an honourable mention at the Tezuka Award. The creator of Naruto was one of the judges.", "tryit": "Draw a 4-panel comic: a hero, a problem, a struggle and an ending."},
+   {"emo": "📉", "title": "Two series cancelled", "front": "Was his first big series a hit?", "back": "No. Oumagadoki Zoo ran from 2010 to 2011. Barrage ended in 2012 after only 16 chapters. Too few readers liked them, and he thought about quitting.", "tryit": "Think of something that flopped for you, like a lost match. Write one thing it taught you."},
+   {"emo": "🔍", "title": "Finding his own hero", "front": "What did two flops teach him?", "back": "He had been trying to create a hero like Luffy from One Piece. He realised that wasn't him. He went back to the hero from his 2008 story, My Hero.", "tryit": "List 3 things you are naturally good at drawing or building. Plan a project that uses all three."},
+   {"emo": "💥", "title": "One more try", "front": "What happened when he tried again?", "back": "His editor told him not to give up. My Hero Academia ran in Weekly Shonen Jump from 2014 to 2024. By 2024 it passed 100 million copies.", "tryit": "Watch one My Hero Academia episode. Count how many times Deku fails or struggles before he wins."}
+  ],
+  "words": [
+   {"w": "Mangaka", "d": "A person who writes and draws manga comics."},
+   {"w": "One-shot", "d": "A single complete manga story, not a series."},
+   {"w": "Serialization", "d": "When a story comes out in parts, chapter by chapter, in a magazine."},
+   {"w": "Editor", "d": "The person at the magazine who helps the artist improve their story."},
+   {"w": "Cancelled", "d": "Stopped early, usually because not enough readers liked it."}
+  ],
+  "quiz": [
+   {"q": "Which hero did young Horikoshi love copying?", "opts": ["Luffy", "Goku", "Naruto"], "a": 1, "hint": "Look back at the first card. Think of his favourite series as a little kid.", "why": "He copied Goku from Dragon Ball and drew his own Super Saiyans."},
+   {"q": "How many of his series were cancelled before My Hero Academia?", "opts": ["Two", "One", "Three"], "a": 0, "hint": "Count the series named in the third card.", "why": "Oumagadoki Zoo and Barrage were both cancelled before My Hero Academia began."},
+   {"q": "What did the two flops teach him?", "opts": ["To hire a bigger team", "To copy One Piece more closely", "To draw a hero that felt natural to him"], "a": 2, "hint": "Was copying someone else's hero working for him?", "why": "He stopped chasing a Luffy-style hero and went back to the hero from his own story, My Hero."},
+   {"q": "For about how long did My Hero Academia run?", "opts": ["5 years", "10 years", "20 years"], "a": 1, "hint": "Subtract the start year from the end year.", "why": "It ran from 2014 to 2024, which is 10 years."}
+  ],
+  "think": "Horikoshi stopped copying Luffy and found his own kind of hero. In tennis or building, what is your own natural style, and how could you lean into it more?",
+  "tries": [
+   "Draw your own hero and give them one superpower, like a Quirk",
+   "After your next tough tennis match, write one thing to change, then try it at practice",
+   "Read or watch the first chapter of My Hero Academia and spot Deku's big dream",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, ORICON NEWS and Anime News Network"
+ }
+}
