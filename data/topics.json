@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "howitworks",
-   "subject": "How tennis rackets changed",
-   "angle": "From wood to metal to graphite: the science of how rackets got lighter and more powerful"
-  },
-  {
    "category": "skills",
    "subject": "The psychology of people",
    "angle": "Why people act the way they do: first impressions, empathy, habits and the spotlight effect, and how to use them to be a better friend and teammate"
@@ -663,6 +658,10 @@
   {
    "date": "2026-12-05",
    "subject": "Kohei Horikoshi"
+  },
+  {
+   "date": "2026-12-06",
+   "subject": "How tennis rackets changed"
   }
  ]
 }

@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-12-06",
+  "slug": "how-tennis-rackets-changed",
+  "category": "howitworks",
+  "emoji": "🎾",
+  "title_plain": "How tennis rackets went from wood to graphite",
+  "teaser": "Wood, then steel, then graphite: how rackets got lighter, stiffer and full of spin."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How tennis rackets went from wood to <span class=\"hl\">space-age graphite</span>",
+  "sub": "The science behind the tennis racket",
+  "bigIdea": "For 100 years, every pro played with wood. Then new materials made rackets <span class=\"hl\">lighter, stiffer and bigger</span>, and tennis got faster and spinnier.",
+  "cards": [
+   {
+    "emo": "🪵",
+    "title": "A hundred years of wood",
+    "front": "Tennis began in the 1870s. What were the first rackets made of?",
+    "back": "Wood, usually ash, bent and glued. Thin wood layers came later. Players kept them in a press so the head wouldn't warp.",
+    "tryit": "Hold your racket by the very end of the handle. Feel how heavy the head is. Now imagine it made of wood."
+   },
+   {
+    "emo": "🔩",
+    "title": "Steel joins the game",
+    "front": "In 1967, Billie Jean King won a Grand Slam title with something new. What was it?",
+    "back": "A steel racket, the Wilson T2000. Jimmy Connors later won Wimbledon with it in 1974. Aluminium rackets, lighter than steel, arrived in 1968.",
+    "tryit": "Tap a metal spoon and a wooden spoon on a table. Listen. Which one rings, and which one thuds?"
+   },
+   {
+    "emo": "🎯",
+    "title": "A bigger sweet spot",
+    "front": "Why do off-centre hits feel so bad, and how did Prince fix it?",
+    "back": "The sweet spot is where hits feel clean. In the mid-1970s, Prince made an oversize head. A bigger head means a bigger sweet spot.",
+    "tryit": "Bounce a ball on your strings: centre, then near the frame. Count which spot sends it higher."
+   },
+   {
+    "emo": "🖤",
+    "title": "Graphite takes over",
+    "front": "What material is in your racket right now?",
+    "back": "Carbon fibre, called graphite. It is several times stiffer and stronger than steel for its weight. A stiff frame wastes less energy, so the ball flies faster.",
+    "tryit": "Gently press the middle of a plastic ruler and a wooden ruler. Which bends more? Stiffer means less wobble."
+   },
+   {
+    "emo": "🌀",
+    "title": "Strings that make spin",
+    "front": "The first strings came from sheep. Which strings do Alcaraz and Sinner use?",
+    "back": "Polyester. The first poly string arrived in 1991. It grips and snaps back, so players can hit huge topspin. It's now the most popular string.",
+    "tryit": "Hit five topspin forehands. Then look at your strings. Did they slide? Push them back into place."
+   }
+  ],
+  "words": [
+   {"w": "Sweet spot", "d": "The area on the strings where a hit feels clean and powerful."},
+   {"w": "Stiffness", "d": "How much something resists bending when you push on it."},
+   {"w": "Graphite", "d": "Carbon fibre: a light, strong material used in modern rackets."},
+   {"w": "Composite", "d": "A material made by mixing two or more materials together."},
+   {"w": "Laminated", "d": "Made from thin layers glued together, like plywood."}
+  ],
+  "quiz": [
+   {
+    "q": "What were nearly all rackets made of until the 1970s?",
+    "opts": ["Aluminium", "Wood", "Graphite"],
+    "a": 1,
+    "hint": "Think about why players needed a press to stop the head bending out of shape.",
+    "why": "From the 1870s to the 1970s, nearly all rackets were wooden."
+   },
+   {
+    "q": "Why does a bigger racket head help a player?",
+    "opts": ["It makes the ball heavier", "It changes the score", "It gives a bigger sweet spot"],
+    "a": 2,
+    "hint": "Remember your bounce test: centre versus near the frame.",
+    "why": "A bigger head means more room for clean hits, even off-centre."
+   },
+   {
+    "q": "Why does a stiff graphite frame help the ball fly faster?",
+    "opts": ["It soaks up less of the hit's energy", "It is magnetic", "It is heavier than wood"],
+    "a": 0,
+    "hint": "Picture hitting with a floppy racket. Where would the energy go?",
+    "why": "A frame that bends less wastes less energy, so more goes into the ball."
+   },
+   {
+    "q": "What is polyester string best known for?",
+    "opts": ["Being made from sheep", "Helping players hit lots of spin", "Never needing replacing"],
+    "a": 1,
+    "hint": "Pete Sampras joked that one poly brand was a kind of cheating. Why?",
+    "why": "Poly strings grip the ball and snap back, which adds heavy topspin."
+   }
+  ],
+  "think": "Rackets kept changing, and players had to change their game to match. If you could design your own racket, what would you change, and how would it help your style?",
+  "tries": [
+   "Do the centre-versus-frame bounce test and score 10 bounces each",
+   "Ask your coach what string your racket has and why",
+   "Watch an old wooden-racket match clip with Dad and spot how the swings look different",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, International Tennis Federation (ITF)"
+ }
+}
