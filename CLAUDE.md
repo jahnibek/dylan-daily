@@ -81,12 +81,12 @@ Once a week, a report that makes Dylan think hard. Each one is built around one 
 - **Think** is an open puzzle or "what if" question with no single right answer.
 - Check every calculation and answer twice before building.
 
-## Sales Challenge (Tuesday and Thursday, a second email)
+## Sales Challenge (Thursday, a second email)
 
 A separate run from the daily report. Dylan gets an everyday object from home to sell to Mom and Dad that evening after school, in English, for real money. He earns a team bonus if Isla (8) and Leo (5) help. Each challenge teaches one sales tool, in the order of `data/sales.json` → `tools`.
 
 1. **Sync.** Pull the latest `origin/main` first. The daily report may have pushed a few minutes earlier.
-2. **Pick.** Challenge number `n` = number of entries in `data/sales.json` → `done` + 1. The tool is `tools[(n-1) % 12]`. On the second pass, the level is 2: harder steps and tactics that also reuse earlier tools. Pick a new, safe everyday object found in any home that isn't in `done`, for example a spoon, a sock, a cushion, a rubber band, a cup, an umbrella, a book or a towel. Nothing sharp, electric, valuable or dangerous. Tuesday is `day: "quick"` (a 3-minute pitch). Thursday is `day: "big"` (5 minutes, with a prop, poster or slide).
+2. **Pick.** Challenge number `n` = number of entries in `data/sales.json` → `done` + 1. The tool is `tools[(n-1) % 12]`. On the second pass, the level is 2: harder steps and tactics that also reuse earlier tools. Pick a new, safe everyday object found in any home that isn't in `done`, for example a spoon, a sock, a cushion, a rubber band, a cup, an umbrella, a book or a towel. Nothing sharp, electric, valuable or dangerous. It runs once a week on Thursday, always `day: "big"` (5 minutes, with a prop, poster or slide).
 3. **Write** `sales/content/YYYY-MM-DD-<slug>.json` (Almaty date), copying the shape of `sales/content/2026-12-03-sell-me-this-pen.json`. If a file for today already exists, use it and don't write a new one.
    - `buyers`: Dad and Mom, each with 2–3 clues. Phrase most clues as "Find out: …" questions. Don't invent facts about the parents.
    - `tool`: the tool's name and idea from `data/sales.json`. Give 3–5 steps and an example that uses a *different* object, so he has to do the thinking.

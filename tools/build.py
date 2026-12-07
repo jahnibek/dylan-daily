@@ -112,7 +112,7 @@ footer{{margin-top:40px;text-align:center;color:var(--mute);font-size:14px}}
 <h1>Dylan <span>Daily</span></h1>
 <p class="sub">The stories behind the players, games, shows and books you love.</p>
 {hero}
-<a class="today" href="sales/" style="border-left-color:var(--blue)"><span class="lbl" style="color:var(--blue)">Every Tuesday &amp; Thursday</span><b>💰 Sales Challenges</b><span class="te">One object, one sales tool, real money.</span><span class="go">See all challenges →</span></a>
+<a class="today" href="sales/" style="border-left-color:var(--blue)"><span class="lbl" style="color:var(--blue)">Every Thursday</span><b>💰 Sales Challenges</b><span class="te">One object, one sales tool, real money.</span><span class="go">See all challenges →</span></a>
 <h2>All reports</h2><div class="list">{cards}</div>
 <footer>Made for Dylan by Dad</footer>
 </div></body></html>'''

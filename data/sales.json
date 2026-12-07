@@ -1,5 +1,5 @@
 {
- "rules": "Sales Challenge runs Tuesday and Thursday. Each challenge teaches the next tool in `tools` (cycle back to the start after the last one, as a harder 'level 2' version) and uses a new everyday object found at home that is not in `done`. Tuesday = quick pitch (3 minutes). Thursday = big pitch (5 minutes, with a prop, poster or slide). Both are pitched that evening after school, in English.",
+ "rules": "Sales Challenge runs once a week, on Thursday. Each challenge teaches the next tool in `tools` (cycle back to the start after the last one, as a harder 'level 2' version) and uses a new everyday object found at home that is not in `done`. Every challenge is a big pitch (5 minutes, with a prop, poster or slide). It is pitched that evening after school, in English.",
  "tools": [
   {
    "n": 1,

@@ -114,7 +114,7 @@ h1{{color:var(--ink);font-size:38px;font-weight:900;margin:12px 0 4px}} h1 span{
 </style></head><body><div class="wrap">
 <a class="back" href="../">← Dylan Daily</a>
 <h1>Sales <span>Challenges</span></h1>
-<p class="sub">Every Tuesday and Thursday: one object, one new sales tool, real money.</p>
+<p class="sub">Every Thursday: one object, one new sales tool, real money.</p>
 <div class="list">{rows}</div>
 </div></body></html>'''
     open(os.path.join(SALES, "index.html"), "w", encoding="utf-8").write(page)
