@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-07",
+  "slug": "psychology-of-people",
+  "category": "skills",
+  "emoji": "🧠",
+  "title_plain": "How to understand people and be a better teammate",
+  "teaser": "Five brain tricks behind first impressions, empathy and habits, and how to use them."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to understand people and be a <span class=\"hl\">better friend and teammate</span>",
+  "sub": "A skill you can use today",
+  "bigIdea": "Cornell psychologist Thomas Gilovich showed that people notice us far less than we think. Learning a few brain habits like that helps you <span class=\"hl\">worry less and connect more</span>.",
+  "cards": [
+   {"emo": "⚡", "title": "First impressions are fast", "front": "How long does it take someone to size you up?", "back": "It takes about one tenth of a second to form a first impression. Faces, posture and voice all count. A smile and a hello do a lot of work.", "tryit": "Tomorrow, greet three people with eye contact, a smile and their name. Notice how they react."},
+   {"emo": "🔦", "title": "The spotlight is smaller", "front": "Do people really notice your bad hair day?", "back": "Students wore an embarrassing T-shirt into a room. They guessed about half the room noticed. Only about a quarter did. Everyone is busy thinking about themselves.", "tryit": "Next time you feel embarrassed, ask: \"Will anyone remember this tomorrow?\" Write down your honest guess."},
+   {"emo": "💛", "title": "You're liked more than you think", "front": "After you chat with someone new, what do you usually guess?", "back": "Most people underestimate how much others like them. Scientists call it the liking gap. So that awkward chat probably went better than you think.", "tryit": "After your next chat with someone new, rate how much you think they liked you. Then bump it up one point."},
+   {"emo": "👀", "title": "See through their eyes", "front": "What's the difference between understanding and feeling?", "back": "Empathy means understanding someone's point of view and feeling with them. Cognitive empathy is understanding. Emotional empathy is sharing the feeling, like after a tough tennis loss.", "tryit": "Watch one Cobra Kai or anime scene. Pause and guess what a character feels and why."},
+   {"emo": "🔁", "title": "Habits run on autopilot", "front": "How much of your day runs on autopilot?", "back": "One study found about 43% of daily actions are habits. A habit loop goes cue, craving, action, reward. In another study, new habits took 66 days on average.", "tryit": "Pick one good habit. Choose its cue, like \"right after school\", and its reward. Do it today."}
+  ],
+  "words": [
+   {"w": "First impression", "d": "The quick picture of someone you form when you first meet."},
+   {"w": "Spotlight effect", "d": "Thinking people notice you much more than they really do."},
+   {"w": "Liking gap", "d": "Guessing people like you less than they actually do."},
+   {"w": "Empathy", "d": "Understanding how someone else sees things and sharing their feelings."},
+   {"w": "Habit loop", "d": "Cue, craving, action, reward: the cycle that makes habits automatic."}
+  ],
+  "quiz": [
+   {"q": "You trip in the school hallway. What does the spotlight effect tell you?", "opts": ["Everyone will talk about it all week", "Fewer people noticed than you think", "Nobody ever notices anything"], "a": 1, "hint": "Think about the T-shirt study. Were the wearers' guesses too high or too low?", "why": "Wearers guessed half the room noticed, but only about a quarter did, so people notice less than we fear."},
+   {"q": "Which order matches the habit loop?", "opts": ["Cue → craving → action → reward", "Reward → action → cue → craving", "Action → reward → craving → cue"], "a": 0, "hint": "Something has to trigger the habit before you do it.", "why": "A cue sparks a craving, you act, and the reward makes you want to repeat it."},
+   {"q": "Your doubles partner just lost a tough match and is very quiet. What's the empathy move?", "opts": ["Say \"It's just a game, relax\"", "Tell them about your own big win", "Sit with them and ask how they feel"], "a": 2, "hint": "Which answer tries to see the match through their eyes?", "why": "Asking and listening shows you understand their feeling instead of brushing it away."},
+   {"q": "You want a habit of 20 practice serves a day. Which plan fits the habit loop best?", "opts": ["Do them whenever you remember", "Do them right after school, then tick a chart", "Do 140 serves every Sunday instead"], "a": 1, "hint": "Which plan has a clear cue and a reward?", "why": "\"After school\" is the cue and ticking the chart is the reward, so the habit can become automatic."}
+  ],
+  "think": "Think of a moment coming up soon: a new kid at school, a tennis partner or a group project. Which of the five ideas would you use, and what exactly would you say or do?",
+  "tries": [
+   "Small project: pick one new habit, write its cue and reward, and track it on a chart for 7 days",
+   "Say hello first to someone you don't know well, then remember the liking gap",
+   "When you feel embarrassed, remind yourself about the T-shirt study",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, NBC News, Psychology Today"
+ }
+}
