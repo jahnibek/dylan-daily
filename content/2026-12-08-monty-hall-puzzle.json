@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-08",
+  "slug": "monty-hall-puzzle",
+  "category": "mathsci",
+  "emoji": "🚪",
+  "title_plain": "Would you switch doors to win a car?",
+  "teaser": "A three-door game-show puzzle fooled thousands of experts. Can you crack it?"
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "Would you <span class=\"hl\">switch doors</span> to win a car?",
+  "sub": "A challenge for your brain",
+  "bigIdea": "Pick 1 of 3 doors, then the host shows you a goat. Switching wins <span class=\"hl\">2 times out of 3</span>, even though your gut says it's 50-50.",
+  "cards": [
+   {"emo": "🚪", "title": "Three doors, one car", "front": "A car hides behind one door. Goats hide behind the other two.", "back": "You pick 1 of 3 doors. The host knows where the car is. He opens a goat door, then asks: stay or switch? Most people say it's 50-50.", "tryit": "Play it with 3 cups and a coin. Ask someone to hide the coin and be the host."},
+   {"emo": "📰", "title": "The column everyone argued about", "front": "In 1990, Marilyn vos Savant wrote in Parade magazine: switch! Thousands said she was wrong.", "back": "About 10,000 readers wrote in, nearly 1,000 with PhDs. Most said she was wrong. Famous mathematician Paul Erdős doubted it until a computer simulation proved her right.", "tryit": "Ask two people at home: stay or switch? Write down what they say and why."},
+   {"emo": "🧮", "title": "List every possible case", "front": "You pick door 1. Where could the car be?", "back": "Car behind door 1: staying wins. Car behind door 2 or 3: the host opens the other goat, so switching wins. Switching wins 2 of 3.", "tryit": "Draw a 3-row table: where the car is, the stay result, the switch result. Fill it in."},
+   {"emo": "💯", "title": "Imagine a million doors", "front": "Vos Savant's trick for making the answer feel obvious.", "back": "Pick 1 of a million doors. The host, who knows, opens every other door except one. Would you trust your lucky first guess? You'd switch fast!", "tryit": "Use 10 playing cards with one ace as the car. A helper who peeks flips 8 non-aces. Stay or switch?"},
+   {"emo": "🧩", "title": "Your challenge", "front": "4 doors, 1 car. You pick one. The host opens 1 goat door. You switch to one of the 2 other closed doors. What's your chance?", "back": "3/8. You first pick a goat 3 times in 4. Then the car is behind one of 2 closed doors: half of 3/4 = 3/8. Staying wins 1/4 = 2/8.", "tryit": "Start smaller: how often is your first pick wrong with 4 doors? Then think about the doors left."}
+  ],
+  "words": [
+   {"w": "Probability", "d": "How likely something is, from 0 (never) to 1 (certain)."},
+   {"w": "Simulation", "d": "Playing something out many times, often on a computer, to see what happens."},
+   {"w": "Paradox", "d": "Something that sounds wrong but turns out to be true."},
+   {"w": "Intuition", "d": "Your gut feeling, before you work anything out."},
+   {"w": "Strategy", "d": "A plan you stick to, like \"always switch\"."}
+  ],
+  "quiz": [
+   {"q": "You play the 3-door game 300 times and always switch. About how many cars do you win?", "opts": ["150", "100", "200"], "a": 2, "hint": "Switching wins 2 out of every 3 games. Split 300 into groups of 3.", "why": "300 ÷ 3 = 100 groups with 2 wins each, so about 200 cars."},
+   {"q": "10 doors, 1 car. You pick one, and the host, who knows, opens 8 goat doors. What's your chance if you switch?", "opts": ["9 in 10", "1 in 2", "1 in 10"], "a": 0, "hint": "Ask yourself: how likely was your first pick to be wrong?", "why": "Your first pick is wrong 9 times in 10, and then the last closed door must hide the car."},
+   {"q": "What if the host does NOT know where the car is, and opens a door that just happens to show a goat?", "opts": ["Switching still wins 2 in 3", "It becomes 50-50", "Staying wins 2 in 3"], "a": 1, "hint": "Does a lucky goat tell you anything new about your own door?", "why": "A host who opens a door at random gives no extra clue, so the two closed doors are equally likely."},
+   {"q": "In experiments, who quickly learned to always switch?", "opts": ["Pigeons", "Most maths PhDs", "Nobody, ever"], "a": 0, "hint": "Think of learners who ignore gut feelings and just learn from results.", "why": "Pigeons shown the game again and again quickly learned to always switch, unlike most humans."}
+  ],
+  "think": "What if you didn't know the host's rules, and he might only offer a switch when you'd picked the car? Would you still switch? How could you find out what kind of host he is?",
+  "tries": [
+   "Play 20 rounds with 3 cups and a coin: 10 staying and 10 switching. Tally your wins.",
+   "Small project: in Scratch or a spreadsheet, simulate 100 games like Erdős's computer did, and count the switching wins",
+   "Try the puzzle on a friend. Can you convince them with the million-door trick?",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Britannica"
+ }
+}
