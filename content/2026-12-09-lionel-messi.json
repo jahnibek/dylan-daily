@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-09",
+  "slug": "lionel-messi",
+  "category": "wildcard",
+  "emoji": "⚽",
+  "title_plain": "The boy who was too small to be a star",
+  "teaser": "How Lionel Messi beat a growth problem, homesickness and lost finals."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The boy who was <span class=\"hl\">too small</span> to be a star",
+  "sub": "The story of Lionel Messi",
+  "bigIdea": "Doctors found Lionel Messi was growing too slowly. He still became <span class=\"hl\">a record breaker</span>, with 91 goals in 2012 and eight Ballon d'Or awards.",
+  "cards": [
+   {"emo": "👵", "title": "Grandma at every practice", "front": "Who got little Leo to training?", "back": "At 4 he joined Grandoli, coached by his dad. His grandma Celia took him to training and matches. He still points to the sky for her after goals.", "tryit": "Thank the person who drives you to tennis. Tell them one thing you learned this week."},
+   {"emo": "📏", "title": "Too small to play?", "front": "What almost stopped his career?", "back": "At 10, doctors found he was growing too slowly. He needed costly treatment. One youth coach first thought he looked \"too fragile, too small\". Then he saw him play.", "tryit": "Write down one thing that makes you different on court, like speed. Plan a point that uses it."},
+   {"emo": "🧻", "title": "A deal on a napkin", "front": "How did Barcelona sign a 13-year-old?", "back": "In 2000 he had a trial at Barcelona. A club director wanted him fast. With no other paper around, he wrote a contract on a paper napkin.", "tryit": "Write a \"napkin contract\" with yourself: one practice goal for this week. Sign it and stick it up."},
+   {"emo": "🏠", "title": "Quiet, homesick, still training", "front": "Was moving to Spain easy?", "back": "No. For a year he couldn't play official games. He was so quiet some teammates thought he couldn't talk. He missed home but kept training and getting stronger.", "tryit": "Next time you join a new team or class, say hi to one person first. Ask what they're into."},
+   {"emo": "🏆", "title": "Lost finals, then the World Cup", "front": "Did he win everything straight away?", "back": "No. Argentina lost finals in 2014, 2015 and 2016. He quit the national team, then came back. They won the Copa América in 2021 and the World Cup in 2022.", "tryit": "Think of a tough match you lost. Write one thing to practise before your next one."}
+  ],
+  "words": [
+   {"w": "Ballon d'Or", "d": "A famous yearly award for the best footballer in the world."},
+   {"w": "Trial", "d": "A tryout where a club watches you play before choosing you."},
+   {"w": "Academy", "d": "A club's school for training young players, like Barcelona's La Masia."},
+   {"w": "Contract", "d": "A written deal that both sides agree to and sign."},
+   {"w": "Final", "d": "The last match of a tournament, which decides who wins the trophy."}
+  ],
+  "quiz": [
+   {"q": "Who took little Leo to his training and matches?", "opts": ["His coach at Barcelona", "His grandma Celia", "His older brother"], "a": 1, "hint": "Look at the first card. Who does he still point to the sky for?", "why": "His grandma Celia went with him, and he still celebrates goals by pointing up for her."},
+   {"q": "What did Barcelona write his first deal on?", "opts": ["A paper napkin", "A football", "A train ticket"], "a": 0, "hint": "Think about what you might find on a café table.", "why": "The director had no other paper, so he wrote the contract on a napkin."},
+   {"q": "How many goals did Messi score in 2012?", "opts": ["50", "73", "91"], "a": 2, "hint": "Scroll back up to the big idea at the top.", "why": "He scored 91 for Barcelona and Argentina, beating Gerd Müller's record of 85 from 1972."},
+   {"q": "What happened after Argentina lost three finals in a row?", "opts": ["He never played for Argentina again", "He quit, came back and won the World Cup", "He switched to play for Spain"], "a": 1, "hint": "Read the last card. Did the story end with the losses?", "why": "He returned after quitting and led Argentina to the Copa América in 2021 and the World Cup in 2022."}
+  ],
+  "think": "People said Messi was too small and too fragile, but he kept playing his own way. What is something people doubt about you, and how could practice prove them wrong?",
+  "tries": [
+   "Watch a Messi dribbling clip and count how many touches he takes before he shoots",
+   "Bounce a tennis ball on your racket 50 times in a row without dropping it",
+   "Write your own napkin contract for one tennis goal and show it to Mom",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and Guinness World Records"
+ }
+}
