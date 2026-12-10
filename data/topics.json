@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "lego",
-   "subject": "LEGO Technic",
-   "angle": "How gears, axles and beams let you build machines that really move"
-  },
-  {
    "category": "skills",
    "subject": "How to spot fake news and AI fakes",
    "angle": "Simple checks for fake photos, videos and stories online"
@@ -659,6 +654,10 @@
   {
    "date": "2026-12-09",
    "subject": "Lionel Messi"
+  },
+  {
+   "date": "2026-12-10",
+   "subject": "LEGO Technic"
   }
  ]
 }

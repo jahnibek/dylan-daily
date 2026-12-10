@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-10",
+  "slug": "lego-technic",
+  "category": "lego",
+  "emoji": "⚙️",
+  "title_plain": "The LEGO car you could really drive",
+  "teaser": "How gears, axles and beams turn LEGO bricks into machines that really move."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The LEGO car you could <span class=\"hl\">really drive</span>",
+  "sub": "The story of LEGO Technic",
+  "bigIdea": "In 2018, LEGO showed a life-size Bugatti that a driver could sit in and drive. Its secret was <span class=\"hl\">small parts working together</span>: beams, axles and gears.",
+  "cards": [
+   {"emo": "🚜", "title": "LEGO starts to move", "front": "What could the first sets do?", "back": "The first sets came out in 1977. One was a car chassis with moving pistons and a two-speed gearbox. The name \"Technic\" only arrived in 1982.", "tryit": "Build a tiny car with any bricks you have. Add one part that moves, like a door or a spinner."},
+   {"emo": "🦴", "title": "Beams, pins and axles", "front": "Why are Technic parts full of holes?", "back": "Beams are the skeleton. Pins join them, and some joints can swing like an elbow. Axles spin inside the holes and carry wheels and gears.", "tryit": "Make a square and a triangle from beams and pins, or card strips and tape. Push a corner. Which one bends?"},
+   {"emo": "⚙️", "title": "Gears trade speed for force", "front": "Can a gear make you faster and stronger?", "back": "Not both at once. A big gear turning a small one gives more speed but less force. A small gear turning a big one does the opposite.", "tryit": "Got a bike with gears? Try an easy gear, then a hard one, somewhere safe. Notice how your legs feel."},
+   {"emo": "🔢", "title": "Count teeth, predict the spin", "front": "How do builders know the speed?", "back": "They count teeth. Say an 8-tooth gear turns a 24-tooth gear. The small one must spin three times to turn the big one once.", "tryit": "Work it out on paper: an 8-tooth gear turns a 40-tooth gear. How many small spins make one big turn?"},
+   {"emo": "🏎️", "title": "A million-piece supercar", "front": "How do you power a giant LEGO car?", "back": "With teamwork. It used over 1,000,000 Technic elements, 2,304 motors and 4,032 gears. After 13,000 hours of work, it drove at just over 20 km/h.", "tryit": "Build the strongest bridge you can in 15 minutes. Test it with a book, fix the weak spot, then test again."}
+  ],
+  "words": [
+   {"w": "Gear", "d": "A wheel with teeth that turns another wheel with teeth."},
+   {"w": "Axle", "d": "A rod that spins and carries wheels or gears."},
+   {"w": "Gear ratio", "d": "A comparison of teeth on two gears that tells you how speed changes."},
+   {"w": "Torque", "d": "Turning force, like the twist you use to open a jar."},
+   {"w": "Chassis", "d": "The base frame of a car that holds everything else."}
+  ],
+  "quiz": [
+   {"q": "You want a LEGO truck to climb a steep ramp slowly but strongly. What should the motor's gear do?", "opts": ["A big gear turns a small gear", "Two equal gears turn each other", "A small gear turns a big gear"], "a": 2, "hint": "You want force, not speed. Look at the card about trading.", "why": "A small gear turning a big one gives up speed to gain turning force."},
+   {"q": "A 40-tooth gear turns an 8-tooth gear. The big gear spins once. How many times does the small one spin?", "opts": ["5 times", "8 times", "Once"], "a": 0, "hint": "How many groups of 8 teeth fit into 40?", "why": "All 40 teeth push past the small gear, and 40 ÷ 8 = 5 full spins."},
+   {"q": "Two gears touch. The first turns to the right. Which way does the second turn?", "opts": ["To the right", "To the left", "It doesn't turn"], "a": 1, "hint": "Draw two circles that touch. Add an arrow where the teeth push.", "why": "Gears that touch always turn in opposite directions."},
+   {"q": "What job do axles do in a Technic model?", "opts": ["They hold the stickers on", "They store power for the motor", "They spin and carry wheels and gears"], "a": 2, "hint": "Think about what sits inside the round holes in the beams.", "why": "Axles spin in the holes, so the wheels and gears on them can turn too."}
+  ],
+  "think": "If you could build one Technic machine to help with your tennis practice, what would it do? Which parts would need speed, and which would need force?",
+  "tries": [
+   "Find three things at home that use gears or axles, like a bike or a door handle",
+   "Draw a plan for a LEGO machine with one moving part, then build a first version",
+   "Show Isla and Leo your build and ask each of them for one idea to improve it",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, LEGO.com, LEGO Education and Technicopedia"
+ }
+}
