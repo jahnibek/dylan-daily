@@ -68,6 +68,12 @@
    "n": 1,
    "object": "a pen",
    "tool": "Ask before you tell"
+  },
+  {
+   "date": "2026-12-10",
+   "n": 2,
+   "object": "a cushion",
+   "tool": "Features vs benefits"
   }
  ]
 }

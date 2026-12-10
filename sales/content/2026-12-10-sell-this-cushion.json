@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "date": "2026-12-10",
+  "n": 2,
+  "slug": "sell-this-cushion",
+  "emoji": "🛋️",
+  "object": "a cushion from home",
+  "title_plain": "Sell a cushion, not the fluff",
+  "day": "big",
+  "teaser": "Nobody pays for fluff. They pay for how it feels. Your new tool: features vs benefits."
+ },
+ "page": {
+  "title": "Sell a cushion, <span class=\"hl\">not the fluff</span>",
+  "mission": "Find any cushion at home. Tonight, sell it to Mom and Dad. The twist: every time you say what it is, you must also say what it does for them.",
+  "buyers": [
+   {
+    "who": "Dad",
+    "emoji": "👨‍💼",
+    "clues": [
+     "Find out: where does Dad sit the longest each day?",
+     "Find out: what would make that seat better?",
+     "Find out: what does Dad like to do when he finally sits down to rest?"
+    ]
+   },
+   {
+    "who": "Mom",
+    "emoji": "👩",
+    "clues": [
+     "Find out: where is Mom's favorite spot to relax at home?",
+     "Find out: does she care more about how a cushion looks or how it feels?",
+     "Find out: what would make her evening feel calmer?"
+    ]
+   }
+  ],
+  "tool": {
+   "n": 2,
+   "level": 1,
+   "name": "Features vs benefits",
+   "idea": "People don't buy what a thing is. They buy what it does for them.",
+   "steps": [
+    {
+     "t": "List the features",
+     "d": "A feature is a fact about the thing: its size, shape, color or material. Look closely and write down five."
+    },
+    {
+     "t": "Ask 'So what?'",
+     "d": "Pretend you're a bored buyer. Say 'So what?' after each feature. Your answer is the benefit."
+    },
+    {
+     "t": "Build the bridge",
+     "d": "Join them with 'which means you…'. First the fact, then what it does for the buyer."
+    },
+    {
+     "t": "Pick the best one for each buyer",
+     "d": "Don't use all five. Choose the benefit that fits what Mom or Dad told you."
+    }
+   ],
+   "example": "Selling a tennis bag: 'It has a separate shoe pocket.' So what? 'Which means your clean shirt stays clean.' The pocket is the feature. The clean shirt is the benefit. Which one would you pay for?"
+  },
+  "tactics": [
+   {
+    "t": "Say 'which means you…' 3 times",
+    "d": "Use three different features. Finish each one with a real benefit for your buyer."
+   },
+   {
+    "t": "Ask first, then match",
+    "d": "Use your tool from Challenge #1. Ask two questions, then choose the benefit that fits the answer."
+   },
+   {
+    "t": "Bring a two-sided poster",
+    "d": "Put 'What it is' on one side and 'What it does for you' on the other. Flip it during your pitch."
+   },
+   {
+    "t": "Say your price and ask for the yes",
+    "d": "Name one clear price. Ask if they'd like to buy it. Then stop talking and wait."
+   }
+  ],
+  "team": {
+   "pitch": "Use today's tool on them too! 'I need help' is about you. What's in it for Isla and Leo? Think of a fun job, a big moment and a share of the bonus.",
+   "isla": "The designer. She draws the two-sided poster and flips it at the right moment. She can also choose the best spot to show off the cushion.",
+   "leo": "The 'So what?' boss. He carries the cushion in like a royal crown. Each time you say a feature, he shouts 'So what?' and you answer with the benefit."
+  },
+  "plan": [
+   {
+    "k": "5 features of my cushion",
+    "p": "Just facts. What can you see, feel or measure?"
+   },
+   {
+    "k": "So what?",
+    "p": "Turn your three best features into 'which means you…' sentences."
+   },
+   {
+    "k": "The best benefit for Dad",
+    "p": "What did you find out about him? Which benefit fits?"
+   },
+   {
+    "k": "The best benefit for Mom",
+    "p": "Is hers different from Dad's? Why?"
+   },
+   {
+    "k": "If they say 'We already own it'",
+    "p": "What can you add that they don't have yet? Think service, not just cushion."
+   },
+   {
+    "k": "My price and closing question",
+    "p": "Pick a fair number. Write the exact words you'll use to ask."
+   },
+   {
+    "k": "Team plan",
+    "p": "What will Isla and Leo do, and how will you share the bonus?"
+   }
+  ],
+  "drills": [
+   {
+    "q": "Mom squeezes the cushion and waits. Which line sells it better?",
+    "opts": [
+     "It's soft, which means you can lean back and really rest after a long day.",
+     "It's soft, it's square and it has a zip on the side."
+    ],
+    "a": 0,
+    "why": "The pro line turns one fact into something Mom can feel, while the other is just a list."
+   },
+   {
+    "q": "Dad says: 'It has a cover that comes off. So what?' What's the pro reply?",
+    "opts": [
+     "It comes off really easily. Look, here's the zip!",
+     "If someone spills juice, you wash the cover and don't need a new cushion."
+    ],
+    "a": 1,
+    "why": "'So what?' is a request for a benefit, and saving Dad trouble is a much better answer than another fact."
+   },
+   {
+    "q": "Dad tells you he wants a better seat for reading. What do you say next?",
+    "opts": [
+     "Great! It's also blue, and blue goes with everything.",
+     "Put it behind you, which means you can sit comfortably for one more chapter."
+    ],
+    "a": 1,
+    "why": "The best benefit is the one that matches what your buyer just told you."
+   }
+  ],
+  "footer": "Made for Dylan by Dad · Sales Challenge #2"
+ }
+}
