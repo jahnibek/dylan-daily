@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "skills",
-   "subject": "How to spot fake news and AI fakes",
-   "angle": "Simple checks for fake photos, videos and stories online"
-  },
-  {
    "category": "tennis",
    "subject": "Serena Williams",
    "angle": "How Serena and Venus trained on public courts in Compton to rule tennis"
@@ -658,6 +653,10 @@
   {
    "date": "2026-12-10",
    "subject": "LEGO Technic"
+  },
+  {
+   "date": "2026-12-11",
+   "subject": "How to spot fake news and AI fakes"
   }
  ]
 }

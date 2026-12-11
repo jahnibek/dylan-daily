@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-11",
+  "slug": "spot-fake-news-and-ai-fakes",
+  "category": "skills",
+  "emoji": "🕵️",
+  "title_plain": "How to spot fake news and AI fakes",
+  "teaser": "Four quick detective habits to check photos, videos and stories before you trust them."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to spot fake news and <span class=\"hl\">AI fakes like a detective</span>",
+  "sub": "A skill you can use today",
+  "bigIdea": "Researcher Mike Caulfield made four quick habits called SIFT: Stop, Investigate, Find, Trace. With them, you can <span class=\"hl\">check almost anything online in a few minutes</span>.",
+  "cards": [
+   {"emo": "✋", "title": "Stop when you feel big", "front": "Why do fakes make you feel so much?", "back": "Fakes are built to make you feel shocked, angry or excited. A strong feeling is your signal to pause. Don't read deeper or share yet.", "tryit": "Scroll for five minutes. Each time a post makes you go \"Whoa!\", say \"Stop\" out loud and count them."},
+   {"emo": "🔍", "title": "Investigate the source", "front": "Who is really telling you this?", "back": "Ask who made it and why. Search the account or site name plus \"Wikipedia\". It takes one or two minutes, like checking a new opponent's stats.", "tryit": "Pick one account you follow. Search its name plus \"Wikipedia\" and find out who runs it."},
+   {"emo": "📰", "title": "Find better coverage", "front": "If it's true, who else would be saying it?", "back": "Is anyone trustworthy reporting the same thing? Search the claim and compare several sources. Fact-check sites like Snopes and FactCheck.org help with wild stories.", "tryit": "Take one surprising sports headline. Find two trusted news sites that report it, or notice that none do."},
+   {"emo": "🧭", "title": "Trace it to the start", "front": "Can a real photo still tell a lie?", "back": "Yes. A real photo can have a false caption. A reverse image search shows where a picture first appeared. For videos, look for the longer original.", "tryit": "With Dad, do a reverse image search on a famous photo. See where it first showed up."},
+   {"emo": "🤖", "title": "Look for AI clues", "front": "Can your eyes catch an AI fake?", "back": "AI fakes can show odd blinking, strange lighting or lips that don't match the voice. In one MIT study, people spotted fake videos only about 7 times out of 10.", "tryit": "Watch a short video and check three things: blinking, lighting and lips. Then use steps 2 to 4 anyway."}
+  ],
+  "words": [
+   {"w": "Misinformation", "d": "False information shared by mistake, often by people who believe it."},
+   {"w": "Disinformation", "d": "False information spread on purpose to trick people."},
+   {"w": "Deepfake", "d": "A fake image, video or voice made or edited using AI."},
+   {"w": "Source", "d": "The person or site that made or first shared the information."},
+   {"w": "Reverse image search", "d": "Searching with a picture to find where else it appears online."}
+  ],
+  "quiz": [
+   {"q": "A post says \"School is cancelled forever!\" and you feel super excited. What's your first move?", "opts": ["Share it with your group chat fast", "Comment to ask if it's true", "Pause before you read deeper or share"], "a": 2, "hint": "What does the S in SIFT stand for?", "why": "A strong feeling is the signal to stop, because fakes are made to rush you."},
+   {"q": "A photo shows a shark swimming down a flooded street. Which check traces it to the original?", "opts": ["Do a reverse image search", "Count how many likes it has", "Zoom in on the shark's teeth"], "a": 0, "hint": "Which check tells you where the picture first appeared?", "why": "A reverse image search can show the photo is old, from somewhere else, or edited."},
+   {"q": "In a video, a tennis star's lips don't quite match the words. What should you think?", "opts": ["It's a video, so it must be real", "It might be fake, so check trusted sources", "This proves for sure that it's fake"], "a": 1, "hint": "Are AI clues a warning or a final answer?", "why": "AI clues are warnings, not proof, so you find better coverage to be sure."},
+   {"q": "An account you've never heard of posts huge news. Which plan follows SIFT in order?", "opts": ["Find other sources, check the account, then pause", "Share it, then trace it, then pause", "Pause, check the account, then find other sources"], "a": 2, "hint": "Say the four words of SIFT in order and match them.", "why": "SIFT goes Stop, Investigate the source, Find better coverage, then Trace."}
+  ],
+  "think": "Think of a surprising video or post you saw recently. Plan your own SIFT check: what would you search, which sources would you trust, and how would you decide?",
+  "tries": [
+   "Small project: run SIFT on 3 surprising posts or videos this week and label each real, fake or not sure",
+   "Play the free game Spot the Troll with Dad and compare your scores",
+   "If you ask an AI tool to help check something, check its answer too, keep personal info private, and use it with a grown-up",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, University of Washington (SIFT), Common Sense Media"
+ }
+}
