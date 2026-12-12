@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-12",
+  "slug": "serena-williams",
+  "category": "tennis",
+  "emoji": "🎾",
+  "title_plain": "How public courts in Compton built a champion",
+  "teaser": "How Serena Williams went from city park courts to 23 Grand Slam titles."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How public courts in Compton built <span class=\"hl\">a champion</span>",
+  "sub": "The story of Serena Williams",
+  "bigIdea": "Serena Williams learned tennis with her sister Venus on city park courts. Years of hard practice turned her into <span class=\"hl\">a 23-time Grand Slam champion</span>.",
+  "cards": [
+   {"emo": "🎾", "title": "A racket at age four", "front": "How early did Serena start?", "back": "Serena was born in Michigan in 1981. Her family moved to Compton, California. She started tennis at four, coached by her parents, Richard and Oracene.", "tryit": "Ask Mom or Dad how old you were when you first held a racket. Write it down."},
+   {"emo": "💥", "title": "Hundreds of balls a day", "front": "What did practice in Compton look like?", "back": "In city parks, the sisters hit hundreds of balls, hard. A young coach said he restrung his racket every other day. They ran drills to build baseline power.", "tryit": "Hit 100 forehands in one session. Count them out loud in tens."},
+   {"emo": "🌴", "title": "Off to Florida", "front": "Where did she go next?", "back": "At nine, her family moved to Florida so the sisters could train at Rick Macci's academy. In 1995 her dad took over coaching. That year she turned pro, at 14.", "tryit": "List three coaches or teachers who helped your tennis. Pick one thing each taught you."},
+   {"emo": "🏆", "title": "A Grand Slam at 17", "front": "When did she win her first big title?", "back": "She lost her first pro qualifying match. Then, in 1999, she won the US Open at 17. She finished with 23 Grand Slam singles titles, the last in 2017.", "tryit": "Think of a match you lost recently. Write one shot you will practise because of it."},
+   {"emo": "🤝", "title": "The unbeaten sister team", "front": "What did she win with Venus?", "back": "Serena and Venus won 14 Grand Slam doubles titles and never lost a Grand Slam doubles final. They also won three Olympic doubles golds together.", "tryit": "Play a doubles game with a friend or sibling. Agree on who covers the middle first."}
+  ],
+  "words": [
+   {"w": "Grand Slam", "d": "One of tennis's four biggest tournaments: Australian, French, Wimbledon and US Open."},
+   {"w": "Open Era", "d": "Tennis since 1968, when professionals could enter the big tournaments."},
+   {"w": "Turn pro", "d": "Start playing tennis as a job, for prize money."},
+   {"w": "Doubles", "d": "Tennis with two players on each side of the net."},
+   {"w": "Academy", "d": "A tennis school where young players train many hours each week."}
+  ],
+  "quiz": [
+   {"q": "How old was Serena when she started playing tennis?", "opts": ["Ten", "Four", "Seven"], "a": 1, "hint": "Look at the very first card.", "why": "She started at four, with her parents as her coaches."},
+   {"q": "Why did a young coach restring his racket every other day?", "opts": ["He liked new colours", "His racket was very old", "The sisters hit so hard they broke strings"], "a": 2, "hint": "Think about how hard the sisters practised.", "why": "The sisters hit hundreds of hard balls, so strings kept snapping."},
+   {"q": "What happened in Serena's very first pro tournament?", "opts": ["She lost her qualifying match", "She won the whole event", "She did not play"], "a": 0, "hint": "Even champions start somewhere. Check card four.", "why": "She lost her first match at 14, then went on to win 23 Grand Slam singles titles."},
+   {"q": "What was special about Serena and Venus in Grand Slam doubles finals?", "opts": ["They always played on clay", "They never lost one", "They only played one final"], "a": 1, "hint": "Read the last card about the sister team.", "why": "They won all 14 of their Grand Slam doubles finals together."}
+  ],
+  "think": "Serena and Venus pushed each other on the same court every day. Who could be your practice partner, and what could you each help the other get better at?",
+  "tries": [
+   "Hit 100 forehands in one practice and count them in tens",
+   "Watch a Serena Williams serve clip and copy her ball toss in slow motion",
+   "Play one doubles game and talk with your partner before every point",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and NPR"
+ }
+}
