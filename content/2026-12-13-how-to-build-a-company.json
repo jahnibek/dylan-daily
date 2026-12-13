@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-13",
+  "slug": "how-to-build-a-company",
+  "category": "skills",
+  "emoji": "🏗️",
+  "title_plain": "How to build a company, from one person to a team",
+  "teaser": "How LEGO grew from one carpenter's workshop into a team, step by step."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to build a company, <span class=\"hl\">from one person to a team</span>",
+  "sub": "A skill you can use today",
+  "bigIdea": "LEGO started in 1932 as one carpenter's workshop in Denmark. It grew because Ole Kirk Christiansen and his team <span class=\"hl\">cared about quality and never gave up</span>.",
+  "cards": [
+   {"emo": "🪜", "title": "Start with a real need", "front": "What did LEGO's founder make before toys?", "back": "In 1932, carpenter Ole Kirk Christiansen made ladders and ironing boards in Billund, Denmark. When money got tight, he tried cheap wooden toys. They became his big idea.", "tryit": "List 5 small problems you or your friends have this week. Circle the one you could solve."},
+   {"emo": "👂", "title": "Listen to your customers", "front": "Who knows best what to improve?", "back": "Your customers do. Ask what they like, what bugs them and what they'd pay. Write it down, then improve one thing at a time.", "tryit": "Show something you made to two people. Ask: \"What's one thing you'd change?\" Write both answers down."},
+   {"emo": "🦆", "title": "Never cut corners on quality", "front": "Why did Ole send the ducks back?", "back": "Godtfred gave toy ducks two coats of varnish, not three, to save money. His dad made him bring them back and finish the job himself. It taught Godtfred about quality.", "tryit": "Pick one thing you made this week, like a build or a drawing. Add a \"third coat\": one extra improvement."},
+   {"emo": "🤝", "title": "Give everyone a clear role", "front": "How does one person become a team?", "back": "Teams work best when each person owns one job, like making, selling or planning. LEGO grew to 40 workers by 1943. In 1950, Ole's son Godtfred became junior managing director.", "tryit": "Invent a pretend company with Isla and Leo. Give each person one job in one sentence."},
+   {"emo": "🔥", "title": "Bounce back from setbacks", "front": "What if your factory burns down?", "back": "In 1942, a fire destroyed LEGO's factory. Ole nearly gave up, but he rebuilt to keep his 26 workers' jobs. A year later, LEGO had 40 people.", "tryit": "Think of a match you lost. Write one thing you changed afterwards, like a founder fixing a mistake."}
+  ],
+  "words": [
+   {"w": "Founder", "d": "The person who starts a company."},
+   {"w": "Managing director", "d": "The person who runs a company day to day."},
+   {"w": "Quality", "d": "How well something is made and how long it lasts."},
+   {"w": "Feedback", "d": "What people tell you they liked or didn't like."},
+   {"w": "Setback", "d": "A problem that pushes you backwards for a while."}
+  ],
+  "quiz": [
+   {"q": "You want to start a company. What's the best first step?", "opts": ["Design a fancy logo", "Find a problem people really have", "Hire ten friends"], "a": 1, "hint": "Think about what Ole noticed when money got tight.", "why": "A company only works if it gives people something they need or want."},
+   {"q": "A friend says your homemade slime is too sticky. What do you do?", "opts": ["Thank them and test a less sticky batch", "Ignore it because you like it", "Stop making slime forever"], "a": 0, "hint": "Is feedback an attack or a gift?", "why": "Customer feedback shows you exactly what to improve next."},
+   {"q": "Why did Ole make Godtfred fix the toy ducks?", "opts": ["The ducks were the wrong colour", "The train was running late", "Skipping a coat of varnish lowered the quality"], "a": 2, "hint": "Remember the motto Godtfred carved for the factory wall.", "why": "The motto was \"Only the best is good enough\", so saving money couldn't beat quality."},
+   {"q": "Three friends start a bracelet business but keep arguing about who does what. What helps most?", "opts": ["Everyone does every job", "Give each person one clear job", "Let the loudest person decide everything"], "a": 1, "hint": "What helped LEGO's growing team work together?", "why": "Clear roles mean nobody doubles up and nothing gets forgotten."}
+  ],
+  "think": "Plan your own tiny company: what problem would it solve, who would be on your team, and what one job would each person have?",
+  "tries": [
+   "Small project: with Dad's OK, run a tiny company this week, like selling drawings or LEGO builds you made",
+   "Ask 3 people one question about your product, then improve one thing",
+   "Make a team chart with Isla and Leo, with one job each",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, LEGO.com (The LEGO Group history)"
+ }
+}
