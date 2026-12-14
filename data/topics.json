@@ -2,11 +2,6 @@
   "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
   "queue": [
     {
-      "category": "anime",
-      "subject": "Tatsuya Endo / Spy x Family",
-      "angle": "How a manga artist's years of trying different stories led to Spy x Family"
-    },
-    {
       "category": "tennis",
       "subject": "Björn Borg",
       "angle": "How the ice-cool Swede won five Wimbledons in a row and stayed calm under pressure"
@@ -655,6 +650,10 @@
     {
       "date": "2026-12-13",
       "subject": "How to build a company"
+    },
+    {
+      "date": "2026-12-14",
+      "subject": "Tatsuya Endo / Spy x Family"
     }
   ]
 }

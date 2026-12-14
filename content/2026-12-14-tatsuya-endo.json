@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-14",
+  "slug": "tatsuya-endo",
+  "category": "anime",
+  "emoji": "🕵️",
+  "title_plain": "The 19-year path to Spy x Family",
+  "teaser": "How Spy x Family's creator kept practising for 19 years before his giant hit."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The <span class=\"hl\">19-year path</span> to Spy x Family",
+  "sub": "The story of Tatsuya Endo",
+  "bigIdea": "Tatsuya Endo debuted in 2000, but his big hit came in 2019. In between, he kept <span class=\"hl\">trying new stories and learning from other artists</span>.",
+  "cards": [
+   {"emo": "🤠", "title": "A western-style debut", "front": "How did Endo get started?", "back": "In 2000, when he was about 20, his one-shot Western Game won a runner-up prize. It was printed in a Jump magazine. That was his debut.", "tryit": "Draw a one-page story set in a Wild West town. Give your hero one clear goal."},
+   {"emo": "📚", "title": "Two short series", "front": "Were his first series big hits?", "back": "Not yet. Tista ran from 2007 to 2008 and filled 2 volumes. Gekka Bijin ran from 2010 to 2012 and filled 5 volumes.", "tryit": "Look at something you made a while ago. Write one thing you'd do better now."},
+   {"emo": "🖌️", "title": "Learning in other studios", "front": "What did he do after Gekka Bijin?", "back": "For years he worked as an assistant, helping other artists draw their series. One was Blue Exorcist. He saw how top creators work, up close.", "tryit": "Watch a pro tennis player's serve in slow motion. Copy one thing they do at practice."},
+   {"emo": "🧩", "title": "Mixing his best ideas", "front": "Where did the Spy x Family idea come from?", "back": "His editor, Shihei Lin, had known him over 10 years. They combined the best parts of his old one-shots. A 2018 one-shot called I Spy did well.", "tryit": "Pick two old drawings or LEGO builds. Combine their best parts into one new creation."},
+   {"emo": "📱", "title": "A hit on an app", "front": "What happened when Spy x Family launched?", "back": "It began on the Shonen Jump+ app on March 25, 2019. It passed 1 million copies by November 2019, and over 35 million by March 2024.", "tryit": "Watch one Spy x Family episode. Notice how each scene mixes a mission with a funny family moment."}
+  ],
+  "words": [
+   {"w": "Mangaka", "d": "A person who writes and draws manga comics."},
+   {"w": "One-shot", "d": "A single complete manga story, not a series."},
+   {"w": "Assistant", "d": "An artist who helps a mangaka draw backgrounds and details."},
+   {"w": "Editor", "d": "The person at the publisher who helps the artist shape the story."},
+   {"w": "Copies in circulation", "d": "How many copies of the books have been printed and sent out."}
+  ],
+  "quiz": [
+   {"q": "In what year did Endo make his debut?", "opts": ["2007", "2000", "2019"], "a": 1, "hint": "Look at the first card. It was long before Spy x Family.", "why": "His one-shot Western Game was printed in 2000, about 19 years before Spy x Family."},
+   {"q": "What did Endo do for years after Gekka Bijin ended?", "opts": ["Worked as an assistant for other artists", "Stopped drawing completely", "Made his own anime studio"], "a": 0, "hint": "Think about how he kept learning between his own series.", "why": "He helped other artists draw series like Blue Exorcist and learned how they worked."},
+   {"q": "How did Endo and his editor build the Spy x Family idea?", "opts": ["They copied a famous spy movie", "They held a reader vote", "They combined the best parts of his old one-shots"], "a": 2, "hint": "Did all his earlier work go to waste?", "why": "Spy x Family mixed the strengths of his earlier one-shots, including I Spy."},
+   {"q": "About how many copies were out by March 2024?", "opts": ["3 million", "Over 35 million", "Over 300 million"], "a": 1, "hint": "Check the last card. It's a big number, but not the biggest option.", "why": "Spy x Family had over 35 million copies in circulation by March 2024."}
+  ],
+  "think": "Endo's old stories became pieces of his big hit. What old project, drawing or tennis skill of yours could become part of something bigger?",
+  "tries": [
+   "Draw a 4-panel comic where a secret agent has to do something ordinary, like homework",
+   "Ask your tennis coach or a stronger player to show you one trick, then practise it",
+   "Find an old drawing or build and give it an upgrade",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and Anime News Network"
+ }
+}
