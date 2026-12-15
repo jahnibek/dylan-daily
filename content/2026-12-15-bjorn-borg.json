@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-15",
+  "slug": "bjorn-borg",
+  "category": "tennis",
+  "emoji": "🧊",
+  "title_plain": "The Ice Man who won Wimbledon five times in a row",
+  "teaser": "How Björn Borg stayed calm, hit huge topspin and ruled Wimbledon."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The Ice Man who won Wimbledon <span class=\"hl\">five times in a row</span>",
+  "sub": "The story of Björn Borg",
+  "bigIdea": "Björn Borg from Sweden kept his cool when matches got tense. That calm, plus heavy topspin, made him <span class=\"hl\">an 11-time Grand Slam champion</span>.",
+  "cards": [
+   {"emo": "✨", "title": "A golden racket gift", "front": "How did Borg's tennis story begin?", "back": "Borg was born in Stockholm in 1956 and grew up in Södertälje. His dad won a golden racket at a table-tennis event and gave it to him.", "tryit": "Find the oldest racket or ball in your house. Ask who it belonged to first."},
+   {"emo": "🇸🇪", "title": "Playing for Sweden at 15", "front": "How young was he when his country picked him?", "back": "In 1972, at just 15, Borg played for Sweden in the Davis Cup. That's the team event where countries play each other.", "tryit": "Play a mini team match with friends. Keep score by team, not by player."},
+   {"emo": "🌀", "title": "Spin that broke the rules", "front": "What made his shots so hard to hit back?", "back": "Borg was one of the first top players to use heavy topspin every point. He also hit a two-handed backhand, which looked unusual then.", "tryit": "Hit 20 forehands brushing up the back of the ball. Watch how high they bounce."},
+   {"emo": "🏆", "title": "Five Wimbledons in a row", "front": "What record did he set on grass?", "back": "Borg won Wimbledon every year from 1976 to 1980. He also won the French Open six times, on clay. That's 11 Grand Slam singles titles.", "tryit": "Write down your best surface, and one drill to get better on your worst one."},
+   {"emo": "🧊", "title": "The Ice Man", "front": "Why did people call him 'Ice Man'?", "back": "His calm face on court earned him the nickname. In the 1980 final, he lost an 18–16 tiebreak to McEnroe, then still won the fifth set.", "tryit": "After your next lost point, take one slow breath and reset your strings."}
+  ],
+  "words": [
+   {"w": "Topspin", "d": "Forward spin that makes the ball dip down fast and bounce high."},
+   {"w": "Two-handed backhand", "d": "A backhand hit with both hands holding the racket."},
+   {"w": "Davis Cup", "d": "A big team competition where countries play each other in tennis."},
+   {"w": "Tiebreak", "d": "A special game played at 6–6 to decide who wins the set."},
+   {"w": "World No. 1", "d": "The top spot in the official men's tennis rankings."}
+  ],
+  "quiz": [
+   {"q": "What gift helped start Borg's tennis story?", "opts": ["A signed ball", "A pair of shoes", "A golden racket"], "a": 2, "hint": "His dad won it at a different racket sport.", "why": "His father won a golden racket at a table-tennis event and gave it to him."},
+   {"q": "How many Wimbledon titles in a row did Borg win?", "opts": ["Five", "Three", "Seven"], "a": 0, "hint": "Count the years from 1976 to 1980.", "why": "He won every year from 1976 to 1980, which makes five in a row."},
+   {"q": "Why was Borg called the 'Ice Man'?", "opts": ["He grew up near a glacier", "He stayed calm on court", "He played on ice rinks"], "a": 1, "hint": "Think about his face during tense points.", "why": "His calm court manner earned him the nickname."},
+   {"q": "What does heavy topspin do to the ball?", "opts": ["It makes it float slowly", "It makes it stop dead", "It makes it dip and bounce high"], "a": 2, "hint": "Picture brushing up the back of the ball.", "why": "Forward spin pulls the ball down fast, then kicks it up high off the court."}
+  ],
+  "think": "Borg looked calm even when a match was slipping away. What could you do between points in your next match to look and feel like the Ice Man?",
+  "tries": [
+   "Hit 20 topspin forehands and see how high you can make them bounce",
+   "Watch a Björn Borg Wimbledon clip and notice his face between points",
+   "Make a 3-step calm-down routine for after you lose a point",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and ATP Tour"
+ }
+}
