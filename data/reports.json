@@ -1,5 +1,14 @@
 [
  {
+  "file": "2026-12-16-how-hawk-eye-works.html",
+  "date": "2026-12-16",
+  "slug": "how-hawk-eye-works",
+  "category": "howitworks",
+  "emoji": "🦅",
+  "title_plain": "How Hawk-Eye decides if a ball was in or out",
+  "teaser": "Ten cameras, a smart computer and some geometry: how tennis calls the lines."
+ },
+ {
   "file": "2026-12-15-bjorn-borg.html",
   "date": "2026-12-15",
   "slug": "bjorn-borg",

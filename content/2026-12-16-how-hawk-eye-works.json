@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-12-16",
+  "slug": "how-hawk-eye-works",
+  "category": "howitworks",
+  "emoji": "🦅",
+  "title_plain": "How Hawk-Eye decides if a ball was in or out",
+  "teaser": "Ten cameras, a smart computer and some geometry: how tennis calls the lines."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How ten cameras decide if your shot <span class=\"hl\">touched the line</span>",
+  "sub": "The science behind Hawk-Eye",
+  "bigIdea": "Hawk-Eye watches the ball from many angles at once. A computer combines those views to <span class=\"hl\">rebuild the ball's flight in 3D</span> and see exactly where it landed.",
+  "cards": [
+   {
+    "emo": "📷",
+    "title": "Many eyes on one ball",
+    "front": "How many cameras watch a pro tennis court for Hawk-Eye?",
+    "back": "About 10 high-speed cameras, usually high up under the stadium roof. Each one films the ball from a different angle, frame after frame.",
+    "tryit": "Next time you watch a big match on TV, look up at the stadium roof. Can you spot the camera boxes?"
+   },
+   {
+    "emo": "🔍",
+    "title": "Finding the ball",
+    "front": "A video frame is just millions of tiny dots. How does the computer find a tennis ball in it?",
+    "back": "In every frame, it hunts for the group of pixels that looks like the ball. It does this for every camera, many times a second.",
+    "tryit": "Zoom right in on a photo on your phone until you see square pixels. Find the edge of one object."
+   },
+   {
+    "emo": "📐",
+    "title": "Two views make 3D",
+    "front": "One camera can't tell how far away the ball is. So how does Hawk-Eye know?",
+    "back": "It compares where at least two cameras see the ball at the same instant. Two angles let it work out the exact 3D spot. This is triangulation.",
+    "tryit": "Hold up your thumb. Close one eye, then switch eyes. Your thumb jumps! Your brain uses both views to judge distance."
+   },
+   {
+    "emo": "〰️",
+    "title": "Joining the dots",
+    "front": "Hawk-Eye has thousands of ball positions. What does it do with them?",
+    "back": "It joins them into the ball's path, like dots in a puzzle. It checks the path against a stored map of the court lines and rules.",
+    "tryit": "Draw a ball's flight as 10 dots on paper. Join them, then guess where the next dot lands."
+   },
+   {
+    "emo": "🎯",
+    "title": "How close is close?",
+    "front": "Can Hawk-Eye ever be wrong?",
+    "back": "Its average error is 3.6 mm, about the fluff on the ball. But in 2009 it once tracked a second bounce by mistake. Machines need checking too.",
+    "tryit": "Measure 3.6 mm on a ruler. Then look at your tennis ball's fuzz. Which looks bigger?"
+   }
+  ],
+  "words": [
+   {"w": "Triangulation", "d": "Finding a spot's position by looking at it from two or more places."},
+   {"w": "Pixel", "d": "One tiny coloured dot in a digital picture or video frame."},
+   {"w": "Frame", "d": "One still picture in a video. Many frames a second make motion."},
+   {"w": "Trajectory", "d": "The path something follows as it flies through the air."},
+   {"w": "Margin of error", "d": "How far off a measurement might be from the true answer."}
+  ],
+  "quiz": [
+   {
+    "q": "Why does Hawk-Eye need at least two cameras to place the ball?",
+    "opts": ["One camera is too slow", "Two angles let it work out depth", "Cameras often break"],
+    "a": 1,
+    "hint": "Think about your thumb test with one eye closed.",
+    "why": "One view can't show distance, but two different angles together pin down the ball in 3D."
+   },
+   {
+    "q": "What does the computer look for in each video frame?",
+    "opts": ["The group of pixels that is the ball", "The player's shoes", "Noise from the crowd"],
+    "a": 0,
+    "hint": "Remember: a frame is just lots of tiny coloured dots.",
+    "why": "It spots the ball's pixels in every frame from every camera, then uses them to find positions."
+   },
+   {
+    "q": "How does Hawk-Eye decide a ball was out?",
+    "opts": ["It listens for the bounce", "The umpire tells it", "It checks the path against a map of the lines"],
+    "a": 2,
+    "hint": "What did the computer store before the match even started?",
+    "why": "It compares where the ball's path meets the ground with its stored model of the court."
+   },
+   {
+    "q": "Why do clay events like the French Open often skip Hawk-Eye?",
+    "opts": ["Cameras don't work in Paris", "The ball leaves a mark you can check", "Clay is too slow for cameras"],
+    "a": 1,
+    "hint": "Picture what a clay court looks like right after a ball bounces.",
+    "why": "On clay, the umpire can walk over and look at the mark the ball left."
+   }
+  ],
+  "think": "In 2025, Wimbledon replaced its 300 line judges with cameras. Would you rather have a human or a machine call the lines in your matches? Why?",
+  "tries": [
+   "Do the thumb-jump test and explain to Isla why it shows how Hawk-Eye works",
+   "Watch a Hawk-Eye replay on YouTube and count how close the ball was to the line",
+   "In your next practice, call a close ball and ask your partner if they saw the same thing",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, BBC Sport"
+ }
+}
