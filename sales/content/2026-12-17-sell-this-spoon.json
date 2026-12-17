@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "date": "2026-12-17",
+  "n": 3,
+  "slug": "sell-this-spoon",
+  "emoji": "🥄",
+  "object": "a spoon from the kitchen",
+  "title_plain": "Sell a spoon in 10 seconds flat",
+  "day": "big",
+  "teaser": "You have 10 seconds to grab their attention. Your new tool: the 10-second hook."
+ },
+ "page": {
+  "title": "Sell a spoon in <span class=\"hl\">10 seconds flat</span>",
+  "mission": "Pick one spoon from the kitchen. Tonight, sell it to Mom and Dad. The twist: your first 10 seconds must make them stop and look. No 'Um, so, this is a spoon.'",
+  "buyers": [
+   {
+    "who": "Dad",
+    "emoji": "👨‍💼",
+    "clues": [
+     "Find out: what does Dad eat with a spoon most often?",
+     "Find out: what makes Dad laugh or lean in when someone talks?",
+     "Find out: does Dad like a big surprise or a smart question more?"
+    ]
+   },
+   {
+    "who": "Mom",
+    "emoji": "👩",
+    "clues": [
+     "Find out: which spoon in the kitchen does Mom reach for first, and why?",
+     "Find out: what is Mom usually doing when you get home from school?",
+     "Find out: what kind of show or story grabs her attention fastest?"
+    ]
+   }
+  ],
+  "tool": {
+   "n": 3,
+   "level": 1,
+   "name": "The 10-second hook",
+   "idea": "Win attention in the first 10 seconds with a question, a surprise or a mini-show.",
+   "steps": [
+    {
+     "t": "Kill the boring opener",
+     "d": "Never start with 'This is a…'. Your buyer already knows what it is. Start with something they don't expect."
+    },
+    {
+     "t": "Pick your hook type",
+     "d": "Choose one: a question they want to answer, a surprising fact or claim, or a tiny show they can watch."
+    },
+    {
+     "t": "Make it about them",
+     "d": "The best hooks point at the buyer's life. Use what you found out from your clues."
+    },
+    {
+     "t": "Time it",
+     "d": "Say your hook out loud with a timer. If it takes more than 10 seconds, cut words."
+    },
+    {
+     "t": "Pause, then bridge",
+     "d": "After the hook, stop for one second. Then connect it to your object and keep going."
+    }
+   ],
+   "example": "Selling a water bottle: a weak start is 'This is my bottle.' A hook is 'Quick question: how many times did you get up for a drink today?' Now the buyer is counting, and listening. Which kind of hook fits your spoon?"
+  },
+  "tactics": [
+   {
+    "t": "Open with a hook, timed",
+    "d": "Have Isla start a 10-second timer. Your hook must land before it beeps."
+   },
+   {
+    "t": "Use a benefit after the hook",
+    "d": "Reuse Challenge #2. Right after the hook, say one 'which means you…' line."
+   },
+   {
+    "t": "Bring a 'Did you know?' poster or prop",
+    "d": "Make one big sign or simple prop that helps your hook surprise them."
+   },
+   {
+    "t": "Say your price and ask for the yes",
+    "d": "Name one clear price. Ask if they'd like to buy it. Then stop talking and wait."
+   }
+  ],
+  "team": {
+   "pitch": "A hook works on teammates too! Don't start with 'Can you help me?' Start with something that makes Isla and Leo say 'Wait, what?' Then offer a fun job and a share of the bonus.",
+   "isla": "The timekeeper and designer. She runs the 10-second timer and makes the 'Did you know?' poster with big, bold letters.",
+   "leo": "The drumroll. He does a loud drumroll on the table before your hook, then holds the spoon up high like a trophy at the big moment."
+  },
+  "plan": [
+   {
+    "k": "Three hook ideas",
+    "p": "Write one question, one surprise and one mini-show idea for a spoon."
+   },
+   {
+    "k": "Which hook for Dad?",
+    "p": "Look at your clues. Which of the three would make him lean in?"
+   },
+   {
+    "k": "Which hook for Mom?",
+    "p": "Would the same hook work on her, or does she need a different one?"
+   },
+   {
+    "k": "My 10-second test",
+    "p": "Time your best hook out loud. How many seconds? What can you cut?"
+   },
+   {
+    "k": "The bridge",
+    "p": "Write the sentence that goes from your hook to the spoon's best benefit."
+   },
+   {
+    "k": "My price and closing question",
+    "p": "Pick a fair number. Write the exact words you'll use to ask."
+   },
+   {
+    "k": "Team plan",
+    "p": "What will Isla and Leo do, and how will you share the bonus?"
+   }
+  ],
+  "drills": [
+   {
+    "q": "Dad is reading on the sofa. You walk in with the spoon. Which opener is the pro move?",
+    "opts": [
+     "Hi Dad. So, um, this is a spoon. It's metal.",
+     "Dad, quick question: what's the one food you could never eat without a spoon?"
+    ],
+    "a": 1,
+    "why": "A question makes Dad think about his own life, so he looks up and listens."
+   },
+   {
+    "q": "Mom is busy in the kitchen and says, 'I've got one minute.' Which start is better?",
+    "opts": [
+     "Watch this. Leo, drumroll! Ta-da!",
+     "Okay, so first I want to tell you about the history of spoons."
+    ],
+    "a": 0,
+    "why": "When time is short, a tiny show grabs attention fast, while a long story loses her."
+   },
+   {
+    "q": "Your hook worked and Dad is smiling. What's the pro next step?",
+    "opts": [
+     "Keep doing more tricks so he stays happy.",
+     "Pause, then link the hook to what the spoon does for him."
+    ],
+    "a": 1,
+    "why": "A hook only opens the door, so you need a bridge to the benefit to make the sale."
+   }
+  ],
+  "footer": "Made for Dylan by Dad · Sales Challenge #3"
+ }
+}
