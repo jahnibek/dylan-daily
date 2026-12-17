@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "mathsci",
-   "subject": "Einstein and time slowing down",
-   "angle": "Why time really slows down when you move close to the speed of light"
-  },
-  {
    "category": "lego",
    "subject": "LEGO Ideas",
    "angle": "How fans' own designs get turned into real LEGO sets"
@@ -652,6 +647,10 @@
   {
    "date": "2026-12-16",
    "subject": "How Hawk-Eye calls lines in tennis"
+  },
+  {
+   "date": "2026-12-17",
+   "subject": "Einstein and time slowing down"
   }
  ]
 }
