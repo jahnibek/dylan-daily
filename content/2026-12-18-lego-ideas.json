@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-18",
+  "slug": "lego-ideas",
+  "category": "lego",
+  "emoji": "💡",
+  "title_plain": "Your LEGO build could end up in real stores",
+  "teaser": "How fans' own LEGO designs can win votes and become real sets."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "Your LEGO build could end up <span class=\"hl\">in real stores</span>",
+  "sub": "The story of LEGO Ideas",
+  "bigIdea": "On LEGO Ideas, any fan can upload a set idea. If 10,000 people support it, it gets a shot at becoming <span class=\"hl\">a real LEGO set</span>.",
+  "cards": [
+   {"emo": "💭", "title": "Fans become the designers", "front": "Where do LEGO Ideas sets come from?", "back": "It began in 2008 as LEGO CUUSOO, with a Japanese company. Kūsō is Japanese for \"daydream\". Fans upload a model and describe their set idea.", "tryit": "Pick a favourite place, like a tennis court or a ramen shop. Build a mini version in 15 minutes."},
+   {"emo": "🗳️", "title": "The 10,000 supporter race", "front": "How many fans must say yes?", "back": "A project needs 10,000 supporters. First it needs 100 in 60 days, then 1,000 within a year. Then 5,000 and 10,000, with six months for each.", "tryit": "Work it out: if a project gets 50 new supporters a day, how many days until 10,000?"},
+   {"emo": "📏", "title": "Rules make it buildable", "front": "Can you submit any idea at all?", "back": "No. Projects must use existing LEGO pieces, with no new molds. They need 200 to 5,000 pieces. Toys owned by rival toy companies are usually out.", "tryit": "Build something cool in 15 minutes using only 20 pieces. See how limits push you to be creative."},
+   {"emo": "🔍", "title": "The review board decides", "front": "Does 10,000 votes mean it's made?", "back": "Not always. LEGO reviews qualifying projects three times a year, and some get rejected. In one 2015 review, not a single project was picked.", "tryit": "Show a build to Isla or Leo. Like a review board, ask them for one thing to change."},
+   {"emo": "🚀", "title": "From fan build to shelf", "front": "What happens to a winning idea?", "back": "LEGO designers polish it. The fan gets 10 copies, 1% of net sales and credit in the set. The Saturn V set has 1,969 pieces, matching the Moon landing year.", "tryit": "Hide a secret meaning in your next build, like a number of pieces or a special colour."}
+  ],
+  "words": [
+   {"w": "Supporter", "d": "A fan who clicks to back a LEGO Ideas project they like."},
+   {"w": "Mold", "d": "A metal shape that plastic is pressed into to make a brick."},
+   {"w": "Royalty", "d": "A small share of the money each time your creation is sold."},
+   {"w": "Net sales", "d": "Sales money left after things like returns and discounts are taken off."},
+   {"w": "Fan Designer", "d": "A fan whose own LEGO Ideas project becomes an official set."}
+  ],
+  "quiz": [
+   {"q": "A new project gets 80 supporters in its first 60 days. What happens?", "opts": ["It moves to the review", "It expires", "It gets a year to reach 1,000"], "a": 1, "hint": "Look at the very first goal on the supporter race card.", "why": "Projects need 100 supporters in the first 60 days, or they expire."},
+   {"q": "Which of these projects breaks the size rules?", "opts": ["A 150-piece mini car", "A 4,000-piece castle", "A 300-piece tennis court"], "a": 0, "hint": "Check the smallest and the biggest sizes allowed.", "why": "Projects need at least 200 pieces, so 150 is too small."},
+   {"q": "What does a fan designer get when their set is made?", "opts": ["Their own LEGO store", "Free LEGO for life", "10 copies and 1% of net sales"], "a": 2, "hint": "Think about the card on going from fan build to shelf.", "why": "Fan designers get 10 copies, a 1% royalty and credit in the set."},
+   {"q": "The Tuxedo Cat creator made a video that went viral. Why did that help?", "opts": ["It let LEGO skip the review", "It brought new supporters to the project", "It made the set cheaper"], "a": 1, "hint": "What does every project need lots of before review?", "why": "More people saw the project, so more fans supported it and it hit 10,000."}
+  ],
+  "think": "If you made a LEGO Ideas project, what would it be? How would you convince 10,000 people to support it?",
+  "tries": [
+   "Build a 15-minute mini version of a set you wish LEGO made",
+   "Draw the box art for your set, with a name and a piece count",
+   "Ask three family members if they'd support your idea, and why",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and LEGO Ideas (ideas.lego.com)"
+ }
+}
