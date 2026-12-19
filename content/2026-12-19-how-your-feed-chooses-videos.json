@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-19",
+  "slug": "how-your-feed-chooses-videos",
+  "category": "skills",
+  "emoji": "📱",
+  "title_plain": "How to take control of your YouTube and TikTok feed",
+  "teaser": "Every like and swipe teaches the algorithm. Here's how to steer it."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to <span class=\"hl\">take control</span> of your YouTube and TikTok feed",
+  "sub": "A skill you can use today",
+  "bigIdea": "Your feed isn't random. It's a guess built from <span class=\"hl\">everything you tap, watch and skip</span>, and you can steer that guess.",
+  "cards": [
+   {"emo": "🧠", "title": "Know what an algorithm is", "front": "Who picks the next video you see?", "back": "A recommender system: a computer recipe that guesses what you'll like next. People call it \"the algorithm.\" It's like a coach planning drills from watching your matches.", "tryit": "Open YouTube's home page. Guess why each of the top 5 videos was picked for you."},
+   {"emo": "👆", "title": "Every tap is a signal", "front": "What does the app learn from you?", "back": "TikTok counts likes, shares, follows, comments and videos you finish. YouTube says it learns from over 80 billion signals, including clicks, likes, dislikes and shares.", "tryit": "For 10 minutes of scrolling, tally how many videos you like, skip or watch to the end."},
+   {"emo": "⏱️", "title": "Watch time beats clicks", "front": "Why isn't a click enough?", "back": "A flashy thumbnail can trick you into clicking. So in 2012, YouTube started counting how long people actually watch. Views dropped 20% at first, and YouTube kept it anyway.", "tryit": "Find one clickbait thumbnail on your feed. Did the video match it? Rate it 1 to 5."},
+   {"emo": "👥", "title": "Similar people, similar picks", "front": "How does it guess what's new for you?", "back": "It finds people who liked the same things as you, then shows you what else they liked. This trick is called collaborative filtering. Most apps mix it with other clues.", "tryit": "Ask a friend for their top 3 channels. Would your feed suggest them? Why or why not?"},
+   {"emo": "🎮", "title": "Grab the controller", "front": "Can you change what your feed shows?", "back": "Yes! On TikTok, press and hold a video, then tap \"Not interested.\" On YouTube, you can pause or delete your watch history. Your feed learns from that too.", "tryit": "With Dad, find the \"Not interested\" button on one app. Use it on one video you don't want."}
+  ],
+  "words": [
+   {"w": "Algorithm", "d": "A set of steps a computer follows to solve a problem."},
+   {"w": "Recommender system", "d": "A program that suggests things you might like."},
+   {"w": "Signal", "d": "A clue, like a like or a skip, the app learns from."},
+   {"w": "Watch time", "d": "How long you actually keep watching a video."},
+   {"w": "Filter bubble", "d": "When your feed only shows one kind of thing, over and over."}
+  ],
+  "quiz": [
+   {"q": "You watch three Brawl Stars videos to the end. What's your feed likely to do next?", "opts": ["Show you more Brawl Stars videos", "Stop showing gaming videos", "Show cooking videos only"], "a": 0, "hint": "Think about what finishing a video tells the app.", "why": "Watching to the end is a strong signal that you liked it, so the app serves more."},
+   {"q": "Why did YouTube start counting watch time and not just clicks?", "opts": ["Clicks were too hard to count", "A click doesn't prove you liked the video", "Watch time uses less battery"], "a": 1, "hint": "Remember what a flashy thumbnail can do.", "why": "Clickbait gets clicks, but people leave fast, so watch time shows what they really enjoy."},
+   {"q": "Your feed is full of one prank channel you're bored of. What's the best move?", "opts": ["Keep watching so it goes away", "Delete the whole app forever", "Tap \"Not interested\" on those videos"], "a": 2, "hint": "Which choice sends the app a clear signal?", "why": "\"Not interested\" tells the algorithm directly, so it shows less of that content."},
+   {"q": "You love tennis and Mia loves tennis and LEGO. What might collaborative filtering show you?", "opts": ["LEGO videos", "Weather reports", "Nothing new at all"], "a": 0, "hint": "Look at what Mia likes that you haven't tried yet.", "why": "It assumes people who agree on one thing may like each other's other picks too."}
+  ],
+  "think": "Plan your dream feed: what 3 kinds of videos do you want more of, and what signals will you send this week to get them?",
+  "tries": [
+   "Small project: spend one week training your feed toward one new interest, like tennis drills or drawing",
+   "Use \"Not interested\" on 3 videos that waste your time",
+   "Pick one video a day that teaches you something, and watch it to the end",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, YouTube Official Blog (On YouTube's recommendation system), TikTok Newsroom (How TikTok recommends videos #ForYou)"
+ }
+}
