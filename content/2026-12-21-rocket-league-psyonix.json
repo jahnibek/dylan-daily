@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-21",
+  "slug": "rocket-league-psyonix",
+  "category": "games",
+  "emoji": "🚀",
+  "title_plain": "How a flop with a silly name became Rocket League",
+  "teaser": "Rocket cars playing soccer flopped once. Then Psyonix tried again."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a <span class=\"hl\">flop with a silly name</span> became Rocket League",
+  "sub": "The story of Psyonix and Rocket League",
+  "bigIdea": "Psyonix's first car-soccer game barely got noticed. Seven years later, they <span class=\"hl\">fixed what players disliked</span> and made a worldwide hit.",
+  "cards": [
+   {"emo": "🛠️", "title": "A mod started everything", "front": "Where did rocket cars playing soccer come from?", "back": "Dave Hagewood made vehicle mods for the game Unreal Tournament 2003. Epic Games hired him to add his mode to the next game. Then he started his own studio, Psyonix.", "tryit": "Pick a game you love. Write one \"mod\" idea that would change how it plays."},
+   {"emo": "⚽", "title": "Add a ball, find the fun", "front": "How did they find the winning idea?", "back": "Psyonix tried races and mazes with physics cars. Nothing clicked. Then they dropped a giant ball into the arena, and it worked. Rocket boosts let the cars fly.", "tryit": "Grab a LEGO or toy car and a ball. Invent a 1-minute game. Which rule makes it fun?"},
+   {"emo": "📉", "title": "The flop with the long name", "front": "Was the first version a hit?", "back": "Supersonic Acrobatic Rocket-Powered Battle-Cars came out in 2008 with almost no marketing. It got 2 million downloads but wasn't a success. A designer later called its name \"the worst game name of all time.\"", "tryit": "Give a game or LEGO set you own a new, catchy name of just 2 words."},
+   {"emo": "🔧", "title": "Fix what players disliked", "front": "What changed the second time?", "back": "They doubled the frame rate from 30 to 60. They built proper servers and made it friendlier for beginners. They even cut power-ups, because they distracted from the game.", "tryit": "Ask a friend what bugs them about a game you both play. Write down the top fix."},
+   {"emo": "🌍", "title": "Launch smart, then go global", "front": "How did it get so big?", "back": "In July 2015 it was free for PlayStation Plus members, which brought about 6 million downloads. Streamers shared clips. By early 2018 it had 40 million players.", "tryit": "Watch one short pro Rocket League clip with Dad. Spot one move that shows teamwork."}
+  ],
+  "words": [
+   {"w": "Mod", "d": "A fan-made change to a game that adds new parts or rules."},
+   {"w": "Physics engine", "d": "Code that makes objects bounce, fall and crash like real things."},
+   {"w": "Frame rate", "d": "How many pictures per second a game shows. More looks smoother."},
+   {"w": "Esports", "d": "Video games played as pro competitions, with teams, fans and prizes."},
+   {"w": "Free-to-play", "d": "A game you can download and play without paying for it."}
+  ],
+  "quiz": [
+   {"q": "Psyonix tried races and mazes with its physics cars. What finally made it fun?", "opts": ["A finish line", "A giant ball", "Power-up boxes"], "a": 1, "hint": "Think about the sport the game looks like.", "why": "Adding a big ball turned driving around into car soccer, and the idea clicked."},
+   {"q": "Psyonix tested power-ups for Rocket League. Why did they leave them out?", "opts": ["They cost too much to make", "Fans wanted twice as many", "They distracted from the main game"], "a": 2, "hint": "Think about keeping the game simple and fair.", "why": "The team stripped the game to its core, because power-ups pulled attention from the soccer."},
+   {"q": "Battle-Cars had almost no marketing. What did Psyonix do differently for Rocket League?", "opts": ["Gave early copies to YouTube and Twitch streamers", "Bought huge TV ads right away", "Kept the game secret until launch"], "a": 0, "hint": "Where do you usually discover new games?", "why": "Clips from streamers spread fast online, so lots of people heard about it for free."},
+   {"q": "Rocket League runs at 60 frames per second, not 30. What does that mean for you?", "opts": ["Longer matches", "Bigger arenas", "Smoother motion, so you can react faster"], "a": 2, "hint": "Look at what frame rate means in Words to know.", "why": "More pictures each second make movement smoother, which matters in a fast game."}
+  ],
+  "think": "Psyonix turned a flop into a hit by listening to players and trying again. What's one thing you could try again, like a tennis shot or a build, and what would you change the second time?",
+  "tries": [
+   "Watch or play one Rocket League match and count how many times a team passes the ball",
+   "Invent a mini-game with a toy car and a ball, then improve one rule",
+   "Pick one of your own \"flops\" and write one fix to try this week",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Polygon, The Verge"
+ }
+}
