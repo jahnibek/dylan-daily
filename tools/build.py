@@ -16,7 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {"tennis": "Tennis", "games": "Games", "screen": "Movies & Shows",
         "books": "Books", "anime": "Anime & Manga", "wildcard": "Wildcard",
         "skills": "Skills", "howitworks": "How Stuff Works",
-        "mathsci": "Science & Math", "lego": "LEGO"}
+        "mathsci": "Science & Math", "lego": "LEGO",
+        "creators": "YouTubers & Gamers", "brands": "Snacks & Style"}
 
 
 def fail(msg):

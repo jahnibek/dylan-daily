@@ -7,7 +7,7 @@ A daily interactive report for Dylan (13) about the people behind the things he 
 1. **Pick today's topic.** Take the first item in `data/topics.json` → `queue`. Use its `subject` and `angle`. If that subject already appears in `done`, skip to the next one.
 2. **Research.** Read the subject's Wikipedia page, plus one more reliable source (an official site, a major news outlet or Guinness World Records). Use only facts you've read in a source. Prefer round numbers a 13-year-old can picture, and give years for anything that changes, like rankings or sales.
 3. **Write the content file** `content/YYYY-MM-DD-<slug>.json`, using today's date in Almaty (UTC+5). Copy the shape of any existing file in `content/`:
-   - `meta`: `date`, `slug` (lowercase-hyphenated), `category` (one of `tennis`, `games`, `screen`, `books`, `anime`, `lego`, `wildcard`, `skills`, `howitworks`, `mathsci`), `emoji`, `title_plain` (no HTML), and `teaser` (one sentence, at most about 15 words).
+   - `meta`: `date`, `slug` (lowercase-hyphenated), `category` (one of `tennis`, `games`, `screen`, `books`, `anime`, `lego`, `wildcard`, `skills`, `howitworks`, `mathsci`, `creators`, `brands`), `emoji`, `title_plain` (no HTML), and `teaser` (one sentence, at most about 15 words).
    - `page`: `kind` is "Report for Dylan" and `readTime` is "4 min read". `title` is a fun, curiosity-driven headline with one phrase wrapped in `<span class="hl">…</span>`. `sub` is "The story of …". `bigIdea` is one or two sentences with one highlighted phrase.
    - `cards`: exactly 5. Each has an emoji, a `title` of at most 6 words, a `front` teaser, a `back` of at most 30 words, and a `tryit` with a concrete action for Dylan.
    - `words`: 3–5 terms, each with a definition of at most 15 words.
@@ -80,6 +80,25 @@ Once a week, a report that makes Dylan think hard. Each one is built around one 
 - **Quiz:** at least 3 of the 4 questions are problems to work out, not facts to remember. Hints suggest a strategy (draw it, try a smaller case, look for a pattern) without giving the answer. The `why` shows the reasoning.
 - **Think** is an open puzzle or "what if" question with no single right answer.
 - Check every calculation and answer twice before building.
+
+## YouTubers & Gamers reports (category `creators`)
+
+About once a week. The story of a famous YouTuber, streamer or pro gamer: how they started, the practice behind their skill, the setbacks and how they grew a channel or won big.
+- **Research** Wikipedia plus one reliable source, such as Guinness World Records, an esports organiser's official site (for example the Fortnite World Cup) or a major news outlet.
+- Pick only family-friendly creators. Skip anyone mainly known for controversies, mature or horror content, or pranks that hurt people.
+- Focus on the work: practice hours, filming and editing, learning from failed videos, teamwork. Never present follower counts or money as the goal, and don't promote sponsors or merch.
+- Each card's `tryit` is something like planning a video idea, practising one game skill for 15 minutes or noticing an editing trick.
+
+## Snacks & Style reports (category `brands`)
+
+About once a week. The story of the person who created a famous snack, sweet, clothing or shoe brand: the invention, the early failures and how a small idea grew.
+- **Research** Wikipedia plus the company's official history page or a major news outlet.
+- Tell the inventor's story, not an advert. Don't urge Dylan to buy anything, and make no health or diet claims about food.
+- Each card's `tryit` is a design or thinking challenge, like sketching his own logo or shoe, or inventing a snack name and package.
+
+## Movies, shows and cartoons (category `screen`)
+
+`screen` also covers the creators of famous teen movies and cartoons. Pick only films rated G, PG or PG-13 with kid-friendly content, and cartoons made for kids or families.
 
 ## Sales Challenge (Thursday, a second email)
 

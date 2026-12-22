@@ -1,10 +1,15 @@
 {
- "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
+ "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic, a lego topic, a creators topic (famous family-friendly YouTubers and gamers) and a brands topic (creators of famous snacks, clothes and shoes) about once a week each, teen-movie and cartoon creators within screen, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
    "category": "books",
    "subject": "J.R.R. Tolkien",
    "angle": "How a language-loving professor created Middle-earth"
+  },
+  {
+   "category": "creators",
+   "subject": "Jimmy Donaldson / MrBeast",
+   "angle": "How a kid who uploaded videos for years with few views learned what makes people click"
   },
   {
    "category": "wildcard",
@@ -22,6 +27,11 @@
    "angle": "How Lego went from almost broke to blockbuster movies"
   },
   {
+   "category": "brands",
+   "subject": "René Lacoste / Lacoste",
+   "angle": "How a tennis champion nicknamed 'the Crocodile' invented the polo shirt"
+  },
+  {
    "category": "howitworks",
    "subject": "How anime is made",
    "angle": "From storyboard to key frames to voice acting: how an episode like One Piece gets made"
@@ -35,6 +45,11 @@
    "category": "anime",
    "subject": "ONE / One-Punch Man",
    "angle": "How a web comic drawn in rough sketches became a worldwide hit"
+  },
+  {
+   "category": "screen",
+   "subject": "Stephen Hillenburg / SpongeBob SquarePants",
+   "angle": "How a marine biology teacher created SpongeBob"
   },
   {
    "category": "tennis",
@@ -52,6 +67,11 @@
    "angle": "How a lefty with magic touch at the net became a champion and a great tennis commentator"
   },
   {
+   "category": "creators",
+   "subject": "Kyle 'Bugha' Giersdorf",
+   "angle": "How a 16-year-old won the first Fortnite World Cup"
+  },
+  {
    "category": "skills",
    "subject": "Build your own LEGO MOC",
    "angle": "Plan, build and improve your own creation without instructions"
@@ -65,6 +85,11 @@
    "category": "games",
    "subject": "Clash Royale / Clash of Clans",
    "angle": "How Supercell's small teams make giant mobile hits"
+  },
+  {
+   "category": "brands",
+   "subject": "Hans Riegel / Haribo",
+   "angle": "How one man with a sack of sugar and a kettle started Haribo gummy bears"
   },
   {
    "category": "anime",
@@ -82,6 +107,11 @@
    "angle": "What happens near a black hole, and how scientists took the first picture of one"
   },
   {
+   "category": "screen",
+   "subject": "Robert Zemeckis & Bob Gale / Back to the Future",
+   "angle": "How two friends wrote a time-travel movie that studios kept rejecting"
+  },
+  {
    "category": "wildcard",
    "subject": "Usain Bolt",
    "angle": "How a cricket-loving kid became the fastest human ever"
@@ -95,6 +125,11 @@
    "category": "howitworks",
    "subject": "Why tennis balls are yellow and fuzzy",
    "angle": "The science of the felt, the pressure inside and why TV changed the color"
+  },
+  {
+   "category": "creators",
+   "subject": "Mark Rober",
+   "angle": "How a NASA engineer became a YouTube science star"
   },
   {
    "category": "skills",
@@ -112,6 +147,11 @@
    "angle": "How Taylor Fritz became America's top player"
   },
   {
+   "category": "brands",
+   "subject": "Phil Knight & Bill Bowerman / Nike",
+   "angle": "How a running coach's waffle iron helped start Nike"
+  },
+  {
    "category": "howitworks",
    "subject": "How roller coasters work",
    "angle": "Gravity, speed and loops: the physics that makes coasters thrilling and safe"
@@ -125,6 +165,11 @@
    "category": "lego",
    "subject": "LEGO robotics",
    "angle": "How kids program LEGO robots and compete with them"
+  },
+  {
+   "category": "screen",
+   "subject": "Alex Hirsch / Gravity Falls",
+   "angle": "How summers with his twin sister inspired Gravity Falls"
   },
   {
    "category": "books",
@@ -142,6 +187,11 @@
    "angle": "How the 'god of manga' created Astro Boy"
   },
   {
+   "category": "creators",
+   "subject": "Lee 'Faker' Sang-hyeok",
+   "angle": "How Faker became the greatest League of Legends player ever"
+  },
+  {
    "category": "screen",
    "subject": "Spider-Man: Into the Spider-Verse",
    "angle": "How the Spider-Verse artists invented a brand-new animation look"
@@ -155,6 +205,11 @@
    "category": "wildcard",
    "subject": "The Open Era of 1968",
    "angle": "How tennis opened its biggest tournaments to pros and changed the sport forever"
+  },
+  {
+   "category": "brands",
+   "subject": "Fredric Baur / Pringles",
+   "angle": "How a chemist designed the stackable Pringles chip and its tube"
   },
   {
    "category": "skills",
@@ -172,6 +227,11 @@
    "angle": "How Michael Jordan got cut from his school team and came back"
   },
   {
+   "category": "screen",
+   "subject": "Chris Columbus & John Hughes / Home Alone",
+   "angle": "How Home Alone became a holiday classic"
+  },
+  {
    "category": "anime",
    "subject": "Muneyuki Kaneshiro / Blue Lock",
    "angle": "How a manga turned soccer training into a competition of skills and mindset"
@@ -185,6 +245,11 @@
    "category": "books",
    "subject": "Kwame Alexander",
    "angle": "How The Crossover turned basketball into poetry"
+  },
+  {
+   "category": "creators",
+   "subject": "Dude Perfect",
+   "angle": "How five college roommates turned backyard trick shots into world records"
   },
   {
    "category": "tennis",
@@ -202,6 +267,11 @@
    "angle": "How headphones make sound to erase sound"
   },
   {
+   "category": "brands",
+   "subject": "Paul Van Doren / Vans",
+   "angle": "How a family shoe shop became the skateboarders' favourite shoe"
+  },
+  {
    "category": "tennis",
    "subject": "Andy Murray",
    "angle": "How Andy Murray ended Britain's 77-year Wimbledon wait"
@@ -215,6 +285,11 @@
    "category": "screen",
    "subject": "Pixar / Ed Catmull",
    "angle": "How Pixar made Toy Story, the first fully computer-animated movie"
+  },
+  {
+   "category": "screen",
+   "subject": "Dan Povenmire & Jeff 'Swampy' Marsh / Phineas and Ferb",
+   "angle": "How two friends pitched Phineas and Ferb for 16 years"
   },
   {
    "category": "howitworks",
@@ -232,6 +307,11 @@
    "angle": "The biggest, tallest and longest LEGO builds ever made"
   },
   {
+   "category": "creators",
+   "subject": "Tyler 'Ninja' Blevins",
+   "angle": "How a Halo pro became the most famous Fortnite streamer"
+  },
+  {
    "category": "wildcard",
    "subject": "The Wright Brothers",
    "angle": "How two bicycle makers taught the world to fly"
@@ -245,6 +325,11 @@
    "category": "skills",
    "subject": "Draw your first manga page",
    "angle": "Panels, speed lines and expressions: make a one-page manga about your own hero"
+  },
+  {
+   "category": "brands",
+   "subject": "Enric Bernat / Chupa Chups",
+   "angle": "How a lollipop on a stick got a logo by Salvador Dalí"
   },
   {
    "category": "tennis",
@@ -262,6 +347,11 @@
    "angle": "How Smile turned a dental disaster into a bestselling graphic novel"
   },
   {
+   "category": "screen",
+   "subject": "Steven Spielberg",
+   "angle": "How a kid making home movies became the director of E.T. and Jurassic Park"
+  },
+  {
    "category": "games",
    "subject": "Mario Kart",
    "angle": "How Nintendo invented the kart-racing game"
@@ -277,6 +367,11 @@
    "angle": "How a fast, fighting Aussie became the youngest men's No. 1 at age 20"
   },
   {
+   "category": "brands",
+   "subject": "Levi Strauss & Jacob Davis / jeans",
+   "angle": "How two men invented blue jeans for gold miners"
+  },
+  {
    "category": "screen",
    "subject": "Wallace & Gromit / Aardman",
    "angle": "How Aardman makes movies one clay frame at a time"
@@ -290,6 +385,11 @@
    "category": "wildcard",
    "subject": "Walt Disney",
    "angle": "How Walt Disney went broke before creating Mickey Mouse"
+  },
+  {
+   "category": "brands",
+   "subject": "Pietro Ferrero / Nutella",
+   "angle": "How a baker in post-war Italy created the spread that became Nutella"
   },
   {
    "category": "games",
