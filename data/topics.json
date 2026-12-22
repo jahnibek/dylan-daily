@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic and a lego topic about once a week each, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "anime",
-   "subject": "Haruichi Furudate / Haikyu!!",
-   "angle": "How a former volleyball player turned his sport into the hit manga Haikyu!!"
-  },
-  {
    "category": "books",
    "subject": "J.R.R. Tolkien",
    "angle": "How a language-loving professor created Middle-earth"
@@ -648,6 +643,10 @@
   {
    "date": "2026-12-21",
    "subject": "Rocket League / Psyonix"
+  },
+  {
+   "date": "2026-12-22",
+   "subject": "Haruichi Furudate / Haikyu!!"
   }
  ]
 }

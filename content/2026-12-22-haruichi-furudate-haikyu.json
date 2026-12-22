@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "slug": "haruichi-furudate-haikyu",
+  "category": "anime",
+  "emoji": "🏐",
+  "title_plain": "How a school volleyball player drew a 75-million-copy hit",
+  "teaser": "How Haikyu!!'s creator turned his school volleyball club into a giant hit."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a school <span class=\"hl\">volleyball player</span> drew a 75-million-copy hit",
+  "sub": "The story of Haruichi Furudate and Haikyu!!",
+  "bigIdea": "Haruichi Furudate played volleyball at school, then drew the sport he loved. His story shows that <span class=\"hl\">what you know best can become your best idea</span>.",
+  "cards": [
+   {"emo": "🏐", "title": "A kid in the volleyball club", "front": "Did Furudate really play volleyball?", "back": "Yes. Born in 1983 in Iwate, Japan, he joined the volleyball club in middle and high school. Club time was his favourite part of school.", "tryit": "Draw yourself in the middle of your best tennis point. Add speed lines to show the action."},
+   {"emo": "🎨", "title": "Design school, then a prize", "front": "How did he start making manga?", "back": "After high school he studied at a design school. In 2008, at 25, his one-shot King Kid won an honorable mention in a Jump contest.", "tryit": "Draw one character in 10 minutes. Then redraw it and fix one thing you don't like."},
+   {"emo": "👻", "title": "A different first series", "front": "Was Haikyu!! his first series?", "back": "No. His first Weekly Shonen Jump series came in 2010. It was called Philosophy School, Yotsuya Sensei's Ghost Stories. Volleyball came next.", "tryit": "List 3 things you know better than most kids. Circle the one that would make the best story."},
+   {"emo": "🧪", "title": "Testing the idea first", "front": "How did Haikyu!! begin?", "back": "He tested it with two one-shots in 2011. The full series then ran in Weekly Shonen Jump from 2012 to 2020 and filled 45 volumes.", "tryit": "Before a big LEGO build, make a tiny test version in 5 minutes. What would you change?"},
+   {"emo": "🦅", "title": "Small player, big jumps", "front": "What is Haikyu!! about?", "back": "Short Shoyo Hinata is inspired by a player called 'The Little Giant'. Over 75 million copies were out by 2025. The anime began in 2014.", "tryit": "Watch one Haikyu!! episode. Notice how the artists make a jump look huge and slow."}
+  ],
+  "words": [
+   {"w": "Mangaka", "d": "A person who writes and draws manga comics."},
+   {"w": "One-shot", "d": "A single complete manga story, not a series."},
+   {"w": "Serialization", "d": "When a manga comes out chapter by chapter in a magazine."},
+   {"w": "Setter", "d": "The volleyball player who sets up the ball for teammates to hit."},
+   {"w": "Copies in circulation", "d": "How many copies of the books have been printed and sent out."}
+  ],
+  "quiz": [
+   {"q": "What did Furudate do in middle and high school?", "opts": ["Joined the volleyball club", "Played on a tennis team", "Worked in a manga studio"], "a": 0, "hint": "Think about where Haikyu!! got its sport from.", "why": "He was in his school's volleyball club, and those memories fed his manga."},
+   {"q": "How old was he when King Kid won its prize?", "opts": ["15", "25", "40"], "a": 1, "hint": "He went to design school after high school first.", "why": "King Kid won an honorable mention in 2008, when he was 25."},
+   {"q": "How did Furudate test the Haikyu!! idea?", "opts": ["He ran a reader vote", "He made an anime first", "He drew two one-shots in 2011"], "a": 2, "hint": "Look at the word for a single complete story.", "why": "Two short one-shots came before the full series started in 2012."},
+   {"q": "What does Haikyu!! say about height?", "opts": ["Only tall players can win", "You don't need to be tall to fly", "Short players should be setters"], "a": 1, "hint": "Think about who Hinata looks up to and his nickname.", "why": "Hinata, inspired by 'The Little Giant', shows that skill and jumping beat height."}
+  ],
+  "think": "Furudate turned his school volleyball days into a story. Which part of your life, like tennis, LEGO or a game, could you turn into a comic?",
+  "tries": [
+   "Draw a 4-panel comic of a tennis rally, with you as the hero",
+   "Watch one Haikyu!! episode and count how often a teammate helps Hinata score",
+   "Ask a shorter tennis player you admire how they beat taller opponents",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and VIZ Media"
+ }
+}
