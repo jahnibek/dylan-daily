@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "slug": "jrr-tolkien-middle-earth",
+  "category": "books",
+  "emoji": "🧝",
+  "title_plain": "How a professor's made-up languages grew into Middle-earth",
+  "teaser": "How a word-loving professor invented Elvish, then built a whole world for it."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a professor's <span class=\"hl\">made-up languages</span> grew into Middle-earth",
+  "sub": "The story of J.R.R. Tolkien",
+  "bigIdea": "J.R.R. Tolkien invented languages just for fun. Then he built a world where they could live. His story shows that <span class=\"hl\">a weird hobby can grow into something huge</span>.",
+  "cards": [
+   {"emo": "🌿", "title": "A boy who loved words", "front": "What did young Tolkien love most?", "back": "Born in 1892 in South Africa, he grew up near Birmingham, England. His mum taught him Latin early. Language lessons were his favourite.", "tryit": "Invent 5 words in your own secret language, like words for 'ace', 'rally' and 'net'."},
+   {"emo": "🔤", "title": "Making up languages for fun", "front": "Did he really invent languages as a kid?", "back": "Yes. As a teen, he and his cousins made up a language called Nevbosh. Then he made his own, Naffarin. He invented alphabets too.", "tryit": "Design your own letters for A, D, L, N and Y. Write your name in them."},
+   {"emo": "🧝", "title": "Elvish built from real sounds", "front": "Where does Elvish come from?", "back": "His most developed Elvish languages are Quenya and Sindarin. Quenya mixed sounds from Latin, Finnish, Welsh, English and Greek. He wanted it to sound beautiful.", "tryit": "Pick your favourite-sounding word from any language you know. Say why it sounds good."},
+   {"emo": "📝", "title": "A blank page, a hobbit", "front": "How did The Hobbit start?", "back": "While marking exam papers, he found a blank page. He wrote: \"In a hole in the ground there lived a hobbit.\" Then he asked: what is a hobbit?", "tryit": "Write one first line about a creature nobody has heard of. Then answer 3 questions about it."},
+   {"emo": "📚", "title": "A 10-year-old said yes", "front": "Who decided The Hobbit should be a book?", "back": "The publisher let his 10-year-old son Rayner read it. Rayner approved! It came out in 1937. The Lord of the Rings took over ten years more.", "tryit": "Review a book or game for Dad in 3 sentences, like Rayner did. Would you publish it?"}
+  ],
+  "words": [
+   {"w": "Philologist", "d": "Someone who studies how languages work and change over time."},
+   {"w": "Constructed language", "d": "A language someone invented on purpose, like Elvish or Klingon."},
+   {"w": "Middle-earth", "d": "Tolkien's made-up world, home of hobbits, elves and dwarves."},
+   {"w": "Anglo-Saxon", "d": "Old English, spoken in England over a thousand years ago."},
+   {"w": "The Inklings", "d": "Tolkien's writing club of friends, including Narnia author C.S. Lewis."}
+  ],
+  "quiz": [
+   {"q": "What were Tolkien's favourite lessons as a boy?", "opts": ["Maths", "Languages", "Sport"], "a": 1, "hint": "Think about what he later invented for his elves.", "why": "His mum taught him Latin early, and language lessons were his favourite."},
+   {"q": "Where did Tolkien write the first line about a hobbit?", "opts": ["In a letter to a friend", "On a train ticket", "On a blank exam page"], "a": 2, "hint": "He was doing a boring job for a teacher.", "why": "While marking exams, he found a blank page and wrote the famous first line on it."},
+   {"q": "Who first read The Hobbit for the publisher?", "opts": ["A famous author", "The publisher's 10-year-old son", "A university professor"], "a": 1, "hint": "The book was for kids, so who better to test it?", "why": "Rayner Unwin, aged 10, wrote an approving report, and the book came out in 1937."},
+   {"q": "Which real languages helped shape the sound of Quenya?", "opts": ["Latin, Finnish, Welsh and more", "Only English", "None, all the sounds were new"], "a": 0, "hint": "Tolkien studied lots of old and faraway languages.", "why": "Quenya was based on Latin, with ingredients from Finnish, Welsh, English and Greek."}
+  ],
+  "think": "Tolkien's hobby of inventing languages grew into a whole world. Which of your hobbies, like tennis, LEGO or Roblox, could grow into something big if you kept at it?",
+  "tries": [
+   "Invent 10 words in your own language and use one at dinner",
+   "Draw a map of a made-up land with 5 place names in your language",
+   "Read the first chapter of The Hobbit and spot one thing Bilbo loves",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and The Tolkien Society"
+ }
+}

@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic, a lego topic, a creators topic (famous family-friendly YouTubers and gamers) and a brands topic (creators of famous snacks, clothes and shoes) about once a week each, teen-movie and cartoon creators within screen, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "books",
-   "subject": "J.R.R. Tolkien",
-   "angle": "How a language-loving professor created Middle-earth"
-  },
-  {
    "category": "creators",
    "subject": "Jimmy Donaldson / MrBeast",
    "angle": "How a kid who uploaded videos for years with few views learned what makes people click"
@@ -747,6 +742,10 @@
   {
    "date": "2026-12-22",
    "subject": "Haruichi Furudate / Haikyu!!"
+  },
+  {
+   "date": "2026-12-23",
+   "subject": "J.R.R. Tolkien"
   }
  ]
 }
