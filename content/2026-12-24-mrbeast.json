@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-24",
+  "slug": "mrbeast",
+  "category": "creators",
+  "emoji": "🎬",
+  "title_plain": "How a kid with tiny views learned what makes people click",
+  "teaser": "MrBeast uploaded for years with few fans, then studied what keeps people watching."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a kid with <span class=\"hl\">tiny views</span> learned what makes people click",
+  "sub": "The story of Jimmy Donaldson, known as MrBeast",
+  "bigIdea": "MrBeast started at 13 and spent years with only a small audience. He didn't quit. He <span class=\"hl\">studied why some videos work</span> and kept testing ideas.",
+  "cards": [
+   {"emo": "🎮", "title": "He started at 13", "front": "How old was Jimmy when he posted his first video?", "back": "He was 13, in 2012. His channel was called MrBeast6000. He made Minecraft and Call of Duty videos and rarely showed his face.", "tryit": "Write down 3 video ideas about a game you play. Which one would you click?"},
+   {"emo": "🐢", "title": "Four slow years", "front": "Did he get famous fast?", "back": "No. After about four years, in 2016, he had around 30,000 subscribers. That's small for YouTube. He kept uploading and learning anyway.", "tryit": "Pick one skill, like your serve. Write how long you've practised it, and keep going."},
+   {"emo": "🔍", "title": "Studying with friends", "front": "What did he do differently?", "back": "He and his friends studied YouTube closely. He also learned from other YouTubers. They asked: why do people click, and why do they keep watching?", "tryit": "Watch one video you loved. Note the exact second you felt hooked."},
+   {"emo": "⏱️", "title": "The 30-second rule", "front": "What did he learn about a good video?", "back": "Use simple, bright thumbnails and bold title words like \"challenge\". Then explain the big idea in the first 30 seconds, so viewers know why to stay.", "tryit": "Sketch a thumbnail for a tennis video. Use one big picture and three words or fewer."},
+   {"emo": "🔢", "title": "Counting to 100,000", "front": "Which video finally took off?", "back": "In January 2017 he posted himself counting to 100,000. It took about 40 hours to film! Its crazy, simple idea made it his breakthrough.", "tryit": "Time how long it takes you to count to 100. Then work out how long 100,000 would take."}
+  ],
+  "words": [
+   {"w": "Thumbnail", "d": "The small picture you see before you click a video."},
+   {"w": "Retention", "d": "How long viewers keep watching a video before leaving."},
+   {"w": "Click-through rate", "d": "How many people click a video after seeing its thumbnail."},
+   {"w": "Let's Play", "d": "A video of someone playing a game and talking about it."},
+   {"w": "Team Trees", "d": "A 2019 project with Mark Rober that funded over 24 million trees."}
+  ],
+  "quiz": [
+   {"q": "What kind of videos did MrBeast make at first?", "opts": ["Cooking shows", "Game videos like Minecraft", "Music videos"], "a": 1, "hint": "Think about what lots of 13-year-olds play after school.", "why": "His early channel had Let's Plays of Minecraft and Call of Duty."},
+   {"q": "Why does he explain the big idea in the first 30 seconds?", "opts": ["So viewers know why to keep watching", "Because videos must be short", "To save filming time"], "a": 0, "hint": "Think about the word retention.", "why": "A clear idea early on keeps people watching instead of leaving."},
+   {"q": "Your serve isn't improving after a month. What would MrBeast do?", "opts": ["Quit and try a new sport", "Do exactly the same thing", "Study what works and keep testing"], "a": 2, "hint": "Remember his four slow years and how he finally grew.", "why": "He studied why videos worked and kept trying new ideas until one clicked."},
+   {"q": "What made the counting video stand out?", "opts": ["Expensive special effects", "A crazy but simple idea", "A famous guest star"], "a": 1, "hint": "Could you explain it in one short sentence?", "why": "Counting to 100,000 was easy to understand but wild to actually do."}
+  ],
+  "think": "MrBeast said: \"My advice is to keep failing until you succeed.\" What's one thing in tennis, Roblox or school where you could fail a few more times on purpose to get better?",
+  "tries": [
+   "Plan a 1-minute video idea and write what happens in the first 30 seconds",
+   "Design two thumbnails for the same idea and ask Isla which she'd click",
+   "Practise one game or tennis skill for 15 minutes and note what you learned",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and Guinness World Records"
+ }
+}
