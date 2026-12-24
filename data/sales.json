@@ -80,6 +80,12 @@
    "n": 3,
    "object": "a spoon",
    "tool": "The 10-second hook"
+  },
+  {
+   "date": "2026-12-24",
+   "n": 4,
+   "object": "a towel",
+   "tool": "Tell a before-and-after story"
   }
  ]
 }

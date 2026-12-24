@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "date": "2026-12-24",
+  "n": 4,
+  "slug": "sell-this-towel",
+  "emoji": "🧺",
+  "object": "a towel from the bathroom",
+  "title_plain": "Sell a towel with a before-and-after story",
+  "day": "big",
+  "teaser": "Show life without your towel, then life with it. Your new tool: the before-and-after story."
+ },
+ "page": {
+  "title": "Sell a towel with a <span class=\"hl\">before-and-after story</span>",
+  "mission": "Pick one towel from home. Tonight, sell it to Mom and Dad. The twist: you can't just list what it does. You have to tell a tiny story. First show life without the towel, then life with it.",
+  "buyers": [
+   {
+    "who": "Dad",
+    "emoji": "👨‍💼",
+    "clues": [
+     "Find out: when does Dad use a towel most: after a shower, after sport, or in the kitchen?",
+     "Find out: what small, annoying problem does Dad complain about at home?",
+     "Find out: does Dad like funny stories or quick, smart ones?"
+    ]
+   },
+   {
+    "who": "Mom",
+    "emoji": "👩",
+    "clues": [
+     "Find out: which towel in the house is Mom's favourite, and what does she like about it?",
+     "Find out: what mess does Mom clean up most often?",
+     "Find out: what would make Mom's evening feel calmer or cosier?"
+    ]
+   }
+  ],
+  "tool": {
+   "n": 4,
+   "level": 1,
+   "name": "Tell a before-and-after story",
+   "idea": "Show life without your product, then life with it.",
+   "steps": [
+    {
+     "t": "Pick a real moment",
+     "d": "Choose one everyday moment your buyer knows well. Use your clues to find it."
+    },
+    {
+     "t": "Paint the 'before'",
+     "d": "Describe the problem in a few short lines. Make them feel the annoying part. Keep it fun, not sad."
+    },
+    {
+     "t": "Bring in the hero",
+     "d": "Now your object arrives. Show it, or act it out, right at the turning point."
+    },
+    {
+     "t": "Paint the 'after'",
+     "d": "Describe how the same moment feels now. Make the change big and easy to picture."
+    },
+    {
+     "t": "Land it on the buyer",
+     "d": "Finish with 'Imagine that's you…' so the story becomes their story."
+    }
+   ],
+   "example": "Selling a backpack: Before: 'You're late, your books are in three bags and your water bottle just fell in a puddle.' After: 'One bag, everything in its pocket, and you walk out the door in five seconds.' What's the 'before' moment for a towel?"
+  },
+  "tactics": [
+   {
+    "t": "Act out the 'before' and 'after'",
+    "d": "Don't just say it. Act both scenes, even for a few seconds each. Make the change obvious."
+   },
+   {
+    "t": "Open with a hook",
+    "d": "Reuse Challenge #3. Your first 10 seconds should make them look up before the story starts."
+   },
+   {
+    "t": "Bring a Before / After poster",
+    "d": "Make one poster split in two halves: a 'Before' drawing and an 'After' drawing."
+   },
+   {
+    "t": "Say your price and ask for the yes",
+    "d": "Name one clear price. Ask if they'd like to buy it. Then stop talking and wait."
+   }
+  ],
+  "team": {
+   "pitch": "Use your new tool on your teammates! Tell Isla and Leo a quick before-and-after: 'Before: I do the show alone and it's boring. After: we're a team, it's a hit, and you get a share of the bonus.'",
+   "isla": "The designer. She draws the Before / After poster with big, bold pictures, and holds it up at the right moment.",
+   "leo": "The actor. In the 'before' scene he walks in dripping wet and shivering, with a big sad face. In the 'after' scene he wraps up in the towel and gives a huge happy smile."
+  },
+  "plan": [
+   {
+    "k": "The moment",
+    "p": "Which everyday towel moment will you use? Check your clues for Dad and Mom."
+   },
+   {
+    "k": "My 'before' scene",
+    "p": "Write 2–3 short lines that show the problem. What's the funniest annoying detail?"
+   },
+   {
+    "k": "The turning point",
+    "p": "How and when does the towel appear? Who hands it over?"
+   },
+   {
+    "k": "My 'after' scene",
+    "p": "Write 2–3 lines showing the same moment, now better. What changed?"
+   },
+   {
+    "k": "Dad's version vs Mom's version",
+    "p": "Would the same story work on both? What would you change for each one?"
+   },
+   {
+    "k": "My price and closing question",
+    "p": "Pick a fair number. Write the exact words you'll use to ask."
+   },
+   {
+    "k": "Team plan",
+    "p": "What will Isla and Leo do, and how will you share the bonus?"
+   }
+  ],
+  "drills": [
+   {
+    "q": "Dad says, 'Okay, tell me about this towel.' Which answer is the pro move?",
+    "opts": [
+     "Picture this: you get out of the shower and the only towel is tiny and still wet.",
+     "It's a towel. It's blue, it's soft and it's about this big."
+    ],
+    "a": 0,
+    "why": "A 'before' scene makes Dad picture his own problem, so he wants to hear the fix."
+   },
+   {
+    "q": "Mom is listening to your 'before' scene. You've talked about the problem for a whole minute. What now?",
+    "opts": [
+     "Add even more problems so she really feels it.",
+     "Bring out the towel and show the 'after' right away."
+    ],
+    "a": 1,
+    "why": "A short 'before' sets things up, but the 'after' is what makes her want to buy."
+   },
+   {
+    "q": "Your story is done and Dad is smiling. Which ending is the pro move?",
+    "opts": [
+     "So… yeah. That's my story. Bye!",
+     "Imagine that's you every morning. For a fair price, would you like to buy it?"
+    ],
+    "a": 1,
+    "why": "Linking the story back to Dad and asking for the yes turns a nice story into a sale."
+   }
+  ],
+  "footer": "Made for Dylan by Dad · Sales Challenge #4"
+ }
+}
