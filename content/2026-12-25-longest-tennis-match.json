@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-25",
+  "slug": "longest-tennis-match",
+  "category": "wildcard",
+  "emoji": "🎾",
+  "title_plain": "The tennis match that wouldn't stop for three days",
+  "teaser": "Isner and Mahut played for 11 hours, and even the scoreboard gave up."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The tennis match that <span class=\"hl\">wouldn't stop</span> for three days",
+  "sub": "The story of John Isner and Nicolas Mahut at Wimbledon 2010",
+  "bigIdea": "In 2010, two players battled for 11 hours over three days. Neither gave up, and their match <span class=\"hl\">changed the rules of tennis</span>.",
+  "cards": [
+   {"emo": "🌙", "title": "Stopped by darkness", "front": "Why did a first-round match need a second day?", "back": "It started on Tuesday, 22 June 2010, at 6:13 pm on Court 18. After four sets it was two sets each. Then it got too dark.", "tryit": "Play a practice set with a friend. Write down how long it takes."},
+   {"emo": "⏱️", "title": "No tiebreak in set five", "front": "Why couldn't the fifth set just end?", "back": "In 2010, Wimbledon had no tiebreak in the final set. You had to win by two games. On day two, they played seven hours and still stopped at 59–59.", "tryit": "Play a \"win by two\" game of mini-tennis. Notice how long the ties last."},
+   {"emo": "📟", "title": "The scoreboard gave up", "front": "What happened to the court's scoreboard?", "back": "It froze at 47–47, then went dark. It was only programmed to count that high! A programmer worked late at night to fix it.", "tryit": "Think like a Roblox game designer. What should a score counter do if numbers get huge? Sketch your idea."},
+   {"emo": "🎯", "title": "Over 100 aces each", "front": "How did both players keep winning their serve?", "back": "Both had huge serves. Isner hit 113 aces and Mahut hit 103. Together they held serve 168 times in a row.", "tryit": "Serve 20 balls at practice. Count how many land in, then try to beat it."},
+   {"emo": "🏆", "title": "70–68 and a new rule", "front": "How did it finally end, and what changed?", "back": "Isner won the fifth set 70–68 on Thursday. It took 11 hours and 5 minutes. Later, Grand Slams added final-set tiebreaks so this can't happen again.", "tryit": "Invent one new rule for a game you play. Would it make matches fairer or more fun?"}
+  ],
+  "words": [
+   {"w": "Ace", "d": "A serve so good the other player can't even touch it."},
+   {"w": "Hold serve", "d": "To win a game when you are the one serving."},
+   {"w": "Tiebreak", "d": "A short race to points that decides a tied set."},
+   {"w": "Qualifier", "d": "A player who won extra matches just to enter the tournament."},
+   {"w": "Break point", "d": "A chance for the returner to win the server's game."}
+  ],
+  "quiz": [
+   {"q": "How many days did the match take?", "opts": ["One very long day", "Three days", "Five days"], "a": 1, "hint": "Darkness stopped play more than once.", "why": "Play stopped for darkness twice, so it ran from Tuesday to Thursday."},
+   {"q": "Why could the fifth set keep going and going?", "opts": ["There was no tiebreak, so someone had to win by two games", "The umpire kept forgetting the score", "Rain kept stopping play"], "a": 0, "hint": "Think about what usually happens at 6–6 in a set.", "why": "In 2010 Wimbledon had no final-set tiebreak, so one player had to lead by two."},
+   {"q": "Isner had to play again the very next day. What do you think happened?", "opts": ["He won easily", "It lasted another 11 hours", "He lost quickly, in 74 minutes"], "a": 2, "hint": "Think how your legs feel the day after a huge tournament.", "why": "He was exhausted and lost in 74 minutes without serving a single ace."},
+   {"q": "Play stopped on day two at 59–59. How many games had the fifth set had so far?", "opts": ["59", "118", "100"], "a": 1, "hint": "Each number is one player's games. Put them together.", "why": "59 + 59 = 118 games, all in a single set."}
+  ],
+  "think": "Roger Federer watched and said, \"I don't know if I was crying or laughing. It was too much.\" Imagine you're at 59–59 in a tough match. What would you tell yourself to keep going, point after point?",
+  "tries": [
+   "Play a \"win by two\" tiebreak with a friend and time how long it lasts",
+   "Serve 20 balls and count how many land in",
+   "Watch a few minutes of the match on Wimbledon's YouTube channel and notice how calm both players stay",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and Guinness World Records"
+ }
+}
