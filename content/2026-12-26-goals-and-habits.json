@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-26",
+  "slug": "goals-and-habits",
+  "category": "skills",
+  "emoji": "🎯",
+  "title_plain": "How to turn a big tennis goal into habits that stick",
+  "teaser": "Big goals feel huge. Tiny daily habits are how you actually get there."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How to turn a big tennis goal into <span class=\"hl\">habits that stick</span>",
+  "sub": "A skill you can use today",
+  "bigIdea": "A goal tells you where you want to go. A habit is the <span class=\"hl\">small step you take every day</span> without even thinking about it.",
+  "cards": [
+   {"emo": "🎯", "title": "Make your goal SMART", "front": "Why is \"get better at tennis\" a weak goal?", "back": "It's too fuzzy. A SMART goal is Specific, Measurable, Achievable, Relevant and Time-bound. Try: \"Land 7 of 10 first serves by the end of January.\"", "tryit": "Write one fuzzy goal. Now rewrite it so it has a number and a date."},
+   {"emo": "🧱", "title": "Shrink it to daily steps", "front": "How do you eat a giant goal?", "back": "One small bite at a time. Break the big goal into a tiny action you can do daily, like 15 serves after school. Small is easier to repeat.", "tryit": "Pick the smallest daily step toward your goal. Can you do it in 10 minutes?"},
+   {"emo": "⏰", "title": "Tie it to a cue", "front": "What makes a habit start by itself?", "back": "A cue: a time, a place or something you already do. A clear plan for when and where works better than \"I'll do it sometime.\"", "tryit": "Finish this sentence: \"After I ___, I will ___.\" Stick it on your wall."},
+   {"emo": "🔁", "title": "Close the habit loop", "front": "Why do some habits stick and others don't?", "back": "Every habit is a loop: cue, routine, reward. The reward tells your brain \"do that again.\" A tick on a chart can be a reward too.", "tryit": "Draw a simple chart with 14 boxes. Tick one each day you do your habit."},
+   {"emo": "📅", "title": "Keep going, not perfect", "front": "What if you miss a day?", "back": "Relax. A UCL study found missing one day didn't really matter. On average a habit took 66 days to feel automatic, but anywhere from 18 to 254.", "tryit": "Count 66 days from today on a calendar. Mark that date as your habit finish line."}
+  ],
+  "words": [
+   {"w": "Habit", "d": "Something you do so often it happens almost without thinking."},
+   {"w": "Cue", "d": "The signal, like a time or place, that starts a habit."},
+   {"w": "Habit loop", "d": "The cycle of cue, routine and reward that keeps a habit going."},
+   {"w": "SMART goal", "d": "A goal that is clear, measurable, doable, useful and has a deadline."},
+   {"w": "Automatic", "d": "Done without needing to stop and decide each time."}
+  ],
+  "quiz": [
+   {"q": "Which goal is the most SMART?", "opts": ["Be the best tennis player ever", "Practise more sometimes", "Land 7 of 10 first serves by the end of January"], "a": 2, "hint": "Look for a goal you could check with a number and a date.", "why": "It is specific, you can measure it, and it has a deadline."},
+   {"q": "What are the three parts of a habit loop?", "opts": ["Cue, routine, reward", "Start, middle, end", "Plan, hope, wait"], "a": 0, "hint": "Think: what triggers it, what you do, and what you get.", "why": "A cue starts it, the routine is the action, and the reward makes your brain want to repeat it."},
+   {"q": "You miss your practice habit one day. What should you do?", "opts": ["Give up, the habit is ruined", "Just do it again the next day", "Start a totally new habit"], "a": 1, "hint": "Remember what the UCL study found about one missed day.", "why": "Missing one day didn't really hurt habit building, but being very on-and-off did."},
+   {"q": "Which plan is most likely to become a habit?", "opts": ["I'll stretch whenever I remember", "I'll stretch more this year", "After I brush my teeth at night, I'll stretch for 5 minutes"], "a": 2, "hint": "Which one has a clear when and where?", "why": "Linking a new habit to something you already do gives it a reliable cue."}
+  ],
+  "think": "Pick one big goal for 2027, in tennis or anything else. What tiny daily habit would move you toward it, and what cue will start it each day?",
+  "tries": [
+   "Write one SMART goal for January and put it where you'll see it",
+   "Small project: make a 14-day habit tracker and tick it every day this week",
+   "Use the \"After I ___, I will ___\" trick for one new habit",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, UCL and the University of Surrey"
+ }
+}
