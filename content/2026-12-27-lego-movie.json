@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "date": "2026-12-27",
+  "slug": "lego-movie",
+  "category": "lego",
+  "emoji": "🎬",
+  "title_plain": "How LEGO went from losing millions to a hit movie",
+  "teaser": "LEGO nearly ran out of money. Ten years later, its movie earned $470 million."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How LEGO went from losing millions to <span class=\"hl\">a hit movie</span>",
+  "sub": "The story of The LEGO Movie",
+  "bigIdea": "In 2004 LEGO was losing lots of money. It went back to its best idea, the brick, and a decade later <span class=\"hl\">everything was awesome</span>.",
+  "cards": [
+   {"emo": "📉", "title": "The year LEGO nearly crashed", "front": "Could the world's favourite brick company really go broke?", "back": "Almost. In 2003 LEGO lost about $220 million. In 2004 it lost even more. The owner even put his own money in to help.", "tryit": "Pick a toy or game you stopped playing. Write one thing that would make you love it again."},
+   {"emo": "🧱", "title": "Back to the brick", "front": "How do you fix a company that's losing money?", "back": "LEGO sold its Legoland parks in 2005 to focus on toys. That same year it made a profit again. Like a reset after a bad set in tennis.", "tryit": "Build the simplest model you can with only 10 bricks. Can a simple idea still look cool?"},
+   {"emo": "🎥", "title": "Fans showed the way", "front": "Who made LEGO films before Hollywood did?", "back": "Fans! They made \"brickfilms\": stop-motion videos with real bricks. The LEGO Movie copied their look, and fans saw it as a nod to them.", "tryit": "Take 10 photos of a minifigure, moving it a tiny bit each time. Flip through them fast."},
+   {"emo": "💻", "title": "Fake stop-motion, real rules", "front": "Was The LEGO Movie made with real bricks?", "back": "No, it's all computer animation by Animal Logic in Australia. But digital minifigures could only bend like real ones, so it looks hand-made.", "tryit": "Pose a minifigure running, then sitting. Notice which moves its joints can't do."},
+   {"emo": "🚀", "title": "Tiny details, huge hit", "front": "Why does Benny the spaceman have a broken helmet?", "back": "1980s space helmets often broke at the chin strap, so artists copied that. The 2014 film cost about $60 million and earned $470 million.", "tryit": "Find the oldest or most worn piece you own. Build a character whose story explains the damage."}
+  ],
+  "words": [
+   {"w": "Brickfilm", "d": "A fan-made movie animated with LEGO bricks and minifigures."},
+   {"w": "Stop-motion", "d": "Animation made by moving objects a little between each photo."},
+   {"w": "Computer animation", "d": "Moving pictures created on a computer instead of filmed by camera."},
+   {"w": "Box office", "d": "The money a film earns from cinema ticket sales."},
+   {"w": "Profit", "d": "Money left over after a company pays all its costs."}
+  ],
+  "quiz": [
+   {
+    "q": "What did LEGO do in 2005 to get back on track?",
+    "opts": ["Stopped making bricks", "Sold its Legoland parks to focus on toys", "Made only video games"],
+    "a": 1,
+    "hint": "Think about what \"back to the brick\" means.",
+    "why": "Selling the parks let LEGO focus on its core toys, and it made a profit that year."
+   },
+   {
+    "q": "How was The LEGO Movie actually animated?",
+    "opts": ["On computers, made to look like stop-motion", "With millions of real bricks", "With hand-drawn pictures"],
+    "a": 0,
+    "hint": "It looks hand-made, but the studio was in Australia, not a toy room.",
+    "why": "Animal Logic used computers, with minifigures that only moved like real ones."
+   },
+   {
+    "q": "The film cost about $60 million and earned about $470 million. Roughly how many times its cost is that?",
+    "opts": ["About 2 times", "About 4 times", "About 8 times"],
+    "a": 2,
+    "hint": "Try counting up in 60s until you get close to 470.",
+    "why": "60 × 8 = 480, which is very close to 470, so about 8 times."
+   },
+   {
+    "q": "Why does Benny the spaceman have a broken chin strap?",
+    "opts": ["An animator made a mistake", "Real 1980s space helmets often broke there", "It was a hidden joke about Batman"],
+    "a": 1,
+    "hint": "The artists loved copying details from real old sets.",
+    "why": "It copies a common defect in 1980s space helmets, a nod to fans who grew up with them."
+   }
+  ],
+  "think": "LEGO bounced back by going back to what it did best. When you have a bad stretch in tennis or a game, what is your \"brick\" to go back to?",
+  "tries": [
+   "Make a 10-photo brickfilm with one minifigure and play it back fast",
+   "Design a movie poster for your own LEGO film, with a title and hero",
+   "Build a 15-minute scene from a movie you love, using only your bricks",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and LEGO (lego.com)"
+ }
+}
