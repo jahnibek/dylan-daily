@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "date": "2026-12-28",
+  "slug": "rene-lacoste",
+  "category": "brands",
+  "emoji": "🐊",
+  "title_plain": "How a lost bet turned a tennis champ into the Crocodile",
+  "teaser": "A lost bet gave a tennis champ his nickname, and shirts their first logo."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a lost bet turned a tennis champ into <span class=\"hl\">the Crocodile</span>",
+  "sub": "The story of René Lacoste and the polo shirt",
+  "bigIdea": "René Lacoste won seven Grand Slams. Then he turned a nickname and a hot tennis court into <span class=\"hl\">the polo shirt and the first clothing logo</span>.",
+  "cards": [
+   {"emo": "🧳", "title": "A lost bet, a new nickname", "front": "How does a tennis player end up named after a crocodile?", "back": "In Boston, 1923, his captain promised him a crocodile-skin suitcase if he won. He lost, but reporters loved his never-give-up style and called him \"the Crocodile.\"", "tryit": "Pick an animal that matches how you play tennis. Sketch it as your nickname badge in 2 minutes."},
+   {"emo": "🎾", "title": "The human ball machine", "front": "He wasn't the most naturally gifted player. So how did he win so much?", "back": "Hard work. He made very few errors and kept detailed notes on every rival. After losing in 1927, Bill Tilden said: \"That Frenchman is a machine.\"", "tryit": "Design a scouting card for your next opponent: one strength, one weakness, one plan."},
+   {"emo": "✂️", "title": "Short sleeves broke the rules", "front": "What did tennis players wear before the polo shirt?", "back": "Stiff long-sleeved cotton shirts. Lacoste wanted to move freely in the heat, so he wore short-sleeved knitted shirts. Officials said they broke the rules!", "tryit": "Sketch your own sports shirt with one feature that would help you play better."},
+   {"emo": "🔢", "title": "The secret code L.12.12", "front": "Why does the famous polo have a name like a password?", "back": "L is for Lacoste. 1 is the light \"petit piqué\" cotton. 2 means short sleeves. 12 means it was the twelfth prototype. Twelve tries to get it right!", "tryit": "Invent a code name for something you'd design, where every letter and number means something."},
+   {"emo": "🐊", "title": "The first logo on a shirt", "front": "Logos are on almost every shirt today. Who started it?", "back": "In 1927, a friend drew him a crocodile for his blazer. In 1933, he started a shirt company with it on the chest: the first clothing logo, says Lacoste.", "tryit": "Design a simple logo for yourself that someone could recognise from across a tennis court."}
+  ],
+  "words": [
+   {"w": "Grand Slam", "d": "One of tennis's four biggest tournaments, like Wimbledon or the French Open."},
+   {"w": "Prototype", "d": "A first test version of something, made to try out an idea."},
+   {"w": "Logo", "d": "A small picture or symbol that shows who made something."},
+   {"w": "Petit piqué", "d": "A light cotton knit with a tiny mesh pattern that lets air through."},
+   {"w": "Tactician", "d": "A player who plans clever ways to beat each opponent."}
+  ],
+  "quiz": [
+   {
+    "q": "How did René Lacoste get the nickname \"the Crocodile\"?",
+    "opts": ["He kept a pet crocodile", "He always wore green", "A bet over a crocodile-skin suitcase"],
+    "a": 2,
+    "hint": "Think about what he saw in a shop window in Boston.",
+    "why": "His captain promised him a crocodile-skin suitcase, and reporters turned the story into a nickname."
+   },
+   {
+    "q": "What does the \"2\" in L.12.12 stand for?",
+    "opts": ["Short sleeves", "Two buttons", "His second shirt ever"],
+    "a": 0,
+    "hint": "Remember the change that let him move freely on court.",
+    "why": "L is Lacoste, 1 is petit piqué cotton, 2 is short sleeves and 12 is the prototype number."
+   },
+   {
+    "q": "The polo was the 12th prototype. If each one took 2 weeks to test, how long did testing take?",
+    "opts": ["12 weeks", "24 weeks", "6 weeks"],
+    "a": 1,
+    "hint": "Multiply the number of tries by the time for each one.",
+    "why": "12 × 2 = 24 weeks, which is almost half a year of trying."
+   },
+   {
+    "q": "What made Lacoste such a tough opponent?",
+    "opts": ["Few errors and careful notes on rivals", "The fastest serve in the world", "He was the tallest player"],
+    "a": 0,
+    "hint": "Why would someone call a player \"a machine\"?",
+    "why": "He rarely missed and studied each rival's strengths and weaknesses before playing them."
+   }
+  ],
+  "think": "Lacoste changed his shirt because the old one slowed him down. What's one thing in your tennis kit or game setup you'd redesign, and how?",
+  "tries": [
+   "Sketch your own animal logo and put it on a shirt design",
+   "Write a scouting note on your next tennis opponent: one strength, one weakness",
+   "Invent a product code like L.12.12 for something you designed",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Lacoste (lacoste.com) and the International Tennis Hall of Fame"
+ }
+}
