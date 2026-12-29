@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "date": "2026-12-29",
+  "slug": "how-anime-is-made",
+  "category": "howitworks",
+  "emoji": "🎬",
+  "title_plain": "How an anime episode like One Piece gets made",
+  "teaser": "Storyboards, key drawings and in-betweens: the team steps behind every anime episode."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How One Piece goes from a pencil sketch to <span class=\"hl\">your screen</span>",
+  "sub": "The science behind making anime",
+  "bigIdea": "An anime episode is built in layers by a big team. Artists draw the big poses first, then <span class=\"hl\">fill the gaps between them</span> to create movement.",
+  "cards": [
+   {
+    "emo": "📝",
+    "title": "Script, then storyboard",
+    "front": "Before anyone animates, the team needs a plan. What does it look like?",
+    "back": "From the script, artists draw a storyboard: comic-like blueprints of every shot. Toei Animation has planned One Piece this way since 1999.",
+    "tryit": "Draw a 4-box storyboard of your best tennis point: serve, return, rally, winner. Stick figures are fine."
+   },
+   {
+    "emo": "✏️",
+    "title": "Key drawings first",
+    "front": "Luffy throws a punch. Which drawings get made first?",
+    "back": "Key animators draw the most important poses, like the start and end of the punch. These key drawings set the shape of each scene.",
+    "tryit": "Draw just two poses of your serve: the ball toss and the follow-through. Those are your key frames."
+   },
+   {
+    "emo": "🎞️",
+    "title": "Filling in the gaps",
+    "front": "Two poses aren't movement yet. What turns them into motion?",
+    "back": "In-between artists draw the frames between the key poses. Most anime uses fewer key frames and more in-betweens, which saves time and money.",
+    "tryit": "Make a flipbook on 6 sticky notes. Draw a ball at the top, then fill in the drops to the ground."
+   },
+   {
+    "emo": "🎨",
+    "title": "Colour, backgrounds, effects",
+    "front": "The drawings are still black lines. How do they become the bright world you see?",
+    "back": "The team picks each character's colours and paints the drawings. Separate artists paint backgrounds. Then computers add light, shadow and special effects.",
+    "tryit": "Pause an anime episode. Compare the background and a character. Which one has more detail and shading?"
+   },
+   {
+    "emo": "🎙️",
+    "title": "Voices come last",
+    "front": "In American cartoons, actors often record first. What happens in anime?",
+    "back": "In anime, the animation is almost always made before the voice acting. Actors watch the scenes and match their lines to the mouths.",
+    "tryit": "Mute a 20-second anime clip and voice it yourself. Can you match the mouth movements?"
+   }
+  ],
+  "words": [
+   {"w": "Storyboard", "d": "A comic-style plan of every shot, drawn before animation starts."},
+   {"w": "Key frame", "d": "A drawing of an important pose, like the start or end of a move."},
+   {"w": "In-between", "d": "A drawing that fills the gap between two key frames."},
+   {"w": "Frames per second", "d": "How many pictures flash by each second to make motion."},
+   {"w": "On twos", "d": "Showing each drawing for two frames, so fewer drawings are needed."}
+  ],
+  "quiz": [
+   {
+    "q": "What is a storyboard for?",
+    "opts": ["It's the finished, coloured episode", "It's a drawn plan of every shot", "It's the list of voice actors"],
+    "a": 1,
+    "hint": "Think about what a builder needs before building a house.",
+    "why": "A storyboard is the blueprint, so the whole team can see the show before animating it."
+   },
+   {
+    "q": "Film runs at 24 frames per second. Animated 'on twos', how many drawings is one second?",
+    "opts": ["12", "24", "48"],
+    "a": 0,
+    "hint": "Each drawing stays on screen for two frames. Try dividing.",
+    "why": "24 frames ÷ 2 frames per drawing = 12 drawings each second."
+   },
+   {
+    "q": "Who draws the frames between the key poses?",
+    "opts": ["The director", "The voice actors", "The in-between artists"],
+    "a": 2,
+    "hint": "The job's name tells you where the drawings go.",
+    "why": "In-between artists fill the gaps between key drawings to turn poses into smooth movement."
+   },
+   {
+    "q": "In anime, which usually comes first?",
+    "opts": ["Recording the voices", "Making the animation", "Adding the music"],
+    "a": 1,
+    "hint": "Remember how actors match their lines to the mouths on screen.",
+    "why": "Anime is almost always animated first, then actors record voices to fit the pictures."
+   }
+  ],
+  "think": "One Piece passed 1,000 episodes in 2021, made step by step by a big team. If you made a 10-second anime of one of your tennis shots, which job would you want, and why?",
+  "tries": [
+   "Make a sticky-note flipbook of a tennis ball bouncing, with two key frames and in-betweens",
+   "Watch a fight scene and notice moments where a drawing holds still for a beat",
+   "Storyboard a 4-shot mini scene starring you, Isla and Leo",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, Toei Animation"
+ }
+}
