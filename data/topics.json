@@ -2,11 +2,6 @@
  "rules": "Take the first item in queue each day. Move it to done with the date. When queue has fewer than 10 items, append 20 new topics in the same rotating mix (tennis, games, screen, books, wildcard, plus an anime topic, a lego topic, a creators topic (famous family-friendly YouTubers and gamers) and a brands topic (creators of famous snacks, clothes and shoes) about once a week each, teen-movie and cartoon creators within screen, a skills topic about every third day, a howitworks topic about every fifth day, and a mathsci topic every seventh day), never repeating anything in done.",
  "queue": [
   {
-   "category": "mathsci",
-   "subject": "Rubik's cube maths",
-   "angle": "How many ways can a Rubik's cube be mixed, and why any mix can be solved in 20 moves"
-  },
-  {
    "category": "anime",
    "subject": "ONE / One-Punch Man",
    "angle": "How a web comic drawn in rough sketches became a worldwide hit"
@@ -740,6 +735,10 @@
   {
    "date": "2026-12-29",
    "subject": "How anime is made"
+  },
+  {
+   "date": "2026-12-30",
+   "subject": "Rubik's cube maths"
   }
  ]
 }

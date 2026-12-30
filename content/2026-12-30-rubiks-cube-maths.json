@@ -1,0 +1,45 @@
+{
+ "meta": {
+  "date": "2026-12-30",
+  "slug": "rubiks-cube-maths",
+  "category": "mathsci",
+  "emoji": "🧊",
+  "title_plain": "How can 43 quintillion mixes all be solved in 20 moves?",
+  "teaser": "A Rubik's Cube has 43 quintillion mixes. Can you work out where that number comes from?"
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How can 43 quintillion mixes all be solved in <span class=\"hl\">20 moves</span>?",
+  "sub": "A challenge for your brain",
+  "bigIdea": "A Rubik's Cube can be mixed about 43 quintillion ways. Yet in 2010, maths and computers proved that <span class=\"hl\">every single mix can be solved in 20 moves or fewer</span>.",
+  "cards": [
+   {"emo": "🔧", "title": "A puzzle made by accident", "front": "In 1974, Hungarian architecture professor Ernő Rubik built a twisty cube. He wasn't trying to make a puzzle.", "back": "He wanted many small parts to turn without the whole thing falling apart. Then he scrambled it. Solving his own cube took him about a month!", "tryit": "Count the pieces on one face of a cube (or a picture of one). How many are corners, edges and centres?"},
+   {"emo": "🔢", "title": "Counting the corners", "front": "A cube has 8 corner pieces. How many orders can you put them in?", "back": "The first spot has 8 choices, the next 7, then 6, and so on. That's 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1 = 40,320. Maths writes it as 8!", "tryit": "Work out 5! with pencil and paper. Then check: how many ways can 5 friends line up for a photo?"},
+   {"emo": "🌌", "title": "43 quintillion mixes", "front": "Add the twists of the corners and the moves of the 12 edges. The total gets huge, fast.", "back": "Corners: 8! × 3⁷. Edges: 12! ÷ 2 × 2¹¹. Multiply them: about 43 quintillion. One cube per mix would stack 261 light-years high!", "tryit": "Work out 3⁷ by multiplying 3 by itself seven times. Did you get 2,187?"},
+   {"emo": "💻", "title": "Twenty moves is always enough", "front": "For 30 years, nobody knew the fewest moves that could solve every mix. Fans called it God's Number.", "back": "In 2010, Tomas Rokicki and three teammates proved it's 20. Google's computers did about 35 years of desktop work in a few weeks.", "tryit": "Scramble a cube with 3 random turns. Write them down, then undo them in reverse order."},
+   {"emo": "🧩", "title": "Your challenge", "front": "A cube has 6 faces. Each can turn 3 ways: left, right or halfway. How many mixes are exactly 1 move away? Bonus: why only 243 two moves away?", "back": "18, because 6 × 3 = 18. Bonus: never turn the same face twice (18 × 15 = 270). Opposite-face pairs repeat 27 times: 270 − 27 = 243.", "tryit": "Turn the left face, then the right. Reset, and do it the other way round. Do you get the same mix?"}
+  ],
+  "words": [
+   {"w": "Permutation", "d": "One way of putting things in order."},
+   {"w": "Factorial", "d": "Multiplying a number by every smaller whole number down to 1, written 5!"},
+   {"w": "Quintillion", "d": "A 1 followed by 18 zeros."},
+   {"w": "Algorithm", "d": "A set of steps you follow, in order, to solve a problem."},
+   {"w": "God's Number", "d": "The fewest moves that can solve every possible cube mix. It's 20."}
+  ],
+  "quiz": [
+   {"q": "Four corner pieces need to go in a row. How many different orders are there?", "opts": ["16", "24", "12"], "a": 1, "hint": "How many choices for the first spot? Then the second?", "why": "4 × 3 × 2 × 1 = 24, so there are 24 orders."},
+   {"q": "Each of 8 corners can twist 3 ways, but the last one's twist is decided by the other seven. How many twist patterns are there?", "opts": ["2,187", "6,561", "24"], "a": 0, "hint": "Only count the corners that are free to choose.", "why": "Seven free corners with 3 choices each gives 3⁷ = 2,187."},
+   {"q": "Taking a cube apart and rebuilding it gives 12 times as many arrangements. Only one-twelfth can be solved by turning. Rebuild one at random: what are your chances?", "opts": ["1 in 2", "1 in 43", "1 in 12"], "a": 2, "hint": "If the solvable group is one part out of several equal parts, how many parts are there?", "why": "The arrangements split into 12 equal groups and only one is solvable, so it's 1 in 12."},
+   {"q": "You make 2 moves but turn the same face both times. How many moves could you have done it in?", "opts": ["3", "2", "0 or 1"], "a": 2, "hint": "Try it: what happens if you turn left, then right on the same face?", "why": "Two turns of one face either cancel out (0 moves) or combine into one turn (1 move)."}
+  ],
+  "think": "Speedcubers learn step-by-step methods that use more than 40 moves, while a computer finds 20 or fewer. Where in tennis or your games do you pick a longer, safer plan over the fastest one? When is that the smarter choice?",
+  "tries": [
+   "Work out 6! and 7! with pencil and paper. Spot the pattern between them.",
+   "Small project: make a poster showing how 8! × 3⁷ × 12! ÷ 2 × 2¹¹ becomes 43 quintillion, one step at a time",
+   "Scramble a cube with 5 turns, write them down, and try to undo them from your notes",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, cube20.org"
+ }
+}
