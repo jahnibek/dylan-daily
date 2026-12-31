@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "date": "2026-12-31",
+  "n": 5,
+  "slug": "sell-this-sock",
+  "emoji": "🧦",
+  "object": "a sock",
+  "title_plain": "Sell a sock with a live demo",
+  "day": "big",
+  "teaser": "Don't just talk about your sock. Prove it with a live demo. Your new tool: show, don't tell."
+ },
+ "page": {
+  "title": "Sell a sock with a <span class=\"hl\">live demo</span>",
+  "mission": "Pick one clean sock from home. Tonight, sell it to Mom and Dad. The twist: every big claim needs a demo. If you say it's warm, soft or useful, you have to prove it right there in front of them.",
+  "buyers": [
+   {
+    "who": "Dad",
+    "emoji": "👨‍💼",
+    "clues": [
+     "Find out: are Dad's feet usually cold or warm at home in the evening?",
+     "Find out: what does Dad need to clean or wipe most often: glasses, a screen or a desk?",
+     "Find out: does Dad trust what he hears, or does he need to see it to believe it?"
+    ]
+   },
+   {
+    "who": "Mom",
+    "emoji": "👩",
+    "clues": [
+     "Find out: what does Mom like most in a sock: soft, warm or a fun colour?",
+     "Find out: which small chore at home takes Mom the most time?",
+     "Find out: what makes Mom laugh: a silly show or a clever surprise?"
+    ]
+   }
+  ],
+  "tool": {
+   "n": 5,
+   "level": 1,
+   "name": "Show, don't tell",
+   "idea": "A live demo beats a hundred words.",
+   "steps": [
+    {
+     "t": "List your claims",
+     "d": "Write down 2 or 3 things you want to say about your object. Each one is a promise."
+    },
+    {
+     "t": "Turn each claim into a test",
+     "d": "For every promise, ask: how can they see it, touch it or feel it in 10 seconds?"
+    },
+    {
+     "t": "Let the buyer try it",
+     "d": "The best demo is in their hands, not yours. Hand it over and let them test it."
+    },
+    {
+     "t": "Practise until it's smooth",
+     "d": "Run each demo twice before the show. A demo that fails live is worse than none."
+    },
+    {
+     "t": "Point out what they just saw",
+     "d": "After the demo, say it in one line: 'See? That's what I mean.' Then move on."
+    }
+   ],
+   "example": "Selling a water bottle: Don't say 'it doesn't leak.' Fill it, close it and turn it upside down over Dad's hand. Silence. No drops. Now he believes you. What can a sock prove in 10 seconds?"
+  },
+  "tactics": [
+   {
+    "t": "One demo per claim",
+    "d": "Every time you say 'it's…', show it. No claim without proof."
+   },
+   {
+    "t": "Put it in their hands",
+    "d": "At least once, the buyer must touch or try the sock themselves."
+   },
+   {
+    "t": "Ask before you show",
+    "d": "Reuse Challenge #1. Ask a clue question first, so your demo fixes their real problem."
+   },
+   {
+    "t": "Say your price and ask for the yes",
+    "d": "Name one clear price. Ask if they'd like to buy it. Then stop talking and wait."
+   }
+  ],
+  "team": {
+   "pitch": "Show, don't tell works on teammates too! Don't just ask Isla and Leo to help. Do a 5-second mini-demo of the show for them, then say: 'Want to be in it? You get a share of the bonus.'",
+   "isla": "The demo assistant. She sets up each test, hands Mom and Dad the sock at the right moment, and makes a small 'Test 1, Test 2' sign.",
+   "leo": "The star of the big finish. He wears the sock on his hand as a puppet and gives it a funny voice to say 'Buy me!' at the end."
+  },
+  "plan": [
+   {
+    "k": "My claims",
+    "p": "What 2–3 things will you say about your sock? Check your clues for Dad and Mom."
+   },
+   {
+    "k": "Demo for each claim",
+    "p": "Write one quick test for each claim. What will they see, touch or feel?"
+   },
+   {
+    "k": "The hands-on moment",
+    "p": "When will Mom or Dad hold the sock? What will you ask them to do with it?"
+   },
+   {
+    "k": "Practice run",
+    "p": "Try every demo twice today. Which one could go wrong, and what's your backup?"
+   },
+   {
+    "k": "My price and closing question",
+    "p": "Pick a fair number. Write the exact words you'll use to ask."
+   },
+   {
+    "k": "Team plan",
+    "p": "What will Isla and Leo do, and how will you share the bonus?"
+   }
+  ],
+  "drills": [
+   {
+    "q": "Mom asks, 'So why is this sock special?' Which answer is the pro move?",
+    "opts": [
+     "It's super soft, really warm and great quality. Trust me.",
+     "Close your eyes and hold out your hand. Now feel this."
+    ],
+    "a": 1,
+    "why": "Letting Mom feel it herself proves the claim better than any words could."
+   },
+   {
+    "q": "Dad says his glasses are always smudgy. What's the pro move?",
+    "opts": [
+     "Can I borrow your glasses for 5 seconds? Watch this.",
+     "This sock could probably clean glasses too, I think."
+    ],
+    "a": 0,
+    "why": "A quick live test on Dad's own problem shows the benefit instead of guessing about it."
+   },
+   {
+    "q": "Your demo worked and Mom is impressed. What now?",
+    "opts": [
+     "See? That's what I mean. For a fair price, would you like to buy it?",
+     "Wait, let me show you five more things it can do."
+    ],
+    "a": 0,
+    "why": "Once the demo has proved your point, name it, name your price and ask for the yes."
+   }
+  ],
+  "footer": "Made for Dylan by Dad · Sales Challenge #5"
+ }
+}
