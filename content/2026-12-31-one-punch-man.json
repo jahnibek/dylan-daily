@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "date": "2026-12-31",
+  "slug": "one-punch-man",
+  "category": "anime",
+  "emoji": "👊",
+  "title_plain": "How a drawing-practice web comic became One-Punch Man",
+  "teaser": "ONE posted a comic just to practise drawing. Then millions started reading."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "The comic that started as <span class=\"hl\">drawing practice</span>",
+  "sub": "The story of ONE and One-Punch Man",
+  "bigIdea": "ONE didn't wait to be good enough. He posted his comic online, kept going, and <span class=\"hl\">let the practice turn into a hit</span>.",
+  "cards": [
+   {
+    "emo": "📓",
+    "title": "Notebook doodles",
+    "front": "Where did ONE learn to draw manga?",
+    "back": "ONE grew up in Saitama, Japan, reading Crayon Shin-chan. In middle and high school, he practised drawing manga in his notebooks.",
+    "tryit": "Fill one notebook page with 6 tiny comic panels about your school day. Speed beats perfect."
+   },
+   {
+    "emo": "💻",
+    "title": "Just for practice",
+    "front": "Why did ONE first post One-Punch Man online in 2009?",
+    "back": "It started as a one-off comic on his blog, just to practise drawing. Readers liked it, so he turned it into a series.",
+    "tryit": "Draw a one-page comic about a hero who wins too easily. Show it to Isla or Leo."
+   },
+   {
+    "emo": "💬",
+    "title": "Readers kept coming",
+    "front": "How fast did his audience grow?",
+    "back": "By chapter 5, each update got about 30 comments. By chapter 30, it got nearly 1,000. VIZ says the web comic passed 10 million hits.",
+    "tryit": "Pick one skill you practise, like your serve. Note how good it was a month ago versus today."
+   },
+   {
+    "emo": "⏸️",
+    "title": "A break, not a stop",
+    "front": "Did ONE draw nonstop after it took off?",
+    "back": "No. In 2010 he paused for a year to work a full-time job. Then he came back and kept drawing.",
+    "tryit": "Think of a hobby you dropped. Spend 15 minutes on it today and see how much you still remember."
+   },
+   {
+    "emo": "🤝",
+    "title": "A pro joins in",
+    "front": "Who helped turn the web comic into a giant hit?",
+    "back": "Yusuke Murata, artist of Eyeshield 21, was a fan. He reached out and redrew it from 2012. Copies passed 38 million by July 2026.",
+    "tryit": "Redraw one panel from a manga you love in your own style. Then compare the two."
+   }
+  ],
+  "words": [
+   {"w": "Web comic", "d": "A comic posted online, often by the artist themselves."},
+   {"w": "Manga", "d": "Comics from Japan, usually read from right to left."},
+   {"w": "Remake", "d": "A new version of an old story, redrawn or retold."},
+   {"w": "Volume", "d": "A printed book that collects several manga chapters."}
+  ],
+  "quiz": [
+   {
+    "q": "Why did ONE first post One-Punch Man online?",
+    "opts": ["To win a big contest", "To practise drawing", "Because a publisher asked him"],
+    "a": 1,
+    "hint": "Think about what you do before a tennis match: warm-ups.",
+    "why": "It began as a one-off comic to practise drawing, then readers asked for more."
+   },
+   {
+    "q": "Comments grew from about 30 to nearly 1,000 per update. Roughly how many times bigger is that?",
+    "opts": ["About 3 times", "About 10 times", "About 33 times"],
+    "a": 2,
+    "hint": "Try dividing the bigger number by the smaller one.",
+    "why": "1,000 ÷ 30 is about 33, so the comments grew more than 30 times."
+   },
+   {
+    "q": "Which famous manga had Yusuke Murata drawn before?",
+    "opts": ["Eyeshield 21", "One Piece", "Diary of a Wimpy Kid"],
+    "a": 0,
+    "hint": "It's an American football manga, not a pirate story.",
+    "why": "Murata drew Eyeshield 21, then reached out to redraw One-Punch Man as a fan."
+   },
+   {
+    "q": "What did ONE do in 2010?",
+    "opts": ["Quit drawing forever", "Made the anime himself", "Took a one-year break for a job"],
+    "a": 2,
+    "hint": "He paused, but the story didn't end there.",
+    "why": "He took a year off to work full time, then returned to the comic."
+   }
+  ],
+  "think": "ONE once said, \"Punching is oftentimes pretty useless against life's problems.\" Saitama can win any fight, but still gets bored. What's a challenge in your life that you can't just smash, and how would you solve it?",
+  "tries": [
+   "Post a comic to your family: draw a 4-panel strip and share it at dinner",
+   "Practise one tennis shot for 15 minutes every day this week, like ONE practised drawing",
+   "Ask a friend to redraw your comic in their style, like Murata did",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia, VIZ Media"
+ }
+}
