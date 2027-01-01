@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "date": "2027-01-01",
+  "slug": "stephen-hillenburg-spongebob",
+  "category": "screen",
+  "emoji": "🧽",
+  "title_plain": "How a marine biology teacher created SpongeBob",
+  "teaser": "A science teacher drew a comic about tide pools. It became SpongeBob."
+ },
+ "page": {
+  "kind": "Report for Dylan",
+  "readTime": "4 min read",
+  "title": "How a science teacher's comic became <span class=\"hl\">SpongeBob SquarePants</span>",
+  "sub": "The story of Stephen Hillenburg and SpongeBob SquarePants",
+  "bigIdea": "Stephen Hillenburg loved two things: the ocean and drawing. Instead of choosing one, he <span class=\"hl\">mixed them together</span> and made one of the most famous cartoons ever.",
+  "cards": [
+   {
+    "emo": "🌊",
+    "title": "A kid in the tide pools",
+    "front": "Where did SpongeBob's world really begin?",
+    "back": "In California tide pools. Young Stephen explored them and loved Jacques Cousteau's ocean films. At 15 he went snorkelling for the first time.",
+    "tryit": "Pick one animal you find weird. Write three real facts about it you could turn into a character."
+   },
+   {
+    "emo": "🔬",
+    "title": "Science teacher with a sketchbook",
+    "front": "What was SpongeBob's creator's first job?",
+    "back": "He studied marine biology, with art on the side, and finished in 1984. Then he taught kids about sea life at the Orange County Marine Institute.",
+    "tryit": "Explain one thing you're good at, like a tennis serve, in a drawing with labels."
+   },
+   {
+    "emo": "📖",
+    "title": "Meet Bob the Sponge",
+    "front": "Did SpongeBob start as a comic?",
+    "back": "Yes! He drew a teaching comic called The Intertidal Zone. One co-host was Bob the Sponge. Publishers said no, but he kept the idea.",
+    "tryit": "Draw a four-panel comic where an object from your room explains a fact."
+   },
+   {
+    "emo": "🎓",
+    "title": "Back to school for cartoons",
+    "front": "Did he quit science for animation?",
+    "back": "In 1987 he left teaching. He studied animation at CalArts, finishing in 1992. Then he directed the cartoon Rocko's Modern Life from 1993.",
+    "tryit": "Make a 10-page flipbook in a notebook corner. Move one shape a little each page."
+   },
+   {
+    "emo": "🌺",
+    "title": "The Hawaiian shirt pitch",
+    "front": "How do you sell a cartoon about a sponge?",
+    "back": "He wore a Hawaiian shirt, played Hawaiian music and brought an underwater terrarium with character models. Nickelodeon said yes. SpongeBob premiered in 1999.",
+    "tryit": "Pitch your dream game or show to someone in 60 seconds. Bring one prop."
+   }
+  ],
+  "words": [
+   {
+    "w": "Marine biology",
+    "d": "The science of plants and animals that live in the sea."
+   },
+   {
+    "w": "Tide pool",
+    "d": "A rocky puddle left by the sea when the tide goes out."
+   },
+   {
+    "w": "Pitch",
+    "d": "A short talk to convince someone to say yes to your idea."
+   },
+   {
+    "w": "Animation",
+    "d": "Pictures shown quickly one after another so they seem to move."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "What did Stephen Hillenburg teach before he made cartoons?",
+    "opts": [
+     "Maths",
+     "Marine biology",
+     "Art history"
+    ],
+    "a": 1,
+    "hint": "Think about where SpongeBob lives.",
+    "why": "He taught kids about sea life, and that knowledge filled Bikini Bottom with real sea creatures."
+   },
+   {
+    "q": "Why did he pick a sponge as his main character?",
+    "opts": [
+     "Sponges are the easiest animal to draw",
+     "One of his students asked for it",
+     "It was the weirdest sea creature he could think of"
+    ],
+    "a": 2,
+    "hint": "He wanted something unusual, not something obvious.",
+    "why": "He chose the strangest sea animal he could imagine for his innocent, cheerful hero."
+   },
+   {
+    "q": "He left teaching in 1987. SpongeBob premiered in 1999. How many years is that?",
+    "opts": [
+     "12 years",
+     "10 years",
+     "15 years"
+    ],
+    "a": 0,
+    "hint": "Count from 1987 to 1997 first, then add the rest.",
+    "why": "1999 − 1987 = 12, so it took 12 years of study and work to get there."
+   },
+   {
+    "q": "His first SpongeBob looked like a real sea sponge. Why did he make him square?",
+    "opts": [
+     "Computers couldn't draw curves back then",
+     "A square shape fit his personality, like a kitchen sponge",
+     "Nickelodeon had a rule about shapes"
+    ],
+    "a": 1,
+    "hint": "Think about the sponge next to your kitchen sink.",
+    "why": "He felt the neat, square kitchen-sponge shape matched SpongeBob's character best."
+   }
+  ],
+  "think": "Stephen mixed science and drawing into one big idea. Which two things you love, like tennis and LEGO, could you combine into something new?",
+  "tries": [
+   "Invent a cartoon character based on a real animal and draw it",
+   "Draw a short comic that teaches one true fact",
+   "Give a 60-second pitch for your own show with one prop",
+   "Tell Dad one idea from this report"
+  ],
+  "footer": "Made for Dylan by Dad · Sources: Wikipedia and Fox News"
+ }
+}
